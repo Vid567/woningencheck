@@ -35,7 +35,7 @@ Gecontroleerd op 24 oktober 2026. Deze laag geldt in elke gemeente en wordt niet
 
 ## Voorgenomen wijziging opkoopbescherming (beleid, nog geen wet)
 
-Gecontroleerd op 18 november 2026 (ongewijzigd: wetsvoorstel nog niet in consultatie gevonden).
+Gecontroleerd op 23 november 2026 (ongewijzigd: wetsvoorstel nog niet in consultatie gevonden).
 
 - Op 15 oktober 2026 heeft de minister aangekondigd dat de opkoopbescherming gericht wordt op **leefbaarheid in wijken**. Gemeenten moeten dan per wijk onderbouwen waarom het nodig is.
 - Voorstel: alleen woningen met een WOZ-waarde **tot het gemeentelijk gemiddelde**.
@@ -51,6 +51,17 @@ Gecontroleerd op 18 november 2026.
   Bron: https://www.nhg.nl/nhg-actueel/nhg-grens-in-2027-naar-500000-euro en https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/huis-kopen/maximaal-bedrag-hypotheek-ngh
 - **Betaalbaarheidsgrens koopwoningen 2027: € 435.000** (2026: € 420.000). Raakt onder meer Tilburg (opkoopgrens = betaalbaarheidsgrens) en Land van Cuijk (splitsen alleen boven de betaalbaarheidsgrens).
   Bron: https://www.volkshuisvestingnederland.nl/onderwerpen/aanpak-woningnood/wet-versterking-regie-volkshuisvesting/veelgestelde-vragen
+
+## Gemeentelijke herindelingen
+
+Gecontroleerd op 23 november 2026.
+
+- **Hilversum + Wijdemeren (beoogd 1 januari 2027).** Wet van 8 juli 2026, Stb. 2026, 208 (wetsvoorstel 36865, Eerste Kamer 7 juli 2026). Wijdemeren wordt opgeheven en bij Hilversum gevoegd (lichte samenvoeging, naam blijft Hilversum). Inwerkingtreding bij koninklijk besluit; dat KB is nog niet gevonden. Herindelingsverkiezing 18 november 2026 (Provinciaal blad 2026, 14261).
+  - Voortgelden van verordeningen: volgens de Hilversumse "Programmering harmonisatie voorschriften en beleid" (10-6-2025) moeten de voorschriften van Wijdemeren uiterlijk 1 januari 2029 zijn bekrachtigd of aangepast, anders vervallen ze van rechtswege. De wettekst (Wet arhi art. 28) zelf is nog niet gelezen.
+  - Gevolg voor de database: Wijdemeren heeft geen regels in de database; de opkoopbescherming van Hilversum geldt alleen in Centrum, Oost en Zuid. GM-code na herindeling en de CBS-indeling 2027 zijn nog niet bevestigd; `data/municipalities-2027.json` pas na publicatie door CBS.
+  - Bronnen: https://www.eerstekamer.nl/wetsvoorstel/36865_herindeling_gemeenten, https://zoek.officielebekendmakingen.nl/stb-2026-208.odt, https://zoek.officielebekendmakingen.nl/prb-2026-14261.pdf, https://hilversum.bestuurlijkeinformatie.nl/Document/View/a3d422e7-b1ca-4602-af8f-d36a05803e8a
+- **Best + Oirschot (beoogd 1 januari 2028).** Wetsvoorstel Kamerstuk 37 056 ("Samenvoeging van de gemeenten Best en Oirschot"): nieuwe gemeente "Best-Oirschot", beide gemeenten opgeheven. Nog niet aangenomen; niets in de data.
+  - Bronnen: https://www.rijksoverheid.nl/actueel/nieuws/2026/09/25/wetsvoorstel-herindeling-best-en-oirschot-naar-de-raad-van-state, https://zoek.officielebekendmakingen.nl/kst-1279192.pdf
 
 ## Gevolg voor de database
 

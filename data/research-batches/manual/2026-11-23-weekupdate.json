@@ -1,0 +1,290 @@
+{
+  "schemaVersion": "1.0.0",
+  "batch": "manual-2026-11-23-weekupdate",
+  "method": "weekly-decision-watch",
+  "checkedAt": "2026-11-23",
+  "peildatum": "2026-11-18",
+  "nextReviewAt": "2026-12-01",
+  "publicationDecision": {
+    "publicationAllowed": false,
+    "approvedAt": null,
+    "approvedBy": null,
+    "sourceReviewReference": "docs/weekrapporten/2026-W48.md"
+  },
+  "municipalities": [
+    {
+      "code": "GM0268",
+      "name": "Nijmegen",
+      "regulation": {
+        "title": "Huisvestingsverordening gemeente Nijmegen 2024",
+        "cvdr": "CVDR705568",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR705568",
+        "validFrom": "2026-11-10"
+      },
+      "decisions": [
+        {
+          "orgaan": "gemeenteraad",
+          "besluitdatum": "2026-10-14",
+          "status": "vastgesteld en bekendgemaakt",
+          "besluit": "Raadsvoorstel 79/2026 (geamendeerd)",
+          "bekendmaking": "https://zoek.officielebekendmakingen.nl/gmb-2026-518961.html",
+          "ingangsdatum": "2026-11-10",
+          "cvdr": "https://lokaleregelgeving.overheid.nl/CVDR705568?show-wti=true"
+        }
+      ],
+      "rules": [
+        {
+          "key": "omzetting",
+          "regulationType": "omzettingsvergunning",
+          "title": "Kamerverhuur: verbod tot WOZ € 335.000, daarboven melding of omgevingsvergunning",
+          "scopeType": "gemeente",
+          "scopeValue": "Gemeente Nijmegen; zelfstandige woningen, regels afhankelijk van WOZ-waarde (grens € 335.000) en aantal kamers",
+          "shortDescription": "Sinds 10 november 2026 (wijziging huisvestingsverordening, raadsbesluit 14 oktober 2026), is verhuur van drie of meer kamers (aan personen die geen huishouden vormen) in Nijmegen niet toegestaan bij een WOZ-waarde tot en met € 335.000; een vergunning is dan niet mogelijk. Boven € 335.000 geldt bij drie kamers een informatieplicht (melden via het Omgevingsloket binnen vier weken na de start) en bij vier of meer kamers een omgevingsvergunning. De omzettingsvergunning voor woningen tussen € 278.000 en € 396.000 is vervallen.",
+          "conditions": "Bij vijf of meer kamers ook een melding brandveilig gebruik. Omgevingsvergunning aanvragen via het Omgevingsloket; leges volgens de pagina kosten omgevingsvergunning. Het verbod tot € 335.000 geldt voor alle zelfstandige woonruimten (amendement 'Bescherm alle goedkope koopwoningen').",
+          "exceptions": "Geen vergunning of melding bij verhuur aan maximaal twee personen. Hospitaverhuur (100% eigenaar, zelf wonen en ingeschreven, minstens 50% zelf gebruiken, maximaal twee kamers aan maximaal twee personen) volgt eigen regels.",
+          "infoUrl": "https://www.nijmegen.nl/diensten/wonen/kamers-verhuren/",
+          "applicationUrl": "https://www.nijmegen.nl/diensten/wonen/kamers-verhuren/",
+          "section": "Artikel 13 lid 1 onder b en lid 2, artikel 15 lid 2 (CVDR705568 versie 3)",
+          "effectiveDate": "2026-11-10",
+          "currentnessStatus": "verified",
+          "forms": [
+            {
+              "label": "Omgevingsvergunning, informatieplicht en melding brandveilig gebruik via het Omgevingsloket",
+              "url": "https://omgevingswet.overheid.nl/aanvragen",
+              "classification": "external-official-document"
+            }
+          ],
+          "notes": "Oud → nieuw: vergunningplicht omzetting € 278.000-€ 396.000 vervallen; nu verbod (verplichte weigering, art. 15 lid 2) tot en met WOZ € 335.000. Raadsbesluit 14-10-2026 (raadsvoorstel 79/2026, geamendeerd), bekendgemaakt in gemeenteblad gmb-2026-518961 (https://zoek.officielebekendmakingen.nl/gmb-2026-518961.html), in werking 10-11-2026 als CVDR705568 versie 3 (wijzigt art. 1, 12, 13, 15 en bijlage 1); de verordening vervalt per 1 januari 2028. Hospes/hospita uitgezonderd (art. 13 lid 2). Beleidsregels omzetting en onttrekking 2021 ingetrokken. Gemeentepagina kamers verhuren (16-11-2026) past de nieuwe regels toe. Leges voor de omgevingsvergunning kamerverhuur (4 of meer kamers) niet afzonderlijk gevonden in de Legesverordening 2026 (CVDR752072); de vergunning op grond van art. 21 Huisvestingswet kost € 1.452,95 (art. 3.11).",
+          "contentStatus": "verified",
+          "endDate": "2027-12-31",
+          "regulationUrl": "https://lokaleregelgeving.overheid.nl/CVDR705568",
+          "documentIdentifier": "CVDR705568"
+        },
+        {
+          "key": "splitsen",
+          "regulationType": "omgevingsvergunning-splitsen",
+          "title": "Woning splitsen (omgevingsvergunning)",
+          "scopeType": "gemeente",
+          "scopeValue": "Gemeente Nijmegen",
+          "shortDescription": "Voor het splitsen van een woning in twee of meer zelfstandige woningen is vaak een omgevingsvergunning nodig, aan te vragen met een bouwkundig rapport en een splitsingstekening. Heeft de woning een WOZ-waarde tot en met € 335.000, dan is daarnaast een vergunning op grond van de huisvestingsverordening nodig voor het verbouwen tot twee of meer zelfstandige woningen (artikel 13 lid 1 onder c).",
+          "conditions": "Woningvorming bij WOZ tot en met € 335.000: vergunning van burgemeester en wethouders (art. 13 lid 1 onder c), te weigeren als het belang van behoud van de woonruimtevoorraad zwaarder weegt (art. 15 lid 1). Bouwkundige splitsing volstaat voor verhuur; voor verkoop is kadastrale splitsing via een notariële akte nodig. Hebben de nieuwe woningen een WOZ-waarde tot en met € 396.000, dan geldt voor verhuur de opkoopbescherming. Check eerst via het Omgevingsloket of een omgevingsvergunning nodig is.",
+          "exceptions": "Tijdelijke kamerverhuur is geen splitsing; daarvoor gelden de regels voor kamerverhuur.",
+          "infoUrl": "https://www.nijmegen.nl/diensten/wonen/woning-splitsen/",
+          "applicationUrl": "https://omgevingswet.overheid.nl/aanvragen",
+          "section": "Artikel 13 lid 1 onder c en artikel 15 lid 1 (CVDR705568 versie 3)",
+          "effectiveDate": "2026-11-10",
+          "forms": [
+            {
+              "label": "Vergunningcheck Omgevingsloket",
+              "url": "https://omgevingswet.overheid.nl/checken",
+              "classification": "official-instruction"
+            },
+            {
+              "label": "Omgevingsvergunning aanvragen via het Omgevingsloket",
+              "url": "https://omgevingswet.overheid.nl/aanvragen"
+            }
+          ],
+          "notes": "Oud → nieuw: de regel zei dat de huisvestingsverordening geen aparte splitsingsvergunning kent; de geldende tekst (versie 3) stelt een vergunning verplicht voor verbouwen van zelfstandige woonruimte tot en met WOZ € 335.000 tot twee of meer zelfstandige woonruimten. Of deze vergunningplicht nieuw is of al eerder (met een andere grens) bestond, is niet nagegaan. Leges art. 21 Huisvestingswet: € 1.452,95 (Legesverordening 2026, art. 3.11). Raadsbesluit 14-10-2026 (raadsvoorstel 79/2026, geamendeerd), bekendgemaakt in gemeenteblad gmb-2026-518961 (https://zoek.officielebekendmakingen.nl/gmb-2026-518961.html), in werking 10-11-2026 als CVDR705568 versie 3 (wijzigt art. 1, 12, 13, 15 en bijlage 1); de verordening vervalt per 1 januari 2028. Provincie Gelderland heeft sinds 1 januari 2026 een subsidie voor splitsen en optoppen.",
+          "regulationUrl": "https://lokaleregelgeving.overheid.nl/CVDR705568",
+          "documentIdentifier": "CVDR705568",
+          "endDate": "2027-12-31",
+          "contentStatus": "partially-verified"
+        }
+      ],
+      "reverified": [
+        {
+          "id": "nijmegen-opkoop-2026",
+          "currentnessStatus": "verified",
+          "urlsChecked": [
+            "https://lokaleregelgeving.overheid.nl/CVDR705568"
+          ],
+          "note": "CVDR705568 versie 3 (geldend vanaf 10-11-2026, gmb-2026-518961) noemt ongewijzigd een WOZ-grens tot en met € 396.000 (art. 19); verordening vervalt per 1 januari 2028."
+        }
+      ],
+      "unresolved": [
+        "Leges omgevingsvergunning kamerverhuur (4 of meer kamers) onder het gewijzigde omgevingsplan vaststellen.",
+        "Inhoud van de eerdere wijziging per 1-11-2026 (gmb-2026-490171, art. 11a-11e) nagaan.",
+        "Vervolgvragen splitsen (nijmegen-splitsen-2026) aanvullen met de vergunningplicht woningvorming tot en met WOZ € 335.000.",
+        "Gemeentepagina kamers verhuren noemt € 335.000 zowel bij 'tot en met' als bij 'vanaf'; tekst verordening (tot en met € 335.000 verboden) is leidend."
+      ],
+      "nextReviewAt": "2027-01-15",
+      "statusNote": "Weekupdate 2026-11-23: wijziging huisvestingsverordening (raad 14-10-2026) bekendgemaakt (gmb-2026-518961) en in werking per 10-11-2026."
+    },
+    {
+      "code": "GM0796",
+      "name": "'s-Hertogenbosch",
+      "regulation": {
+        "title": "Huisvestingsverordening 's-Hertogenbosch 2026",
+        "cvdr": "CVDR755544",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR755544",
+        "validFrom": "2026-02-01"
+      },
+      "rules": [
+        {
+          "key": "opkoop",
+          "regulationType": "opkoopbescherming",
+          "title": "Opkoopbescherming",
+          "scopeType": "gemeente",
+          "scopeValue": "Hele gemeente 's-Hertogenbosch; woningen met een WOZ-waarde onder € 332.000 (WOZ vastgesteld op 1 januari 2025, waardepeil 1 januari 2024; niet geïndexeerd)",
+          "shortDescription": "In heel 's-Hertogenbosch mag een woning met een WOZ-waarde onder € 332.000 (WOZ-beschikking 1 januari 2025) in de eerste vier jaar na inschrijving van de leveringsakte alleen met een vergunning worden verhuurd. De raad heeft de regeling per 1 februari 2026 verlengd in de Huisvestingsverordening 's-Hertogenbosch 2026.",
+          "conditions": "Vergunning moet worden verleend voor verhuur aan bloed- of aanverwanten in de eerste of tweede graad, tijdelijke niet-toeristische verhuur van maximaal twaalf maanden na minstens een jaar zelf wonen, of woonruimte die onlosmakelijk deel is van een winkel-, kantoor- of bedrijfsruimte (artikel 3.2). Vergunning kan worden verleend aan een zorgaanbieder, bij aankoop om planologisch te splitsen in meer zelfstandige woningen, of in bijzondere gevallen (artikel 3.3). Boete tot € 21.750, bij herhaling binnen vier jaar € 87.000.",
+          "exceptions": "Uitgezonderd zijn woningcorporaties, de gemeente en gecontracteerde zorgaanbieders die eigen cliënten huisvesten. Kamergewijze verhuur en omzetting naar onzelfstandige woonruimte vallen niet onder de splitsingsuitzondering.",
+          "infoUrl": "https://www.s-hertogenbosch.nl/inwoner/bouwen-en-wonen/huur-of-koopwoning/opkoopbescherming/",
+          "applicationUrl": "https://www.s-hertogenbosch.nl/inwoner/bouwen-en-wonen/huur-of-koopwoning/opkoopbescherming/",
+          "section": "Hoofdstuk 3, artikelen 3.1-3.5 en 4.4",
+          "effectiveDate": "2026-02-01",
+          "contentStatus": "verified",
+          "currentnessStatus": "recheck-required",
+          "forms": [
+            {
+              "label": "Aanvraagformulier opkoopbescherming (pdf)",
+              "url": "https://www.s-hertogenbosch.nl/wp-content/uploads/Aanvraagformulier-opkoopbescherming.pdf"
+            }
+          ],
+          "notes": "De gemeentepagina noemt nog leges van € 120,60 (tarief 2023); volgens de Legesverordening 2026 (CVDR707981 versie 9, art. 3.16) is het tarief € 138,50. Per 14 oktober 2026 geldt de 'Huisvestingsverordening ’s-Hertogenbosch 2026, Eerste wijziging'; de tekst daarvan is per 23-11-2026 nog niet gevonden of gelezen. De gemeentepagina noemt ongewijzigd € 332.000.",
+          "leges": "€ 138,50 (Legesverordening 's-Hertogenbosch 2026, CVDR707981, art. 3.16)"
+        }
+      ],
+      "unresolved": [
+        "Inhoud 'Huisvestingsverordening ’s-Hertogenbosch 2026, Eerste wijziging' (geldend vanaf 14-10-2026; nieuw CVDR-nummer en gemeenteblad niet gevonden op 23-11-2026) lezen en nagaan of de opkoopregels wijzigen.",
+        "Afstandseis verkamering en 'op slot'-gebieden splitsing als adresregel vastleggen."
+      ],
+      "nextReviewAt": "2026-12-01",
+      "statusNote": "Weekupdate 2026-11-23 (manual-2026-11-23-weekupdate): besluitvorming en einddata nagelopen; zie docs/weekrapporten/2026-W48.md."
+    },
+    {
+      "code": "GM0394",
+      "name": "Haarlemmermeer",
+      "regulation": {
+        "title": "Huisvestingsverordening gemeente Haarlemmermeer 2022",
+        "cvdr": "CVDR690905",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR690905/3",
+        "validFrom": "2023-04-01"
+      },
+      "rules": [
+        {
+          "key": "opkoop",
+          "regulationType": "opkoopbescherming",
+          "title": "Opkoopbescherming",
+          "scopeType": "gemeente",
+          "scopeValue": "Gemeente Haarlemmermeer; bestaande woningen met een WOZ-waarde tot en met € 592.000 (grens 2026; basis € 504.000 in 2023, jaarlijks geïndexeerd) en nieuwbouw met een koopprijs v.o.n. tot en met dat bedrag",
+          "shortDescription": "In heel Haarlemmermeer mag een woning met een WOZ-waarde (of nieuwbouwprijs) tot en met de geïndexeerde grens (€ 592.000 in 2026; basis € 504.000 in 2023, jaarlijks verhoogd met de CBS-prijsindex bestaande koopwoningen) in de eerste vier jaar na levering alleen met een vergunning worden verhuurd. De verordening vervalt op 16 januari 2027 of eerder bij een nieuwe huisvestingsverordening.",
+          "conditions": "Vergunning bij verhuur aan bloed- of aanverwanten in de eerste of tweede graad, tijdelijke niet-toeristische verhuur van maximaal twaalf maanden na minstens twaalf maanden zelf wonen, woonruimte die onlosmakelijk deel is van een winkel-, kantoor- of bedrijfsruimte, of een voorlopig koopcontract van vóór 1 april 2023 (artikel 3.1.3). Weigering op grond van de Wet Bibob mogelijk. Alleen de eigenaar vraagt aan. Beslistermijn 8 weken, eenmaal te verlengen met 6 weken; bij niet tijdig beslissen van rechtswege verleend. Boete € 22.500.",
+          "exceptions": "Niet van toepassing op woningen die bij levering langer dan zes maanden verhuurd waren, op projecten met programmatische of privaatrechtelijke huurafspraken zonder eerste bewoning, en op woningen met een zelfbewoningsplicht in de akte zolang die geldt (artikel 3.1.1 lid 4).",
+          "infoUrl": "https://haarlemmermeergemeente.nl/opkoopbescherming",
+          "applicationUrl": null,
+          "section": "Hoofdstuk 3, paragraaf 3.1, artikelen 3.1.1-3.1.6",
+          "effectiveDate": "2023-04-01",
+          "endDate": "2027-01-16",
+          "contentStatus": "partially-verified",
+          "currentnessStatus": "recheck-required",
+          "forms": [],
+          "notes": "Oud → nieuw: grens 2026 € 592.000 (2025: € 558.000) volgens de gemeentepagina; eerder alleen het basisbedrag 2023 bekend. Verordening vervalt 16-01-2027 of eerder bij een nieuwe huisvestingsverordening (art. 5.4 lid 2; geldt voor de hele verordening). Volkshuisvestingsprogramma 2026 (CVDR756568, gmb-2026-56003): opkoopbescherming 'vooralsnog van kracht', keuze over voortzetting na de rijksevaluatie in 2027. Per 23-11-2026 geen raadsvoorstel voor een opvolger gevonden (raadspleinen 5 en 19 november zonder agendapunt; december-agenda's nog leeg).",
+          "regulationUrl": "https://lokaleregelgeving.overheid.nl/CVDR690905/3"
+        }
+      ],
+      "unresolved": [
+        "Verordening vervalt 16 januari 2027: geen opvolger of raadsvoorstel gevonden (23-11-2026); raadspleinen 3, 10 en 17 december volgen en bij de gemeente navragen.",
+        "Aanvraagroute en leges opkoopvergunning vaststellen.",
+        "Kamerverhuur en woningsplitsing: niet in de verordening; omgevingsplan nalopen."
+      ],
+      "nextReviewAt": "2026-12-01",
+      "statusNote": "Weekupdate 2026-11-23 (manual-2026-11-23-weekupdate): besluitvorming en einddata nagelopen; zie docs/weekrapporten/2026-W48.md."
+    },
+    {
+      "code": "GM0153",
+      "name": "Enschede",
+      "regulation": {
+        "title": "Huisvestingsverordening Opkoopbescherming Gemeente Enschede",
+        "cvdr": "CVDR681931",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR681931",
+        "validFrom": "2024-12-13"
+      },
+      "rules": [],
+      "reverified": [
+        {
+          "id": "enschede-opkoop-2026",
+          "currentnessStatus": "recheck-required",
+          "urlsChecked": [
+            "https://lokaleregelgeving.overheid.nl/CVDR681931"
+          ],
+          "note": "Verordening (CVDR681931 versie 3) vervalt per 1 januari 2027. Voorgenomen: raadsvergadering 30 november 2026, agendapunt 8.7 'Opkoopbescherming' (hamerstuk): Huisvestingsverordening Opkoopbescherming 2026 per 1 januari 2027, vier jaar, WOZ-grens € 403.000. Nog niet vastgesteld; gebieden en uitzonderingen niet uit de officiële tekst bevestigd."
+        }
+      ],
+      "decisions": [
+        {
+          "orgaan": "gemeenteraad",
+          "besluitdatum": "2026-11-30",
+          "status": "voorgenomen",
+          "besluit": "Huisvestingsverordening Opkoopbescherming 2026 (agendapunt 8.7)",
+          "bron": "https://enschede.bestuurlijkeinformatie.nl/Agenda/Index/f1206655-fe0c-4c55-80c7-c07fe340f588",
+          "ingangsdatum": "2027-01-01"
+        }
+      ],
+      "unresolved": [
+        "Voorgenomen: raad 30-11-2026 besluit over Huisvestingsverordening Opkoopbescherming 2026 (per 1-1-2027, WOZ tot € 403.000, vier jaar). Na vaststelling bekendmaking, gebieden (zes wijken of bijna hele stad?), peiljaar grens en uitzonderingen vastleggen.",
+        "Drempels en quota kamerverhuur uit het omgevingsplan halen.",
+        "Splitsen/woningvorming nog niet onderzocht."
+      ],
+      "nextReviewAt": "2026-12-01",
+      "statusNote": "Weekupdate 2026-11-23 (manual-2026-11-23-weekupdate): besluitvorming en einddata nagelopen; zie docs/weekrapporten/2026-W48.md."
+    },
+    {
+      "code": "GM0164",
+      "name": "Hengelo (O.)",
+      "regulation": {
+        "title": "Huisvestingsverordening opkoopbescherming gemeente Hengelo 2022",
+        "cvdr": "CVDR690700",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR690700/3",
+        "validFrom": "2023-01-01"
+      },
+      "rules": [],
+      "reverified": [
+        {
+          "id": "hengelo-o-opkoop-2026",
+          "currentnessStatus": "recheck-required",
+          "urlsChecked": [
+            "https://lokaleregelgeving.overheid.nl/CVDR690700/3"
+          ],
+          "note": "Geen verlengings- of opvolgingsbesluit gevonden (collegebesluitenlijsten t/m 17-11-2026, CVDR, gemeenteblad); verordening (CVDR690700 versie 3, gmb-2025-564543) vervalt per 1 januari 2027. Gemeentepagina noemt WOZ-grens € 470.000 (prijspeil 2026). Raadsinformatiesysteem niet leesbaar."
+        },
+        {
+          "id": "hengelo-o-splitsing-2026",
+          "currentnessStatus": "recheck-required",
+          "urlsChecked": [
+            "https://lokaleregelgeving.overheid.nl/CVDR690700/3"
+          ],
+          "note": "Geen verlengings- of opvolgingsbesluit gevonden (collegebesluitenlijsten t/m 17-11-2026, CVDR, gemeenteblad); verordening (CVDR690700 versie 3, gmb-2025-564543) vervalt per 1 januari 2027. Gemeentepagina noemt WOZ-grens € 470.000 (prijspeil 2026). Raadsinformatiesysteem niet leesbaar."
+        }
+      ],
+      "unresolved": [
+        "Verordening (opkoop en splitsingsvergunning) vervalt 1 januari 2027: geen verlengingsbesluit gevonden (23-11-2026); raadsagenda december en navraag bij de gemeente.",
+        "Wijkgrenzen (kaart bijlage 1) als adresregel vastleggen.",
+        "Kamerverhuur en woningsplitsing: regels in het omgevingsplan (parapluherziening wonen) en gemeentepagina nalopen."
+      ],
+      "nextReviewAt": "2026-12-01",
+      "statusNote": "Weekupdate 2026-11-23 (manual-2026-11-23-weekupdate): besluitvorming en einddata nagelopen; zie docs/weekrapporten/2026-W48.md."
+    },
+    {
+      "code": "GM1930",
+      "name": "Nissewaard",
+      "regulation": null,
+      "rules": [],
+      "reverified": [
+        {
+          "id": "nissewaard-kamerverhuur-2026",
+          "currentnessStatus": "recheck-required",
+          "urlsChecked": [],
+          "note": "Voorbereidingsbesluit kamergewijze verhuur en woningsplitsing (gmb-2025-527784, college 2-12-2025, hele gemeente) werkt maximaal 1,5 jaar (tot circa juni 2027). Geen ontwerp of vastgestelde wijziging van het omgevingsplan gevonden per 23-11-2026."
+        }
+      ],
+      "unresolved": [
+        "Wijziging omgevingsplan (kamerverhuur, woningsplitsing) volgen en regels vastleggen zodra vastgesteld.",
+        "Opkoopbescherming: aangekondigd in coalitieakkoord 2026-2030, nog geen verordening gevonden.",
+        "Woningsplitsing: geldende regels niet vastgesteld."
+      ],
+      "nextReviewAt": "2027-01-15",
+      "statusNote": "Weekupdate 2026-11-23 (manual-2026-11-23-weekupdate): besluitvorming en einddata nagelopen; zie docs/weekrapporten/2026-W48.md."
+    }
+  ]
+}

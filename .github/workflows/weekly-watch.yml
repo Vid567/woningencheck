@@ -14,13 +14,6 @@ on:
         default: '8'
   schedule:
     - cron: '41 4 * * 1'
-  push:
-    branches: [feature/parkeren-weekwatch]
-    paths:
-      - scripts/weekly-decision-watch.mjs
-      - scripts/harvest-parking-policies.mjs
-      - scripts/lib/sru.mjs
-      - .github/workflows/weekly-watch.yml
 
 permissions:
   contents: write

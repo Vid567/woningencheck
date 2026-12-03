@@ -60,3 +60,9 @@ Woningencheck.nl is een informatie- en onderzoekstool. Regels veranderen en adre
 Address-specific architecture and source feasibility: [docs/address-data-source-analysis.md](docs/address-data-source-analysis.md).
 
 - [Geografisch scopemodel](docs/geographic-scope-model.md)
+
+## Wekelijkse bewaking
+
+- `.github/workflows/weekly-watch.yml` (maandag 04:41 UTC): `scripts/weekly-decision-watch.mjs` signaleert nieuwe gemeentelijke regelgeving en beleid in het Gemeenteblad (huisvesting, opkoopbescherming, kamerverhuur, splitsen, vakantieverhuur, leges, parkeren, herindeling) naar `data/decision-watch/`; `scripts/harvest-parking-policies.mjs` vernieuwt `data/parking-policies.json` (geldende uitweg- en parkeernormregelingen per gemeente uit Lokale Regelgeving).
+- `periodic-source-audit.yml` controleert de geregistreerde bronnen wekelijks (maandag 04:17 UTC); `quality.yml` draait wekelijks.
+- De geplande weekronde (skill `woningencheck-weekupdate`, maandag 08:36) gebruikt deze uitvoer als startlijst. Regelwijzigingen worden pas gepubliceerd na akkoord.

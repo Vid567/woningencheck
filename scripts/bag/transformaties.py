@@ -223,7 +223,7 @@ for k, recs in pc4.items():
     tot = collections.Counter()
     for r in recs: tot[r['t']] += r['n']
     with open(os.path.join(OUT, 'pc4', f'{k}.json'), 'w') as f:
-        json.dump({'pc4': k, 'peildatum': peildatum, 'sinds': SINCE[:4], 'totaal': tot, 'gebeurtenissen': recs}, f, ensure_ascii=False, separators=(',', ':'))
+        json.dump({'pc4': k, 'sinds': SINCE[:4], 'totaal': tot, 'gebeurtenissen': recs}, f, ensure_ascii=False, separators=(',', ':'))
 with open(os.path.join(OUT, 'pc4-index.json'), 'w') as f:
     json.dump(sorted(pc4.keys()), f, separators=(',', ':'))
 with open(os.path.join(OUT, 'gemeenten.json'), 'w') as f:

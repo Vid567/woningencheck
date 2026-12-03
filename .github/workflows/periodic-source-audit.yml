@@ -6,11 +6,11 @@ on:
       mode:
         description: Controlemodus
         required: true
-        default: monthly
+        default: weekly
         type: choice
-        options: [monthly, annual, all]
+        options: [weekly, annual, all]
   schedule:
-    - cron: '17 6 1 * *'
+    - cron: '17 4 * * 1'
     - cron: '47 6 5 1 *'
 
 permissions:
@@ -18,7 +18,7 @@ permissions:
 
 jobs:
   monthly-source-watch:
-    if: github.event_name == 'schedule' && github.event.schedule == '17 6 1 * *' || github.event_name == 'workflow_dispatch' && (inputs.mode == 'monthly' || inputs.mode == 'all')
+    if: github.event_name == 'schedule' && github.event.schedule == '17 4 * * 1' || github.event_name == 'workflow_dispatch' && (inputs.mode == 'weekly' || inputs.mode == 'all')
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -26,7 +26,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Controleer officiële bronnen en aanvraagroutes
+      - name: Controleer officiële bronnen en aanvraagroutes (wekelijks)
         run: node scripts/monthly-source-watch.mjs
       - name: Publiceer controlerapport
         uses: actions/upload-artifact@v4

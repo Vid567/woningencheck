@@ -1,0 +1,47 @@
+name: Weekly watch
+
+# Wekelijks (maandag vroeg, vóór de geplande weekronde van Claude):
+# 1. nieuwe gemeentelijke regelgeving/besluiten in het Gemeenteblad signaleren;
+# 2. de geldende parkeer- en uitwegregelingen per gemeente uit Lokale Regelgeving vernieuwen.
+# Resultaten worden gecommit; publicatie van regelwijzigingen blijft via de weekronde met akkoord van Mike.
+
+on:
+  workflow_dispatch:
+    inputs:
+      lookback_days:
+        description: Aantal dagen terug voor de Gemeenteblad-signalering
+        required: false
+        default: '8'
+  schedule:
+    - cron: '41 4 * * 1'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weekly-watch-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Gemeenteblad-signalering
+        env:
+          LOOKBACK_DAYS: ${{ inputs.lookback_days || '8' }}
+        run: node scripts/weekly-decision-watch.mjs
+      - name: Parkeer- en uitwegregelingen per gemeente
+        run: node scripts/harvest-parking-policies.mjs
+      - name: Resultaten committen
+        run: |
+          git config user.name "woningencheck-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/decision-watch data/parking-policies.json
+          if git diff --cached --quiet; then echo "Geen wijzigingen"; exit 0; fi
+          git commit -m "data: weekwatch $(date -u +%F) — Gemeenteblad-signalen en parkeerregelingen"
+          git push

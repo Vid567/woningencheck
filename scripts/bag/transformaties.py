@@ -116,7 +116,7 @@ def pand_events(group):
         if fwoon != first or days(pmin, first) < 365: continue
         pre = [x for x in group if x[1] and days(x[1], first) > 30]
         if not pre: continue
-        nonwoon = sorted({d for x in pre for d in x[2].split(',') if d and d != 'woonfunctie'})
+        nonwoon = sorted({d for x in pre for d in x[2].split(',') if d and d not in ('woonfunctie', 'overige gebruiksfunctie')})  # bergingen/garages tellen niet als andere functie
         events.append((pand, 'transformatie' if nonwoon else 'splitsing', fwoon[:7], vid, num, ','.join(nonwoon), doc, docd, gec))
 with open(pv_tsv) as f:
     cur, group = None, []

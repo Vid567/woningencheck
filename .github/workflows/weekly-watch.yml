@@ -12,10 +12,6 @@ on:
         description: Aantal dagen terug voor de Gemeenteblad-signalering
         required: false
         default: '8'
-  push:
-    branches: [feature/bronstatus-bag-transformaties]
-    paths:
-      - scripts/build-source-confidence.mjs
   schedule:
     - cron: '41 4 * * 1'
 

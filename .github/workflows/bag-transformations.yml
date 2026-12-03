@@ -8,11 +8,6 @@ on:
   workflow_dispatch:
   schedule:
     - cron: '23 3 10 * *'
-  push:
-    branches: [feature/bronstatus-bag-transformaties]
-    paths:
-      - scripts/bag/**
-      - .github/workflows/bag-transformations.yml
 
 permissions:
   contents: write

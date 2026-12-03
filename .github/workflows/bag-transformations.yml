@@ -1,0 +1,75 @@
+name: BAG transformations
+
+# Maandelijks (na de BAG-levering van de 8e): woningen die in bestaande panden zijn ontstaan
+# (functiewijziging, transformatie, splitsing) afleiden uit de volledige BAG-historie, per postcodegebied (PC4)
+# en per gemeente, plus de CBS-transformatiecijfers per gemeente.
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 3 10 * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bag-transformations-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  bag:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install lxml openpyxl
+      - name: Laatste BAG-verwerking (voor de log)
+        run: date -u
+      - name: Ruimte vrijmaken
+        run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL && df -h .
+      - name: CBS-transformaties per gemeente
+        continue-on-error: true
+        run: |
+          set -e
+          URL="https://www.cbs.nl/-/media/_excel/2026/45/transformaties_inde_woningvoorraad_2025.xlsx"
+          curl -fsSL -A "Mozilla/5.0 woningencheck.nl" -o /tmp/cbs.xlsx "$URL"
+          mkdir -p data/bag-transformaties
+          python scripts/bag/cbs_transformaties.py /tmp/cbs.xlsx 2025 "$URL" data/bag-transformaties/cbs-gemeenten.json
+      - name: Actuele BAG-levering bepalen
+        id: feed
+        run: |
+          curl -fsSL https://service.pdok.nl/lv/bag/atom/bag.xml -o /tmp/bag.xml
+          echo "key=bag-$(grep -o 'lvbag-extract-nl[^"]*' /tmp/bag.xml | head -1)-$(grep -o '<updated>[^<]*' /tmp/bag.xml | sed -n 3p | tr -dc '0-9')" >> "$GITHUB_OUTPUT"
+      - name: BAG-extract uit cache
+        id: cache
+        uses: actions/cache@v4
+        with:
+          path: /tmp/lvbag-extract-nl.zip
+          key: ${{ steps.feed.outputs.key }}
+      - name: BAG-extract downloaden
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          curl -fsSL https://service.pdok.nl/lv/bag/atom/bag.xml -o /tmp/bag.xml
+          grep -o 'href="[^"]*\.zip"' /tmp/bag.xml | head -20
+          URL=$(grep -o 'href="[^"]*lvbag-extract-nl[^"]*\.zip"' /tmp/bag.xml | head -1 | sed 's/href="//;s/"$//')
+          echo "Extract: $URL"
+          test -n "$URL"
+          sudo apt-get install -y -qq aria2 >/dev/null
+          aria2c -x 8 -s 8 -k 20M --max-tries=10 --retry-wait=10 --summary-interval=60 --console-log-level=warn -d /tmp -o lvbag-extract-nl.zip "$URL"
+          ls -la /tmp/lvbag-extract-nl.zip
+      - name: Transformaties afleiden
+        env:
+          WORKDIR: /tmp
+        run: python scripts/bag/transformaties.py /tmp/lvbag-extract-nl.zip data/bag-transformaties
+      - name: Resultaten committen
+        run: |
+          git config user.name "woningencheck-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/bag-transformaties
+          if git diff --cached --quiet; then echo "Geen wijzigingen"; exit 0; fi
+          git commit -q -m "data: BAG-transformaties $(date -u +%F)"
+          git pull -q --rebase origin "${GITHUB_REF_NAME}"
+          git push

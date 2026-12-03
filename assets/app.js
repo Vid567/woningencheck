@@ -68,7 +68,7 @@ function bekendmakingenUrl(cql){return `https://zoek.officielebekendmakingen.nl/
 function pc4(){const pc=String(state.address?.postcode||"").replace(/\s/g,"").toUpperCase();return /^\d{4}[A-Z]{2}$/.test(pc)?pc.slice(0,4):""}
 function publicationQueries(m){const out=[],key=addressKey(),sim=SIMILAR[state.goal],area=pc4(),mon=Boolean(state.heritage?.protectedObject)&&!["rent","holiday"].includes(state.goal);
 if(key)out.push({id:"address",label:"Dit adres",cql:`w.postcodeHuisnummer==${cqlString(key)}`,mode:"all"});
-if(sim&&area)out.push({id:`near-${state.goal}`,label:`${sim.label} in de buurt (postcodegebied ${area})`,cql:[`w.postcodeHuisnummer=${cqlString(area+"*")}`,...sim.terms].join(" and "),mode:"decisions"});
+const place=String(state.address?.woonplaatsnaam||"").trim(),usePlace=place&&place.toLowerCase()!==m.name.toLowerCase();if(sim&&area)out.push({id:`near-${state.goal}`,label:`${sim.label} in de buurt (${usePlace?`${place}, `:""}postcode ${area})`,cql:[`dt.creator==${cqlString(m.name)}`,...sim.terms,`(w.postcodeHuisnummer=${cqlString(area+"*")} or dt.title any ${cqlString(usePlace?`${place} ${area}`:area)})`].join(" and "),mode:"decisions"});
 if(sim)out.push({id:`muni-${state.goal}`,label:`${sim.label} in ${m.name}`,cql:[`dt.creator==${cqlString(m.name)}`,...sim.terms].join(" and "),mode:"decisions"});
 if(mon)out.push({id:"monument",label:`Besluiten over (rijks)monumenten in ${m.name}`,cql:[`dt.creator==${cqlString(m.name)}`,MONUMENT_TERMS].join(" and "),mode:"decisions"});
 return out}

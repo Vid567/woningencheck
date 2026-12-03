@@ -3,7 +3,7 @@
  "peildatum": "2026-12-03",
  "since": "2026-11-25",
  "source": "Officiële Bekendmakingen via SRU repository.overheid.nl",
- "count": 20,
+ "count": 19,
  "signals": [
   {
    "id": "gmb-2026-563663",
@@ -159,20 +159,6 @@
     "leges"
    ],
    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-554908.html"
-  },
-  {
-   "id": "gmb-2026-554563",
-   "date": "2026-11-27",
-   "municipalityCode": "GM1982",
-   "municipalityName": "Land van Cuijk",
-   "title": "Aanvraag omgevingsvergunning voor het realiseren van 3 wasboxen met technische ruimte en herindeling terrein Elftweg 1, 5363SV Velp",
-   "types": [
-    "omgevingsvergunning"
-   ],
-   "topics": [
-    "herindeling"
-   ],
-   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-554563.html"
   },
   {
    "id": "gmb-2026-551105",
@@ -1286,6 +1272,11 @@
   {
    "municipalityName": "Hillegom",
    "topic": "parkeren",
+   "count": 1
+  },
+  {
+   "municipalityName": "Land van Cuijk",
+   "topic": "herindeling",
    "count": 1
   }
  ]

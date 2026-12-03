@@ -7,10 +7,10 @@
  "caveat": "Verwijzingen naar officiële regelingen, automatisch geselecteerd op titel. Geen juridische conclusie; de regeling zelf en de gemeente zijn leidend. Een ontbrekende regeling betekent niet dat er geen regels zijn: de uitwegregels kunnen in de APV of het omgevingsplan staan.",
  "rawHits": 2550,
  "counts": {
-  "municipalities": 228,
+  "municipalities": 227,
   "withUitweg": 98,
-  "withParkeernormen": 192,
-  "regulations": 349
+  "withParkeernormen": 191,
+  "regulations": 348
  },
  "municipalities": {
   "GM1896": {
@@ -4274,21 +4274,6 @@
      "title": "Nota Parkeernormen Aalsmeer 2016",
      "url": "https://lokaleregelgeving.overheid.nl/CVDR487383",
      "validFrom": "2016-10-06",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
-  "GM0363": {
-   "municipalityName": "Amsterdam",
-   "uitweg": [],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR414572",
-     "title": "ALGEMEEN - Mandateren van het college voor het afwijken van de parkeernormen in ruimtelijke projecten",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR414572",
-     "validFrom": "2016-07-07",
      "validUntil": null,
      "ratifiedBy": "gemeenteraad",
      "omgevingswet": "nee"

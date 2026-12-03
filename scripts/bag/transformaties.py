@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """Woningen die in bestaande panden zijn ontstaan, afgeleid uit de volledige BAG-historie (LV BAG 2.0 extract).
 
-Gebeurtenissen (vanaf 2012, alleen gerealiseerde voorkomens: status 'in gebruik' of 'buiten gebruik', geen inactieve correcties):
+Gebeurtenissen (vanaf 2015, alleen gerealiseerde voorkomens: status 'in gebruik' of 'buiten gebruik', geen inactieve correcties):
   functiewijziging  bestaand verblijfsobject krijgt woonfunctie (eerder alleen een andere functie, bijv. kantoor of winkel)
   transformatie     nieuw woon-verblijfsobject in een bestaand pand waarin eerder een niet-woonfunctie zat
   splitsing         nieuw woon-verblijfsobject in een bestaand pand dat al alleen woningen had (splitsing / extra woning)
-Een pand telt als 'bestaand' als het eerste gerealiseerde verblijfsobject minstens 365 dagen eerder in gebruik was.
+Een pand telt als 'bestaand' als het eerste gerealiseerde verblijfsobject minstens 365 dagen eerder in gebruik was
+en het oorspronkelijk bouwjaar van het pand minstens 2 jaar voor de nieuwe woning ligt (sluit gefaseerde nieuwbouw uit).
 Dit volgt de CBS-definitie van woningtransformatie zo dicht mogelijk, maar blijft een afleiding uit registratiedata.
 
 Gebruik: transformaties.py <lvbag-extract-nl.zip> <uitvoermap>
@@ -14,7 +15,7 @@ import sys, os, io, re, json, zipfile, subprocess, tempfile, datetime as dt, col
 from lxml import etree
 
 EXTRACT, OUT = sys.argv[1], sys.argv[2]
-SINCE = os.environ.get('SINCE', '2012-01-01')
+SINCE = os.environ.get('SINCE', '2015-01-01')
 WORK = tempfile.mkdtemp(prefix='bag-', dir=os.environ.get('WORKDIR', '.'))
 REAL = {'Verblijfsobject in gebruik', 'Verblijfsobject in gebruik (niet ingemeten)', 'Verblijfsobject buiten gebruik'}
 outer = zipfile.ZipFile(EXTRACT)
@@ -125,6 +126,18 @@ with open(pv_tsv) as f:
         group.append(p)
     pand_events(group)
 os.remove(pv_tsv)
+need_pnd = {e[0] for e in events if e[1] != 'functiewijziging'}
+bouwjaar = {}
+for el in objects(r'PND', 'Pand'):
+    i = text(el, 'identificatie')
+    if i in need_pnd:
+        v = voorkomen(el)
+        if not v.get('tijdstipInactief'):
+            b = text(el, 'oorspronkelijkBouwjaar')
+            if b.isdigit(): bouwjaar[i] = int(b)
+before = len(events)
+events = [e for e in events if e[1] == 'functiewijziging' or (e[0] in bouwjaar and bouwjaar[e[0]] <= int(e[2][:4]) - 2)]
+print('nieuwbouw-uitsluiting via bouwjaar:', before, '->', len(events), flush=True)
 print('woningen in gebeurtenissen', len(events), collections.Counter(e[1] for e in events), flush=True)
 
 # 4. adressen erbij

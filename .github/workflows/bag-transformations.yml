@@ -43,7 +43,19 @@ jobs:
           curl -fsSL -A "Mozilla/5.0 woningencheck.nl" -o /tmp/cbs.xlsx "$URL"
           mkdir -p data/bag-transformaties
           python scripts/bag/cbs_transformaties.py /tmp/cbs.xlsx 2025 "$URL" data/bag-transformaties/cbs-gemeenten.json
+      - name: Actuele BAG-levering bepalen
+        id: feed
+        run: |
+          curl -fsSL https://service.pdok.nl/lv/bag/atom/bag.xml -o /tmp/bag.xml
+          echo "key=bag-$(grep -o 'lvbag-extract-nl[^"]*' /tmp/bag.xml | head -1)-$(grep -o '<updated>[^<]*' /tmp/bag.xml | sed -n 3p | tr -dc '0-9')" >> "$GITHUB_OUTPUT"
+      - name: BAG-extract uit cache
+        id: cache
+        uses: actions/cache@v4
+        with:
+          path: /tmp/lvbag-extract-nl.zip
+          key: ${{ steps.feed.outputs.key }}
       - name: BAG-extract downloaden
+        if: steps.cache.outputs.cache-hit != 'true'
         run: |
           curl -fsSL https://service.pdok.nl/lv/bag/atom/bag.xml -o /tmp/bag.xml
           grep -o 'href="[^"]*\.zip"' /tmp/bag.xml | head -20

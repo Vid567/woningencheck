@@ -224,6 +224,8 @@ for k, recs in pc4.items():
     for r in recs: tot[r['t']] += r['n']
     with open(os.path.join(OUT, 'pc4', f'{k}.json'), 'w') as f:
         json.dump({'pc4': k, 'peildatum': peildatum, 'sinds': SINCE[:4], 'totaal': tot, 'gebeurtenissen': recs}, f, ensure_ascii=False, separators=(',', ':'))
+with open(os.path.join(OUT, 'pc4-index.json'), 'w') as f:
+    json.dump(sorted(pc4.keys()), f, separators=(',', ':'))
 with open(os.path.join(OUT, 'gemeenten.json'), 'w') as f:
     json.dump({'peildatum': peildatum, 'sinds': SINCE[:4], 'bron': 'BAG-extract (Kadaster, via PDOK), afgeleid door scripts/bag/transformaties.py',
                'gemeenten': {g: {j: dict(c) for j, c in sorted(y.items())} for g, y in sorted(gem.items())}}, f, ensure_ascii=False, separators=(',', ':'))

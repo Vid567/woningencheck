@@ -31,6 +31,8 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install lxml openpyxl
+      - name: Laatste BAG-verwerking (voor de log)
+        run: date -u
       - name: Ruimte vrijmaken
         run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL && df -h .
       - name: CBS-transformaties per gemeente
@@ -48,7 +50,8 @@ jobs:
           URL=$(grep -o 'href="[^"]*lvbag-extract-nl[^"]*\.zip"' /tmp/bag.xml | head -1 | sed 's/href="//;s/"$//')
           echo "Extract: $URL"
           test -n "$URL"
-          curl -fsSL "$URL" -o /tmp/lvbag-extract-nl.zip
+          sudo apt-get install -y -qq aria2 >/dev/null
+          aria2c -x 8 -s 8 -k 20M --max-tries=10 --retry-wait=10 --summary-interval=60 --console-log-level=warn -d /tmp -o lvbag-extract-nl.zip "$URL"
           ls -la /tmp/lvbag-extract-nl.zip
       - name: Transformaties afleiden
         env:

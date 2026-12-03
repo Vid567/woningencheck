@@ -21,3 +21,11 @@
 .parking-know ul{margin:.4rem 0;padding-left:1.1rem}
 .parking-know small{color:var(--muted)}
 @media(max-width:760px){nav{display:flex}nav a:not(.nav-cta){display:none}}
+.kind{display:inline-block;font-size:.75rem;font-weight:800;border-radius:999px;padding:.08rem .5rem;margin-right:.3rem;vertical-align:middle}
+.kind-yes{background:#e3f4e8;color:#17663a}
+.kind-decided{background:#e6eef8;color:#1d4f86}
+.kind-no{background:#fbe5e5;color:#9b2222}
+.kind-pending{background:#f1f1f1;color:#555}
+.decision-summary{margin:.2rem 0 .5rem}
+.precedent-note{background:#eef7f1;border:1px solid #cfe7d7;border-radius:14px;padding:.85rem 1rem;margin:.8rem 0}
+.precedent-note p{margin:.3rem 0 0}

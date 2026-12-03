@@ -7,127 +7,12 @@
  "caveat": "Verwijzingen naar officiële regelingen, automatisch geselecteerd op titel. Geen juridische conclusie; de regeling zelf en de gemeente zijn leidend. Een ontbrekende regeling betekent niet dat er geen regels zijn: de uitwegregels kunnen in de APV of het omgevingsplan staan.",
  "rawHits": 2550,
  "counts": {
-  "municipalities": 261,
-  "withUitweg": 101,
-  "withParkeernormen": 235,
-  "regulations": 563
+  "municipalities": 228,
+  "withUitweg": 98,
+  "withParkeernormen": 192,
+  "regulations": 349
  },
  "municipalities": {
-  "GM0375": {
-   "municipalityName": "Beverwijk",
-   "uitweg": [
-    {
-     "cvdr": "CVDR736022",
-     "title": "Beleidsregels voor de aanleg van een inrit (2016)",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR736022",
-     "validFrom": "2016-12-15",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR771272",
-     "title": "Aanwijzingsbesluit Parkeren Grote voertuigen",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR771272",
-     "validFrom": "2026-12-03",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR733825",
-     "title": "Aanwijsbesluit parkeren 2025",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR733825",
-     "validFrom": "2025-01-07",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR733708",
-     "title": "Nadere regels parkeren 2025",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR733708",
-     "validFrom": "2025-01-03",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR716087",
-     "title": "Aanwijsbesluit parkeren 2024_3",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR716087",
-     "validFrom": "2024-02-24",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR716086",
-     "title": "Nadere regels parkeren 2024_3",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR716086",
-     "validFrom": "2024-02-24",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR713088",
-     "title": "Aanwijsbesluit parkeren 2024-2",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR713088",
-     "validFrom": "2024-01-03",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR713089",
-     "title": "Nadere regels parkeren 2024-2",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR713089",
-     "validFrom": "2024-01-03",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR702551",
-     "title": "Nota Parkeernormen en Afkoopregeling Parkeren 2024",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR702551",
-     "validFrom": "2023-11-01",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR642466",
-     "title": "Besluit van de gemeenteraad van de gemeente Beverwijk houdende regels omtrent de nota parkeernormen en afkoopregeling parkeren 2020",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR642466",
-     "validFrom": "2020-07-16",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR491696",
-     "title": "Besluit van het college van burgemeester en wethouders van de gemeente Beverwijk houdende regels omtrent parkeren Aanwijsbesluit parkeren 2019",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR491696",
-     "validFrom": "2019-03-01",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR491699",
-     "title": "Besluit van het college van burgemeester en wethouders van de gemeente Beverwijk houdende regels omtrent nadere regels parkeren 2019",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR491699",
-     "validFrom": "2019-03-01",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
   "GM1896": {
    "municipalityName": "Zwartewaterland",
    "uitweg": [],
@@ -176,39 +61,6 @@
     }
    ]
   },
-  "GM0513": {
-   "municipalityName": "Gouda",
-   "uitweg": [],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR735240",
-     "title": "Aanwijzing gebieden betaald en vergunning parkeren Gouda 2025",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR735240",
-     "validFrom": "2026-11-26",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR716567",
-     "title": "Uitvoeringsbesluit Parkeren Gouda",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR716567",
-     "validFrom": "2026-03-25",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR745340",
-     "title": "Programma Parkeren",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR745340",
-     "validFrom": "2025-10-14",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "ja"
-    }
-   ]
-  },
   "GM0281": {
    "municipalityName": "Tiel",
    "uitweg": [
@@ -224,39 +76,12 @@
    ],
    "parkeernormen": [
     {
-     "cvdr": "CVDR724581",
-     "title": "Aanwijzingsbesluit parkeren 2024-1",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR724581",
-     "validFrom": "2024-11-01",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR698504",
-     "title": "Uitvoeringsbesluit parkeren Tiel 2023-1",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR698504",
-     "validFrom": "2023-07-08",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
      "cvdr": "CVDR672908",
      "title": "Nota Parkeernormen Tiel 2022",
      "url": "https://lokaleregelgeving.overheid.nl/CVDR672908",
      "validFrom": "2022-02-17",
      "validUntil": null,
      "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR644857",
-     "title": "Besluit van het college van burgemeester en wethouders van de gemeente Tiel houdende regels omtrent het parkeren van grote voertuigen met het oog op de verdeling van de beschikbare parkeerruimte",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR644857",
-     "validFrom": "2020-11-01",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
     }
    ]
@@ -280,91 +105,6 @@
      "title": "Nota Parkeernormen 2025 Gemeente Veldhoven",
      "url": "https://lokaleregelgeving.overheid.nl/CVDR769837",
      "validFrom": "2026-11-20",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR766263",
-     "title": "Aanwijzingsbesluit ex artikel 5:7 Apv (Parkeren grote voertuigen)",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR766263",
-     "validFrom": "2026-09-08",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
-  "GM0503": {
-   "municipalityName": "Delft",
-   "uitweg": [],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR733452",
-     "title": "Uitvoeringsbesluit Parkeren Delft 2025",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR733452",
-     "validFrom": "2026-11-20",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR714401",
-     "title": "Beleidsregels Parkeernormen Delft 2023",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR714401",
-     "validFrom": "2024-01-26",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
-  "GM0917": {
-   "municipalityName": "Heerlen",
-   "uitweg": [
-    {
-     "cvdr": "CVDR746208",
-     "title": "Beleidsregels Uitwegen Heerlen 2025",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR746208",
-     "validFrom": "2025-11-06",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR769680",
-     "title": "Aanwijzingsbesluit betaald en vergunning parkeren 2027",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR769680",
-     "validFrom": "2026-11-20",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR754658",
-     "title": "Aanwijzingsbesluit parkeren grote voertuigen 2026",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR754658",
-     "validFrom": "2026-01-01",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR695967",
-     "title": "Gemeente Heerlen - Intrekking en vervanging \"Aanwijzingsbesluit van burgemeester en wethouders van Heerlen houdende bepalingen omtrent betaald en vergunning parkeren 2022\".",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR695967",
-     "validFrom": "2023-05-18",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR669377",
-     "title": "Aanwijzingsbesluit van burgmeester en wethouders van Heerlen houdende bepalingen omtrent betaald en vergunning parkeren (Aanwijzingsbesluit betaald en vergunning parkeren 2022)",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR669377",
-     "validFrom": "2022-01-01",
      "validUntil": null,
      "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
@@ -392,100 +132,6 @@
      "validUntil": null,
      "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR680633",
-     "title": "Gemeente Rhenen - Uitvoeringsbesluit Parkeren benedenstad Rhenen 2022",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR680633",
-     "validFrom": "2022-08-25",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR678899",
-     "title": "Gemeente Rhenen – AANWIJZINGSBESLUIT VERBOD PARKEREN VAN GROTE VOERTUIGEN (ARTIKEL 5:8 APV)",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR678899",
-     "validFrom": "2019-09-06",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
-  "GM1771": {
-   "municipalityName": "Geldrop-Mierlo",
-   "uitweg": [
-    {
-     "cvdr": "CVDR664310",
-     "title": "Beleidsregels uitwegen gemeente Geldrop-Mierlo 2021",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR664310",
-     "validFrom": "2021-11-18",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR743726",
-     "title": "Aanwijzingsbesluit Parkeren 2025, gemeente Geldrop-Mierlo",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR743726",
-     "validFrom": "2026-11-14",
-     "validUntil": null,
-     "ratifiedBy": "gemandateerde functionaris",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR689926",
-     "title": "Nota Parkeernormen Geldrop-Mierlo",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR689926",
-     "validFrom": "2023-01-03",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
-  "GM0758": {
-   "municipalityName": "Breda",
-   "uitweg": [],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR767325",
-     "title": "Aanwijzingsbesluit parkeren 2026",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR767325",
-     "validFrom": "2026-11-07",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR727223",
-     "title": "Beleidsregels invoering gereguleerd parkeren Breda 2024",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR727223",
-     "validFrom": "2024-12-01",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR658672",
-     "title": "Besluit van de gemeenteraad van de gemeente Breda houdende regels omtrent het parkeerbeleid",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR658672",
-     "validFrom": "2021-06-11",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR178136",
-     "title": "Beleid met betrekking tot parkeren en verstrekking en intrekking van toegangspassen Stadserf 2012",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR178136",
-     "validFrom": "2014-05-24",
-     "validUntil": null,
-     "ratifiedBy": "gemandateerde functionaris",
-     "omgevingswet": "nee"
     }
    ]
   },
@@ -500,117 +146,6 @@
      "validFrom": "2026-11-05",
      "validUntil": null,
      "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
-  "GM0599": {
-   "municipalityName": "Rotterdam",
-   "uitweg": [],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR753321",
-     "title": "Uitvoeringsbesluit Parkeren Rotterdam 2026",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR753321",
-     "validFrom": "2026-11-01",
-     "validUntil": "2027-01-01",
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR348717",
-     "title": "Uitvoeringsbesluit parkeren Rotterdam 2015",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR348717",
-     "validFrom": "2015-01-01",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR20219",
-     "title": "Geldigheid bezoekersdagdeelvergunningen parkeren",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR20219",
-     "validFrom": "2007-03-22",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
-  "GM0402": {
-   "municipalityName": "Hilversum",
-   "uitweg": [],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR766448",
-     "title": "1e Wijziging Aanwijzingsbesluit Parkeren 2026",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR766448",
-     "validFrom": "2026-11-01",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR761144",
-     "title": "BELEIDSREGEL MOBILITEIT EN PARKEREN BUURTSCHAP CRAILO (HERZIENING 2026)",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR761144",
-     "validFrom": "2026-05-01",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR743735",
-     "title": "2e Wijziging Aanwijzingsbesluit Parkeren 2025. Hilversum",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR743735",
-     "validFrom": "2025-09-04",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR716852",
-     "title": "1e Wijziging Aanwijzingsbesluit Parkeren 2024",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR716852",
-     "validFrom": "2024-03-11",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR703881",
-     "title": "Nota parkeernormen 2023. Hilversum",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR703881",
-     "validFrom": "2023-11-16",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR700139",
-     "title": "Parkeerbeleid Hilversum 2023. Hilversum",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR700139",
-     "validFrom": "2023-08-11",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR699953",
-     "title": "1e wijziging Aanwijzingsbesluit Parkeren 2023. Hilversum",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR699953",
-     "validFrom": "2023-08-03",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR682968",
-     "title": "Parkeernota Hilversum 2017.",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR682968",
-     "validFrom": "2017-06-07",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
      "omgevingswet": "nee"
     }
    ]
@@ -636,15 +171,6 @@
      "validFrom": "2026-10-29",
      "validUntil": null,
      "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR637420",
-     "title": "Beleidsregel van het college van burgemeester en wethouders van de gemeente Culemborg houdende regels omtrent parkeren",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR637420",
-     "validFrom": "2020-02-20",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
     }
    ]
@@ -695,15 +221,6 @@
      "validUntil": null,
      "ratifiedBy": "gemeenteraad",
      "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR434341",
-     "title": "Verleningsvoorschriften Parkeren Lelystad 2017",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR434341",
-     "validFrom": "2018-04-05",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
     }
    ]
   },
@@ -726,196 +243,6 @@
      "title": "Beleidsregel van het college van burgemeester en wethouders van de gemeente Waadhoeke houdende regels omtrent parkeernormen",
      "url": "https://lokaleregelgeving.overheid.nl/CVDR653685",
      "validFrom": "2026-10-10",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
-  "GM0090": {
-   "municipalityName": "Smallingerland",
-   "uitweg": [],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR767352",
-     "title": "Mandaatbesluit P1 inzake parkeren 2026 Smallingerland",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR767352",
-     "validFrom": "2026-10-06",
-     "validUntil": null,
-     "ratifiedBy": "gemandateerde functionaris",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR678822",
-     "title": "Aanwijzingsbesluit parkeren grote voertuigen",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR678822",
-     "validFrom": "2008-06-01",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
-  "GM0537": {
-   "municipalityName": "Katwijk",
-   "uitweg": [],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR747792",
-     "title": "Nadere regels parkeren 2026 – gemeente Katwijk",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR747792",
-     "validFrom": "2026-10-01",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR658880",
-     "title": "Besluit van het college van burgemeester en wethouders van de gemeente Katwijk houdende regels omtrent de parkeernormen",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR658880",
-     "validFrom": "2021-06-18",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR642471",
-     "title": "Aanwijzingsbesluit parkeren van grote voertuigen op grond van artikel 5:8 lid 1 Algemene Plaatselijke Verordening Katwijk 2014",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR642471",
-     "validFrom": "2020-07-17",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
-  "GM0828": {
-   "municipalityName": "Oss",
-   "uitweg": [],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR764533",
-     "title": "Uitwerkingsbesluit Parkeren Oss en Ravenstein 2026",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR764533",
-     "validFrom": "2026-10-01",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR704616",
-     "title": "Nota Parkeernormen Oss 2023",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR704616",
-     "validFrom": "2023-11-28",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR659021",
-     "title": "Parkeerbeleidsplan Oss",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR659021",
-     "validFrom": "2015-01-08",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
-  "GM0153": {
-   "municipalityName": "Enschede",
-   "uitweg": [
-    {
-     "cvdr": "CVDR657031",
-     "title": "Nadere regels aanleggen van uitwegen gemeente Enschede",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR657031",
-     "validFrom": "2021-05-01",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR766969",
-     "title": "Aanwijzingsbesluit parkeren september 2026",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR766969",
-     "validFrom": "2026-09-30",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR742326",
-     "title": "Nota Parkeernormen gemeente Enschede 2025",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR742326",
-     "validFrom": "2025-07-16",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR683547",
-     "title": "Verordening Parkeren 2023",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR683547",
-     "validFrom": "2023-01-01",
-     "validUntil": "2027-01-01",
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR657028",
-     "title": "Besluit parkeren van grote voertuigen",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR657028",
-     "validFrom": "2021-05-01",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
-  "GM1961": {
-   "municipalityName": "Vijfheerenlanden",
-   "uitweg": [],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR766845",
-     "title": "Aanwijzingsbesluit parkeren grote voertuigen gemeente Vijfheerenlanden 2026",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR766845",
-     "validFrom": "2026-09-25",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR760709",
-     "title": "Beleidsplan Parkeren 2026",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR760709",
-     "validFrom": "2026-04-22",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR758271",
-     "title": "Nota parkeernormen 2026",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR758271",
-     "validFrom": "2026-03-07",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
-  "GM0437": {
-   "municipalityName": "Ouder-Amstel",
-   "uitweg": [],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR766395",
-     "title": "Aanwijzingsbesluit instellen gefiscaliseerd parkeren aan De Passage (Flexwoningen) in de gemeente Ouder-Amstel",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR766395",
-     "validFrom": "2026-09-12",
      "validUntil": null,
      "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
@@ -998,39 +325,6 @@
     }
    ]
   },
-  "GM0772": {
-   "municipalityName": "Eindhoven",
-   "uitweg": [],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR757145",
-     "title": "AANWIJSBESLUIT PARKEREN",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR757145",
-     "validFrom": "2026-07-30",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR761687",
-     "title": "Nota parkeernormen 2024",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR761687",
-     "validFrom": "2026-05-13",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR757153",
-     "title": "UITWERKINGSBESLUIT PARKEREN",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR757153",
-     "validFrom": "2026-04-15",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
   "GM0312": {
    "municipalityName": "Bunnik",
    "uitweg": [
@@ -1070,30 +364,12 @@
      "omgevingswet": "ja"
     },
     {
-     "cvdr": "CVDR761080",
-     "title": "Aanwijzingsbesluit parkeren grote voertuigen 2026",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR761080",
-     "validFrom": "2026-04-30",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
      "cvdr": "CVDR637122",
      "title": "Beleidsregel van de gemeenteraad van de gemeente Vlaardingen houdende regels omtrent parkeernormen (Beleidsregel Parkeernormen 2019)",
      "url": "https://lokaleregelgeving.overheid.nl/CVDR637122",
      "validFrom": "2020-02-12",
      "validUntil": null,
      "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR192983",
-     "title": "Aanwijzingsbesluit belanghebbenden parkeren havenkantoor",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR192983",
-     "validFrom": "2012-06-21",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
     }
    ]
@@ -1128,15 +404,6 @@
      "validUntil": null,
      "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR343081",
-     "title": "Visie Parkeren Urk 2014",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR343081",
-     "validFrom": "2014-10-01",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
     }
    ]
   },
@@ -1151,15 +418,6 @@
      "validFrom": "2026-07-04",
      "validUntil": null,
      "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR749735",
-     "title": "Aanwijzingsbesluit parkeren 2026",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR749735",
-     "validFrom": "2026-01-01",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
     }
    ]
@@ -1197,15 +455,6 @@
      "title": "Parkeernormen gemeente Waterland 2024",
      "url": "https://lokaleregelgeving.overheid.nl/CVDR735394",
      "validFrom": "2025-02-14",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR470624",
-     "title": "Besluit van het college van burgemeester en wethouders van de gemeente Waterland houdende regels omtrent parkeren Aanwijzingsbesluit parkeren Waterland 2017",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR470624",
-     "validFrom": "2017-11-08",
      "validUntil": null,
      "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
@@ -1252,63 +501,6 @@
    ],
    "parkeernormen": []
   },
-  "GM1942": {
-   "municipalityName": "Gooise Meren",
-   "uitweg": [],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR762415",
-     "title": "Beleidsregel mobiliteit en parkeren Buurtschap Crailo",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR762415",
-     "validFrom": "2026-06-05",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
-  "GM1884": {
-   "municipalityName": "Kaag en Braassem",
-   "uitweg": [],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR762397",
-     "title": "Programma Vereveningsfondsen 2026 Betaalbare woningbouw en Parkeren",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR762397",
-     "validFrom": "2026-06-05",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR740925",
-     "title": "Herziening Nota Parkeernormen 2018",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR740925",
-     "validFrom": "2025-06-24",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR673637",
-     "title": "Regeling Parkeervoorzieningen voor mensen met een handicap 2022 gemeente Kaag en Braassem",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR673637",
-     "validFrom": "2022-03-02",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR639565",
-     "title": "Wijziging Aanwijzingsbesluit parkeren grote voertuigen",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR639565",
-     "validFrom": "2021-01-01",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
   "GM0451": {
    "municipalityName": "Uithoorn",
    "uitweg": [],
@@ -1318,57 +510,6 @@
      "title": "Beleidsregels Parkeernormen Uithoorn",
      "url": "https://lokaleregelgeving.overheid.nl/CVDR722197",
      "validFrom": "2026-06-04",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR394058",
-     "title": "Aanwijzingsbesluit parkeren van grote voertuigen",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR394058",
-     "validFrom": "2006-01-12",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
-  "GM0361": {
-   "municipalityName": "Alkmaar",
-   "uitweg": [],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR760997",
-     "title": "Aanwijzingsbesluit Parkeren 2026-Versie 2",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR760997",
-     "validFrom": "2026-06-01",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR761000",
-     "title": "Uitwerkingsbesluit Parkeren 2026 versie 2",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR761000",
-     "validFrom": "2026-06-01",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR475992",
-     "title": "Besluit van het college van burgemeester en wethouders van de gemeente Alkmaar houdende regels omtrent parkeren Aanwijzingsbesluit Parkeren 2018",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR475992",
-     "validFrom": "2018-02-01",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR471450",
-     "title": "Besluit van het college van burgemeester en wethouders van de gemeente Alkmaar houdende Aanwijzingsbesluit parkeren grote voertuigen 2017",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR471450",
-     "validFrom": "2017-11-08",
      "validUntil": null,
      "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
@@ -1386,6 +527,21 @@
      "validFrom": "2026-05-27",
      "validUntil": null,
      "ratifiedBy": "gemeenteraad",
+     "omgevingswet": "nee"
+    }
+   ]
+  },
+  "GM0772": {
+   "municipalityName": "Eindhoven",
+   "uitweg": [],
+   "parkeernormen": [
+    {
+     "cvdr": "CVDR761687",
+     "title": "Nota parkeernormen 2024",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR761687",
+     "validFrom": "2026-05-13",
+     "validUntil": null,
+     "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
     }
    ]
@@ -1411,33 +567,6 @@
      "validFrom": "2026-05-08",
      "validUntil": null,
      "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR700377",
-     "title": "Hardinxveld-Giessendam: Aanwijzingsbesluit 'parkeren grote voertuigen' 2023",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR700377",
-     "validFrom": "2023-08-29",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR632985",
-     "title": "Aanwijzingsbesluit 'parkeren van grote voertuigen' in de zin van artikel 5:8, tweede lid, van de Algemene plaatselijke verordening gemeente Hardinxveld-Giessendam 2019.",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR632985",
-     "validFrom": "2019-12-24",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR611636",
-     "title": "Hardinxveld-Giessendam: Aanwijzingsbesluit 'parkeren grote voertuigen'",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR611636",
-     "validFrom": "2018-07-18",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
     }
    ]
@@ -1478,15 +607,6 @@
      "validUntil": null,
      "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR753183",
-     "title": "Verordening op het gebruik van parkeerplaatsen en de verlening van vergunningen en abonnementen voor het parkeren",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR753183",
-     "validFrom": "2026-01-01",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
     }
    ]
   },
@@ -1502,33 +622,6 @@
      "validUntil": null,
      "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR717001",
-     "title": "Aanwijsbesluit parkeren van grote voertuigen 2024",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR717001",
-     "validFrom": "2024-03-19",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR705651",
-     "title": "Beheersverordening Parkeren Groningen 2023",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR705651",
-     "validFrom": "2023-12-14",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR672457",
-     "title": "Vastgestelde Beheersverordening Parkeren, Groningen",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR672457",
-     "validFrom": "2022-02-05",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
     }
    ]
   },
@@ -1541,33 +634,6 @@
      "title": "Nota parkeernormen gemeente Kampen",
      "url": "https://lokaleregelgeving.overheid.nl/CVDR643409",
      "validFrom": "2026-04-22",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR751423",
-     "title": "Aanwijzingsbesluit parkeren gemeente Kampen 2026",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR751423",
-     "validFrom": "2026-01-01",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR100394",
-     "title": "Beleidsregels verkeersveiligheid en parkeren",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR100394",
-     "validFrom": "2016-10-27",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR113701",
-     "title": "Aanwijzingsbesluit parkeren grote voertuigen",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR113701",
-     "validFrom": "2012-03-21",
      "validUntil": null,
      "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
@@ -1641,15 +707,6 @@
      "validUntil": null,
      "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR734433",
-     "title": "Aanwijzingsbesluit parkeren Doesburg 2025",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR734433",
-     "validFrom": "2026-01-29",
-     "validUntil": "2027-01-01",
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
     }
    ]
   },
@@ -1665,15 +722,6 @@
      "validUntil": null,
      "ratifiedBy": "gemeenteraad",
      "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR749057",
-     "title": "Besluit parkeren grote voertuigen gemeente Landgraaf 2025",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR749057",
-     "validFrom": "2025-12-11",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
     }
    ]
   },
@@ -1688,15 +736,6 @@
      "validFrom": "2026-03-11",
      "validUntil": null,
      "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR754230",
-     "title": "Verordening op het gebruik van parkeerplaatsen en de verlening van vergunningen voor het parkeren Dordrecht",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR754230",
-     "validFrom": "2026-01-01",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
      "omgevingswet": "nee"
     }
    ]
@@ -1744,6 +783,21 @@
     }
    ]
   },
+  "GM1961": {
+   "municipalityName": "Vijfheerenlanden",
+   "uitweg": [],
+   "parkeernormen": [
+    {
+     "cvdr": "CVDR758271",
+     "title": "Nota parkeernormen 2026",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR758271",
+     "validFrom": "2026-03-07",
+     "validUntil": null,
+     "ratifiedBy": "gemeenteraad",
+     "omgevingswet": "nee"
+    }
+   ]
+  },
   "GM0353": {
    "municipalityName": "IJsselstein",
    "uitweg": [],
@@ -1773,30 +827,12 @@
      "omgevingswet": "nee"
     },
     {
-     "cvdr": "CVDR753769",
-     "title": "Aanwijzingsbesluit parkeren gemeente Kerkrade 2026",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR753769",
-     "validFrom": "2026-01-01",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
      "cvdr": "CVDR726838",
      "title": "Nota Parkeernormen 2024 Gemeente Kerkrade",
      "url": "https://lokaleregelgeving.overheid.nl/CVDR726838",
      "validFrom": "2024-11-19",
      "validUntil": null,
      "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR133325",
-     "title": "Aanwijzingsbesluit parkeren voertuigen langer dan 6 meter of hoger dan 2,40 meter",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR133325",
-     "validFrom": "2008-04-02",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
     }
    ]
@@ -1822,15 +858,6 @@
      "validFrom": "2026-01-30",
      "validUntil": null,
      "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR744398",
-     "title": "Nota Maatwerk Parkeren Middengebied 2024",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR744398",
-     "validFrom": "2025-09-27",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
     }
    ]
@@ -1898,61 +925,10 @@
      "omgevingswet": "nee"
     },
     {
-     "cvdr": "CVDR646828",
-     "title": "Besluit van het college van burgemeester en wethouders van de gemeente Meppel houdende regels omtrent parkeren (Aanwijsbesluit Parkeren 2021 Meppel)",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR646828",
-     "validFrom": "2021-01-01",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR642973",
-     "title": "Besluit van het college van burgemeester en wethouders van de gemeente Meppel houdende regels omtrent het aanwijzingsbesluit verbod parkeren grote voertuigen",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR642973",
-     "validFrom": "2020-07-30",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
      "cvdr": "CVDR630817",
      "title": "Besluit van het college van burgemeester en wethouders van de gemeente Meppel houdende regels omtrent Uitvoeringsregels parkeernormen",
      "url": "https://lokaleregelgeving.overheid.nl/CVDR630817",
      "validFrom": "2019-12-12",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
-  "GM0809": {
-   "municipalityName": "Loon op Zand",
-   "uitweg": [],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR645282",
-     "title": "Aanwijzingsbesluit Parkeren Grote Voertuigen (kern Kaatsheuvel) 2026",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR645282",
-     "validFrom": "2026-02-11",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR645273",
-     "title": "Besluit van het college van burgemeester en wethouders van de gemeente Loon op zand houdende regels omtrent het parkeren van voertuigen (Uitvoeringsbesluit parkeerexcessen Loon op Zand 2020)",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR645273",
-     "validFrom": "2020-11-09",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR679674",
-     "title": "Uitwerking Parkeerbeleid Loon op Zand",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR679674",
-     "validFrom": "2016-06-22",
      "validUntil": null,
      "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
@@ -1980,15 +956,6 @@
      "validFrom": "2026-02-10",
      "validUntil": null,
      "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR397644",
-     "title": "Besluit aanwijzen van wegen waar het verboden is voertuigen die gebruikt worden voor andere dan verkeersdoeleinden langer dan 3 achtereenvolgende dagen te parkeren",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR397644",
-     "validFrom": "2016-03-01",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
     }
    ]
@@ -2046,17 +1013,7 @@
      "omgevingswet": "nee"
     }
    ],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR612543",
-     "title": "Aanwijzingsbesluit parkeren grote voertuigen",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR612543",
-     "validFrom": "2018-09-11",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ]
+   "parkeernormen": []
   },
   "GM0177": {
    "municipalityName": "Raalte",
@@ -2077,15 +1034,6 @@
      "title": "Nota Parkeren en stallen Raalte 2025",
      "url": "https://lokaleregelgeving.overheid.nl/CVDR755175",
      "validFrom": "2026-01-10",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR314865",
-     "title": "Aanwijzingsbesluit parkeren grote voertuigen",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR314865",
-     "validFrom": "2009-12-24",
      "validUntil": null,
      "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
@@ -2116,21 +1064,6 @@
     }
    ]
   },
-  "GM0981": {
-   "municipalityName": "Vaals",
-   "uitweg": [],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR754987",
-     "title": "Aanwijzingsbesluit parkeren grote voertuigen",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR754987",
-     "validFrom": "2026-01-03",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
   "GM1641": {
    "municipalityName": "Maasgouw",
    "uitweg": [],
@@ -2142,63 +1075,6 @@
      "validFrom": "2026-01-01",
      "validUntil": null,
      "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
-  "GM0193": {
-   "municipalityName": "Zwolle",
-   "uitweg": [],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR746265",
-     "title": "Aanwijzingsbesluit gereguleerd parkeren 2026",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR746265",
-     "validFrom": "2026-01-01",
-     "validUntil": "2027-03-01",
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR737248",
-     "title": "Regeling Parkeernormen Zwolle",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR737248",
-     "validFrom": "2025-03-28",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
-  "GM0762": {
-   "municipalityName": "Deurne",
-   "uitweg": [],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR753615",
-     "title": "Uitvoeringsbesluit Parkeren Deurne 2026",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR753615",
-     "validFrom": "2026-01-01",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR629605",
-     "title": "Besluit van de gemeenteraad van de gemeente Deurne houdende regels omtrent parkeernormen (Regeling parkeernormen Deurne 2019)",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR629605",
-     "validFrom": "2019-11-26",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR488444",
-     "title": "Besluit van het college van burgemeester en wethouders van de gemeente Deurne houdende regels omtrent parkeren Aanwijzingsbesluit parkeren grote voertuigen per 1 februari 2013",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR488444",
-     "validFrom": "2016-06-17",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
     }
    ]
@@ -2224,183 +1100,6 @@
      "validFrom": "2026-01-01",
      "validUntil": null,
      "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR611779",
-     "title": "Beheersverordening “Paraplubeheersverordening Parkeren”",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR611779",
-     "validFrom": "2018-07-31",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
-  "GM0867": {
-   "municipalityName": "Waalwijk",
-   "uitweg": [
-    {
-     "cvdr": "CVDR621570",
-     "title": "BELEIDSREGELS UITWEGEN 2019",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR621570",
-     "validFrom": "2019-02-21",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR752277",
-     "title": "Aanwijzingsbesluit gereguleerd parkeren Waalwijk 2026",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR752277",
-     "validFrom": "2026-01-01",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR736549",
-     "title": "Beleidsregel Parkeernormen Waalwijk 2025",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR736549",
-     "validFrom": "2025-03-20",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR697860",
-     "title": "Aanwijzingsbesluit parkeren van grote voertuigen",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR697860",
-     "validFrom": "2000-09-11",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
-  "GM0150": {
-   "municipalityName": "Deventer",
-   "uitweg": [],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR747552",
-     "title": "Aanwijsbesluit gebieden voor belanghebbenden parkeren 2026",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR747552",
-     "validFrom": "2026-01-01",
-     "validUntil": "2027-01-01",
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR383329",
-     "title": "BELEIDSREGELS PARKEREN BESTEMMINGSPLANNEN DEVENTER (versie 2015)",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR383329",
-     "validFrom": "2015-12-15",
-     "validUntil": "2026-12-08",
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR309108",
-     "title": "Beleidsregel Parkeernormen 2013",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR309108",
-     "validFrom": "2014-02-05",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
-  "GM0717": {
-   "municipalityName": "Veere",
-   "uitweg": [
-    {
-     "cvdr": "CVDR740100",
-     "title": "Beleidskader uitwegen gemeente Veere",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR740100",
-     "validFrom": "2025-06-13",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR683859",
-     "title": "Verordening op het gebruik van parkeerplaatsen en de verlening van vergunningen voor het parkeren",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR683859",
-     "validFrom": "2026-01-01",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR743585",
-     "title": "Nota Parkeernormen Gemeente Veere 2024",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR743585",
-     "validFrom": "2025-08-28",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
-  "GM0373": {
-   "municipalityName": "Bergen (NH.)",
-   "uitweg": [
-    {
-     "cvdr": "CVDR724355",
-     "title": "Beleidsregels uitwegen gemeente Bergen NH 2024",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR724355",
-     "validFrom": "2024-09-13",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR752786",
-     "title": "Verordening op het gebruik van parkeerplaatsen en de verlening van vergunningen voor het parkeren Bergen 2026",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR752786",
-     "validFrom": "2026-01-01",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR745041",
-     "title": "Nota Parkeernormen 2025 Gemeente Bergen",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR745041",
-     "validFrom": "2025-10-08",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
-  "GM0826": {
-   "municipalityName": "Oosterhout",
-   "uitweg": [],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR645586",
-     "title": "Besluit van de raad van 27 oktober 2020 tot vaststelling van de 'Verordening op het gebruik van parkeerplaatsen en de verlening van vergunningen voor het parkeren 2021'",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR645586",
-     "validFrom": "2026-01-01",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR684945",
-     "title": "Besluit van de raad van de gemeente Oosterhout van 22 november 2022 tot vaststelling van de \"Nota Parkeernormen 2022\" onder gelijktijdige intrekking van de \"Nota Parkeernormen 2019\"",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR684945",
-     "validFrom": "2022-12-02",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
      "omgevingswet": "nee"
     }
    ]
@@ -2429,39 +1128,6 @@
     }
    ]
   },
-  "GM1924": {
-   "municipalityName": "Goeree-Overflakkee",
-   "uitweg": [],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR749071",
-     "title": "Aanwijzingsbesluit verbod parkeren grote voertuigen Goeree-Overflakkee 2025",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR749071",
-     "validFrom": "2025-12-24",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR308032",
-     "title": "Besluit verboden parkeren voertuigen voor recreatiedoeleinden e.d. Goeree-Overflakkee",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR308032",
-     "validFrom": "2013-03-06",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR307603",
-     "title": "Besluit verbod parkeren voertuigen met als doel deze te verkopen of verhandelen Goeree-Overflakkee",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR307603",
-     "validFrom": "2013-03-06",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
   "GM1696": {
    "municipalityName": "Wijdemeren",
    "uitweg": [],
@@ -2477,49 +1143,6 @@
     }
    ]
   },
-  "GM0106": {
-   "municipalityName": "Assen",
-   "uitweg": [
-    {
-     "cvdr": "CVDR163005",
-     "title": "Beleidsregels uitwegen",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR163005",
-     "validFrom": "2020-09-09",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR707391",
-     "title": "Aanwijzingsbesluit parkeren Gemeente Assen 2024",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR707391",
-     "validFrom": "2025-12-19",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR658759",
-     "title": "Nota parkeernormen Assen",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR658759",
-     "validFrom": "2021-06-15",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR637619",
-     "title": "UITVOERINGSREGELS PARKEREN GEMEENTE ASSEN 2020",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR637619",
-     "validFrom": "2020-02-26",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
   "GM1509": {
    "municipalityName": "Oude IJsselstreek",
    "uitweg": [],
@@ -2529,30 +1152,6 @@
      "title": "Nota parkeernormen Oude IJsselstreek",
      "url": "https://lokaleregelgeving.overheid.nl/CVDR749645",
      "validFrom": "2025-12-12",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
-  "GM0448": {
-   "municipalityName": "Texel",
-   "uitweg": [],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR749206",
-     "title": "Aanwijzingsbesluit parkeren Badweg 2025",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR749206",
-     "validFrom": "2025-12-05",
-     "validUntil": null,
-     "ratifiedBy": "gemandateerde functionaris",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR724645",
-     "title": "Aanwijzingsbesluit parkeren 2024 - 2",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR724645",
-     "validFrom": "2024-09-27",
      "validUntil": null,
      "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
@@ -2585,21 +1184,6 @@
      "validFrom": "2025-11-12",
      "validUntil": null,
      "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
-  "GM0406": {
-   "municipalityName": "Huizen",
-   "uitweg": [],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR746612",
-     "title": "Aanwijzing verbod parkeren grote voertuigen gemeente Huizen",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR746612",
-     "validFrom": "2025-11-12",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
     }
    ]
@@ -2653,6 +1237,21 @@
     }
    ]
   },
+  "GM0917": {
+   "municipalityName": "Heerlen",
+   "uitweg": [
+    {
+     "cvdr": "CVDR746208",
+     "title": "Beleidsregels Uitwegen Heerlen 2025",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR746208",
+     "validFrom": "2025-11-06",
+     "validUntil": null,
+     "ratifiedBy": "college van burgemeester en wethouders",
+     "omgevingswet": "nee"
+    }
+   ],
+   "parkeernormen": []
+  },
   "GM0865": {
    "municipalityName": "Vught",
    "uitweg": [],
@@ -2704,15 +1303,6 @@
      "validUntil": null,
      "ratifiedBy": "gemeenteraad",
      "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR735519",
-     "title": "Aanwijzingsbesluit parkeren grote voertuigen (2023/1988609)",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR735519",
-     "validFrom": "2025-02-14",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
     }
    ]
   },
@@ -2741,6 +1331,31 @@
     }
    ]
   },
+  "GM0373": {
+   "municipalityName": "Bergen (NH.)",
+   "uitweg": [
+    {
+     "cvdr": "CVDR724355",
+     "title": "Beleidsregels uitwegen gemeente Bergen NH 2024",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR724355",
+     "validFrom": "2024-09-13",
+     "validUntil": null,
+     "ratifiedBy": "college van burgemeester en wethouders",
+     "omgevingswet": "nee"
+    }
+   ],
+   "parkeernormen": [
+    {
+     "cvdr": "CVDR745041",
+     "title": "Nota Parkeernormen 2025 Gemeente Bergen",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR745041",
+     "validFrom": "2025-10-08",
+     "validUntil": null,
+     "ratifiedBy": "gemeenteraad",
+     "omgevingswet": "nee"
+    }
+   ]
+  },
   "GM1894": {
    "municipalityName": "Peel en Maas",
    "uitweg": [
@@ -2754,17 +1369,7 @@
      "omgevingswet": "nee"
     }
    ],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR364749",
-     "title": "APV: Aanwijsbesluit parkeren van grote voertuigen (art. 5:8)",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR364749",
-     "validFrom": "2014-05-15",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ]
+   "parkeernormen": []
   },
   "GM0289": {
    "municipalityName": "Wageningen",
@@ -2821,6 +1426,31 @@
     }
    ]
   },
+  "GM0717": {
+   "municipalityName": "Veere",
+   "uitweg": [
+    {
+     "cvdr": "CVDR740100",
+     "title": "Beleidskader uitwegen gemeente Veere",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR740100",
+     "validFrom": "2025-06-13",
+     "validUntil": null,
+     "ratifiedBy": "college van burgemeester en wethouders",
+     "omgevingswet": "nee"
+    }
+   ],
+   "parkeernormen": [
+    {
+     "cvdr": "CVDR743585",
+     "title": "Nota Parkeernormen Gemeente Veere 2024",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR743585",
+     "validFrom": "2025-08-28",
+     "validUntil": null,
+     "ratifiedBy": "college van burgemeester en wethouders",
+     "omgevingswet": "nee"
+    }
+   ]
+  },
   "GM1640": {
    "municipalityName": "Leudal",
    "uitweg": [],
@@ -2856,30 +1486,6 @@
      "validFrom": "2024-05-01",
      "validUntil": null,
      "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
-  "GM0344": {
-   "municipalityName": "Utrecht",
-   "uitweg": [],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR313219",
-     "title": "Verordening op het gebruik van parkeerplaatsen en de verlening van vergunningen voor het parkeren 2014",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR313219",
-     "validFrom": "2025-07-25",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR668780",
-     "title": "Beleidsregel parkeernormen auto 2021 gemeente Utrecht",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR668780",
-     "validFrom": "2025-04-22",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
     }
    ]
@@ -2924,14 +1530,14 @@
     }
    ]
   },
-  "GM0484": {
-   "municipalityName": "Alphen aan den Rijn",
+  "GM0153": {
+   "municipalityName": "Enschede",
    "uitweg": [
     {
-     "cvdr": "CVDR377774",
-     "title": "Uitvoeringsbesluit uitwegen (artikel 2:12, derde lid Algemene Plaatselijke Verordening)",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR377774",
-     "validFrom": "2014-01-23",
+     "cvdr": "CVDR657031",
+     "title": "Nadere regels aanleggen van uitwegen gemeente Enschede",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR657031",
+     "validFrom": "2021-05-01",
      "validUntil": null,
      "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
@@ -2939,28 +1545,25 @@
    ],
    "parkeernormen": [
     {
+     "cvdr": "CVDR742326",
+     "title": "Nota Parkeernormen gemeente Enschede 2025",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR742326",
+     "validFrom": "2025-07-16",
+     "validUntil": null,
+     "ratifiedBy": "college van burgemeester en wethouders",
+     "omgevingswet": "nee"
+    }
+   ]
+  },
+  "GM0484": {
+   "municipalityName": "Alphen aan den Rijn",
+   "uitweg": [],
+   "parkeernormen": [
+    {
      "cvdr": "CVDR742276",
      "title": "Parkeernota 2025",
      "url": "https://lokaleregelgeving.overheid.nl/CVDR742276",
      "validFrom": "2025-07-10",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR693313",
-     "title": "Verordening Bedrijven Investeringszone (BIZ) parkeren centrum Alphen aan den Rijn 2023-2027",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR693313",
-     "validFrom": "2023-03-11",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR648425",
-     "title": "Verordening op het gebruik van parkeerplaatsen en de verlening van vergunningen voor het parkeren",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR648425",
-     "validFrom": "2021-01-01",
      "validUntil": null,
      "ratifiedBy": "gemeenteraad",
      "omgevingswet": "nee"
@@ -3014,15 +1617,6 @@
      "validUntil": null,
      "ratifiedBy": "gemeenteraad",
      "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR55452",
-     "title": "Parkeren van grote voertuigen in bebouwde kommen.",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR55452",
-     "validFrom": "1997-04-01",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
     }
    ]
   },
@@ -3041,76 +1635,24 @@
     }
    ]
   },
-  "GM1992": {
-   "municipalityName": "Voorne aan Zee",
+  "GM1884": {
+   "municipalityName": "Kaag en Braassem",
    "uitweg": [],
    "parkeernormen": [
     {
-     "cvdr": "CVDR741176",
-     "title": "Aanwijzingsbesluit parkeren grote voertuigen",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR741176",
-     "validFrom": "2025-07-01",
+     "cvdr": "CVDR740925",
+     "title": "Herziening Nota Parkeernormen 2018",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR740925",
+     "validFrom": "2025-06-24",
      "validUntil": null,
      "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
     },
     {
-     "cvdr": "CVDR700221",
-     "title": "Nota parkeernormen gemeente Voorne aan Zee",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR700221",
-     "validFrom": "2023-08-19",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
-  "GM1980": {
-   "municipalityName": "Dijk en Waard",
-   "uitweg": [
-    {
-     "cvdr": "CVDR684197",
-     "title": "Beleidsregels uitwegen gemeente Dijk en Waard",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR684197",
-     "validFrom": "2022-11-25",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR732067",
-     "title": "Aanwijzings- en vaststellingsbesluit Parkeren Dijk en Waard 2025",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR732067",
-     "validFrom": "2025-06-14",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR720263",
-     "title": "Integraal parkeerbeleid 2024 - 2030",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR720263",
-     "validFrom": "2024-05-30",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR691082",
-     "title": "Nota Parkeernormen 2022",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR691082",
-     "validFrom": "2023-01-18",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR688710",
-     "title": "Beleidsregels voor het parkeren van grote voertuigen Dijk en Waard 2022",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR688710",
-     "validFrom": "2022-12-29",
+     "cvdr": "CVDR673637",
+     "title": "Regeling Parkeervoorzieningen voor mensen met een handicap 2022 gemeente Kaag en Braassem",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR673637",
+     "validFrom": "2022-03-02",
      "validUntil": null,
      "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
@@ -3153,15 +1695,6 @@
      "validUntil": null,
      "ratifiedBy": "gemeenteraad",
      "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR665654",
-     "title": "Aanwijzingsbesluit Parkeren grote voertuigen o.g.v. Algemene Plaatselijke Verordening Leiderdorp 2020",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR665654",
-     "validFrom": "2021-12-04",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
     }
    ]
   },
@@ -3189,15 +1722,6 @@
      "title": "Beleidsregel Parkeernormen Dongen 2025",
      "url": "https://lokaleregelgeving.overheid.nl/CVDR739913",
      "validFrom": "2025-05-30",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR456041",
-     "title": "Uitvoeringsbesluit APV gemeente Dongen, Parkeren van grote voertuigen",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR456041",
-     "validFrom": "2013-12-20",
      "validUntil": null,
      "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
@@ -3240,39 +1764,6 @@
      "validFrom": "2025-05-23",
      "validUntil": null,
      "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
-  "GM0301": {
-   "municipalityName": "Zutphen",
-   "uitweg": [],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR739372",
-     "title": "Aanwijzingsbesluit parkeren grote voertuigen gemeente Zutphen 2025",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR739372",
-     "validFrom": "2025-05-22",
-     "validUntil": null,
-     "ratifiedBy": "gemandateerde functionaris",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR41992",
-     "title": "Reglement parkeren grote voertuigen parkeerplaats Lage Weide",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR41992",
-     "validFrom": "2005-05-19",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR20184",
-     "title": "Verordening op het gebruik van parkeerplaatsen en de verlening van vergunningen voor het parkeren",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR20184",
-     "validFrom": "1992-09-01",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
      "omgevingswet": "nee"
     }
    ]
@@ -3320,17 +1811,7 @@
      "omgevingswet": "nee"
     }
    ],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR714079",
-     "title": "Aanwijzing parkeren grote voertuigen",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR714079",
-     "validFrom": "2024-01-19",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ]
+   "parkeernormen": []
   },
   "GM0228": {
    "municipalityName": "Ede",
@@ -3354,15 +1835,6 @@
      "validUntil": null,
      "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR646202",
-     "title": "Besluit van het college van burgemeester en wethouders van de gemeente Ede houdende regels omtrent het parkeren van grote voertuigen (Aanwijzingsbesluit parkeren grote voertuigen Ede)",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR646202",
-     "validFrom": "2020-11-19",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
     }
    ]
   },
@@ -3381,34 +1853,30 @@
     }
    ]
   },
-  "GM0938": {
-   "municipalityName": "Meerssen",
-   "uitweg": [
+  "GM0344": {
+   "municipalityName": "Utrecht",
+   "uitweg": [],
+   "parkeernormen": [
     {
-     "cvdr": "CVDR738275",
-     "title": "Uitvoeringsbesluit bij artikel 5.2 Verordening fysieke leefomgeving het maken of veranderen van een uitweg",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR738275",
-     "validFrom": "2025-04-18",
+     "cvdr": "CVDR668780",
+     "title": "Beleidsregel parkeernormen auto 2021 gemeente Utrecht",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR668780",
+     "validFrom": "2025-04-22",
      "validUntil": null,
      "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
     }
-   ],
+   ]
+  },
+  "GM0193": {
+   "municipalityName": "Zwolle",
+   "uitweg": [],
    "parkeernormen": [
     {
-     "cvdr": "CVDR699053",
-     "title": "Nota parkeerbeleid Meerssen 2022-2025",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR699053",
-     "validFrom": "2023-07-20",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR227305",
-     "title": "Beleidsregel van het college van burgemeester en wethouders van de gemeente Meerssen houdende regels omtrent parkeren in de voortuin",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR227305",
-     "validFrom": "2003-07-01",
+     "cvdr": "CVDR737248",
+     "title": "Regeling Parkeernormen Zwolle",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR737248",
+     "validFrom": "2025-03-28",
      "validUntil": null,
      "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
@@ -3446,62 +1914,30 @@
      "validUntil": null,
      "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
-    },
+    }
+   ]
+  },
+  "GM0867": {
+   "municipalityName": "Waalwijk",
+   "uitweg": [
     {
-     "cvdr": "CVDR659660",
-     "title": "Besluit van het college van burgemeester en wethouders van de gemeente Haarlemmermeer houdende regels omtrent het parkeren van grote voertuigen (Aanwijzingsbesluit parkeren grote voertuigen Haarlemmermeer 2021)",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR659660",
-     "validFrom": "2021-06-05",
+     "cvdr": "CVDR621570",
+     "title": "BELEIDSREGELS UITWEGEN 2019",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR621570",
+     "validFrom": "2019-02-21",
      "validUntil": null,
      "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
     }
-   ]
-  },
-  "GM0363": {
-   "municipalityName": "Amsterdam",
-   "uitweg": [],
+   ],
    "parkeernormen": [
     {
-     "cvdr": "CVDR737041",
-     "title": "Algemeen ondermandaatbesluit en vervangingsregeling Amsterdam – Parkeren",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR737041",
-     "validFrom": "2025-03-25",
-     "validUntil": null,
-     "ratifiedBy": "gemandateerde functionaris",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR414572",
-     "title": "ALGEMEEN - Mandateren van het college voor het afwijken van de parkeernormen in ruimtelijke projecten",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR414572",
-     "validFrom": "2016-07-07",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
-  "GM0556": {
-   "municipalityName": "Maassluis",
-   "uitweg": [],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR737027",
-     "title": "Aanwijzingsbesluit parkeren grote voertuigen 2025",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR737027",
-     "validFrom": "2025-03-22",
+     "cvdr": "CVDR736549",
+     "title": "Beleidsregel Parkeernormen Waalwijk 2025",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR736549",
+     "validFrom": "2025-03-20",
      "validUntil": null,
      "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR687043",
-     "title": "Beleidsregel parkeren Maasluis 2022",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR687043",
-     "validFrom": "2022-12-23",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
      "omgevingswet": "nee"
     }
    ]
@@ -3579,31 +2015,6 @@
      "validUntil": null,
      "ratifiedBy": "gemeenteraad",
      "omgevingswet": "nee"
-    }
-   ]
-  },
-  "GM0243": {
-   "municipalityName": "Harderwijk",
-   "uitweg": [
-    {
-     "cvdr": "CVDR674825",
-     "title": "Beleidsregels uitwegen Harderwijk",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR674825",
-     "validFrom": "2022-03-29",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR735914",
-     "title": "Omgevingsprogramma bouw en infrastructuur, onderdeel parkeren",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR735914",
-     "validFrom": "2025-02-26",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "ja"
     }
    ]
   },
@@ -3716,63 +2127,6 @@
     }
    ]
   },
-  "GM0642": {
-   "municipalityName": "Zwijndrecht",
-   "uitweg": [],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR729936",
-     "title": "Verordening op het gebruik van parkeerplaatsen en de verlening van vergunningen voor het parkeren 2025",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR729936",
-     "validFrom": "2025-01-01",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR682676",
-     "title": "Beleidsregel Parkeren Stationskwartier Zwijndrecht",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR682676",
-     "validFrom": "2022-10-29",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
-  "GM0546": {
-   "municipalityName": "Leiden",
-   "uitweg": [],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR731829",
-     "title": "Nadere voorschriften met betrekking tot het gebruik van parkeerplaatsen en de verlening van vergunningen voor het parkeren",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR731829",
-     "validFrom": "2024-12-25",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR722310",
-     "title": "Verordening op het gebruik van parkeerplaatsen en de verlening van vergunningen voor het parkeren gemeente Leiden 2024",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR722310",
-     "validFrom": "2024-07-12",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR642920",
-     "title": "Beleidsregel van het college van burgemeester en wethouders van de gemeente Leiden houdende regels omtrent de parkeernormen (Beleidsregels Parkeernormen Leiden 2020)",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR642920",
-     "validFrom": "2020-10-21",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
   "GM1525": {
    "municipalityName": "Teylingen",
    "uitweg": [],
@@ -3825,81 +2179,6 @@
      "validUntil": null,
      "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR643922",
-     "title": "Aanwijzing plaatsen en wegen verbod parkeren grote voertuigen (artikel 5:8 APV Buren)",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR643922",
-     "validFrom": "2020-09-17",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
-  "GM0203": {
-   "municipalityName": "Barneveld",
-   "uitweg": [],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR729462",
-     "title": "Nadere regels parkeren gemeente Barneveld",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR729462",
-     "validFrom": "2024-12-17",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR660301",
-     "title": "Besluit van de raad van de gemeente Barneveld tot vaststelling van beleidsregels betreffende parkeernormen (Nota Parkeernormen 2020 gemeente Barneveld)",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR660301",
-     "validFrom": "2021-07-16",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
-  "GM0345": {
-   "municipalityName": "Veenendaal",
-   "uitweg": [],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR731612",
-     "title": "Notitie Spelregels Parkeren Tuinstraat",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR731612",
-     "validFrom": "2024-12-03",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR658981",
-     "title": "Aanwijzingsbesluit parkeren Veenendaal",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR658981",
-     "validFrom": "2024-01-01",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR695470",
-     "title": "WIJZIGINGSBESLUIT NOTITIE PARKEERNORMEN VEENENDAAL 2020",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR695470",
-     "validFrom": "2023-05-01",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR647107",
-     "title": "Aanwijzingsbesluit parkeren en afwikkeling claim Q-Park",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR647107",
-     "validFrom": "2020-12-03",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
     }
    ]
   },
@@ -3945,24 +2224,6 @@
      "omgevingswet": "nee"
     },
     {
-     "cvdr": "CVDR61578",
-     "title": "Verordening Parkeren Helmond 2010",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR61578",
-     "validFrom": "2010-01-01",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR70255",
-     "title": "Uitvoeringsbesluit aanwijzing plaatsen parkeren grote voertuigen Helmond 2008",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR70255",
-     "validFrom": "2008-01-01",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
      "cvdr": "CVDR57879",
      "title": "Notitie evaluatie parkeernota \"Evaluatie parkeren in het centrum\"",
      "url": "https://lokaleregelgeving.overheid.nl/CVDR57879",
@@ -3992,15 +2253,6 @@
      "title": "Beleidsregels Parkeernormen 2018",
      "url": "https://lokaleregelgeving.overheid.nl/CVDR677770",
      "validFrom": "2018-01-09",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR382864",
-     "title": "Aanwijzingsbesluit parkeren van grote voertuigen 2016",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR382864",
-     "validFrom": "2016-02-05",
      "validUntil": null,
      "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
@@ -4036,30 +2288,6 @@
     }
    ],
    "parkeernormen": []
-  },
-  "GM0575": {
-   "municipalityName": "Noordwijk",
-   "uitweg": [],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR651433",
-     "title": "Besluit van de gemeenteraad van de gemeente Noordwijk houdende regels omtrent parkeren",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR651433",
-     "validFrom": "2024-10-08",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR304885",
-     "title": "Nota parkeren en stallen Noordwijk 2013",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR304885",
-     "validFrom": "2013-05-29",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ]
   },
   "GM0232": {
    "municipalityName": "Epe",
@@ -4148,24 +2376,6 @@
      "validUntil": null,
      "ratifiedBy": "gemeenteraad",
      "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR620047",
-     "title": "Besluit parkeren grote voertuigen Bernheze",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR620047",
-     "validFrom": "2019-01-09",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR620000",
-     "title": "Besluit parkeren voertuigen voor recreatiedoeleinden e.d. Bernheze",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR620000",
-     "validFrom": "2019-01-09",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
     }
    ]
   },
@@ -4231,15 +2441,6 @@
      "validUntil": null,
      "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR3362",
-     "title": "Besluit betreffende het parkeren van grote voertuigen binnen de bebouwde kom",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR3362",
-     "validFrom": "2004-08-10",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
     }
    ]
   },
@@ -4285,12 +2486,37 @@
      "validUntil": null,
      "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
+    }
+   ]
+  },
+  "GM1980": {
+   "municipalityName": "Dijk en Waard",
+   "uitweg": [
+    {
+     "cvdr": "CVDR684197",
+     "title": "Beleidsregels uitwegen gemeente Dijk en Waard",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR684197",
+     "validFrom": "2022-11-25",
+     "validUntil": null,
+     "ratifiedBy": "college van burgemeester en wethouders",
+     "omgevingswet": "nee"
+    }
+   ],
+   "parkeernormen": [
+    {
+     "cvdr": "CVDR720263",
+     "title": "Integraal parkeerbeleid 2024 - 2030",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR720263",
+     "validFrom": "2024-05-30",
+     "validUntil": null,
+     "ratifiedBy": "gemeenteraad",
+     "omgevingswet": "nee"
     },
     {
-     "cvdr": "CVDR1338",
-     "title": "Verordening op het gebruik van parkeerplaatsen en de verlening van vergunningen voor het parkeren 1998",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR1338",
-     "validFrom": "1998-07-24",
+     "cvdr": "CVDR691082",
+     "title": "Nota Parkeernormen 2022",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR691082",
+     "validFrom": "2023-01-18",
      "validUntil": null,
      "ratifiedBy": "gemeenteraad",
      "omgevingswet": "nee"
@@ -4336,100 +2562,6 @@
     }
    ]
   },
-  "GM0267": {
-   "municipalityName": "Nijkerk",
-   "uitweg": [
-    {
-     "cvdr": "CVDR665548",
-     "title": "Beleidsregel uitwegen 2021",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR665548",
-     "validFrom": "2021-12-03",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR718320",
-     "title": "Algemene mandaatregeling parkeren",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR718320",
-     "validFrom": "2024-04-12",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR668784",
-     "title": "Nota Parkeernormen Nijkerk 2021",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR668784",
-     "validFrom": "2021-12-25",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
-  "GM0935": {
-   "municipalityName": "Maastricht",
-   "uitweg": [],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR718380",
-     "title": "Aanwijzingsbesluit parkeren grote voertuigen",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR718380",
-     "validFrom": "2024-04-12",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR670541",
-     "title": "Nota parkeernormen gemeente Maastricht 2021",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR670541",
-     "validFrom": "2021-12-31",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR654663",
-     "title": "Beleidsregel van het college van burgemeester en wethouders van de gemeente Maastricht houdende regels omtrent parkeren en duurzaamheid Belvédère Maastricht",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR654663",
-     "validFrom": "2021-02-26",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR637977",
-     "title": "Beleidsregel Parkeren en Duurzaamheid Belvedere Maastricht 2019 1e herziening.",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR637977",
-     "validFrom": "2020-03-10",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR610715",
-     "title": "Facetbeheersverordening “parkeren”",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR610715",
-     "validFrom": "2018-06-15",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR601513",
-     "title": "BELEIDSNOTA PARKEREN",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR601513",
-     "validFrom": "2016-12-23",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
   "GM0397": {
    "municipalityName": "Heemstede",
    "uitweg": [],
@@ -4454,15 +2586,6 @@
      "title": "Nota parkeernormen 2024 Gemeente Ridderkerk",
      "url": "https://lokaleregelgeving.overheid.nl/CVDR717145",
      "validFrom": "2024-03-20",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR54678",
-     "title": "2e wijziging van de Verordening op het gebruik van parkeerplaatsen en de verlening van vergunningen voor het parkeren 1995",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR54678",
-     "validFrom": "1996-03-29",
      "validUntil": null,
      "ratifiedBy": "gemeenteraad",
      "omgevingswet": "nee"
@@ -4503,39 +2626,6 @@
     }
    ]
   },
-  "GM1729": {
-   "municipalityName": "Gulpen-Wittem",
-   "uitweg": [],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR716476",
-     "title": "Aanwijzingsbesluit parkeren grote voertuigen",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR716476",
-     "validFrom": "2024-03-06",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR631121",
-     "title": "Besluit van het college van burgemeester en wethouders van de gemeente Gulpen-Wittem houdende regels omtrent het parkeren van grote voertuigen (Aanwijzingsbesluit parkeren grote voertuigen)",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR631121",
-     "validFrom": "2015-07-10",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR629986",
-     "title": "Besluit van het college van burgemeester en wethouders van de gemeente Gulpen-Wittem houdende regels omtrent parkeernormen en parkeerfonds",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR629986",
-     "validFrom": "2009-02-26",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
   "GM1966": {
    "municipalityName": "Het Hogeland",
    "uitweg": [
@@ -4551,44 +2641,17 @@
    ],
    "parkeernormen": []
   },
-  "GM1740": {
-   "municipalityName": "Neder-Betuwe",
+  "GM0503": {
+   "municipalityName": "Delft",
    "uitweg": [],
    "parkeernormen": [
     {
-     "cvdr": "CVDR714571",
-     "title": "Aanwijzing plaatsen en wegen verbod parkeren grote voertuigen Dodewaard 2023 (artikel 5.8 APV)",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR714571",
-     "validFrom": "2024-01-30",
+     "cvdr": "CVDR714401",
+     "title": "Beleidsregels Parkeernormen Delft 2023",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR714401",
+     "validFrom": "2024-01-26",
      "validUntil": null,
      "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR714572",
-     "title": "Aanwijzing plaatsen en wegen verbod parkeren grote voertuigen Kesteren 2023 (artikel 5.8 APV)",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR714572",
-     "validFrom": "2024-01-30",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR454390",
-     "title": "Besluit van de gemeenteraad van de gemeente Neder-Betuwe houdende Nota Parkeernormen 2017-1",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR454390",
-     "validFrom": "2017-06-27",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR653154",
-     "title": "Beleidsregel van de gemeenteraad van de gemeente Neder-Betuwe houdende regels omtrent de parkeernormen",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR653154",
-     "validFrom": "2017-06-20",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
      "omgevingswet": "nee"
     }
    ]
@@ -4728,12 +2791,27 @@
      "validUntil": null,
      "ratifiedBy": "gemeenteraad",
      "omgevingswet": "nee"
+    }
+   ]
+  },
+  "GM0828": {
+   "municipalityName": "Oss",
+   "uitweg": [],
+   "parkeernormen": [
+    {
+     "cvdr": "CVDR704616",
+     "title": "Nota Parkeernormen Oss 2023",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR704616",
+     "validFrom": "2023-11-28",
+     "validUntil": null,
+     "ratifiedBy": "college van burgemeester en wethouders",
+     "omgevingswet": "nee"
     },
     {
-     "cvdr": "CVDR51903",
-     "title": "Verordening van de gemeenteraad van de gemeente Waalre houdende regels voor het parkeren van belanghebbenden Verordening parkeren belanghebbenden",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR51903",
-     "validFrom": "1991-03-28",
+     "cvdr": "CVDR659021",
+     "title": "Parkeerbeleidsplan Oss",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR659021",
+     "validFrom": "2015-01-08",
      "validUntil": null,
      "ratifiedBy": "gemeenteraad",
      "omgevingswet": "nee"
@@ -4755,6 +2833,73 @@
     }
    ]
   },
+  "GM0402": {
+   "municipalityName": "Hilversum",
+   "uitweg": [],
+   "parkeernormen": [
+    {
+     "cvdr": "CVDR703881",
+     "title": "Nota parkeernormen 2023. Hilversum",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR703881",
+     "validFrom": "2023-11-16",
+     "validUntil": null,
+     "ratifiedBy": "college van burgemeester en wethouders",
+     "omgevingswet": "nee"
+    },
+    {
+     "cvdr": "CVDR700139",
+     "title": "Parkeerbeleid Hilversum 2023. Hilversum",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR700139",
+     "validFrom": "2023-08-11",
+     "validUntil": null,
+     "ratifiedBy": "college van burgemeester en wethouders",
+     "omgevingswet": "nee"
+    },
+    {
+     "cvdr": "CVDR682968",
+     "title": "Parkeernota Hilversum 2017.",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR682968",
+     "validFrom": "2017-06-07",
+     "validUntil": null,
+     "ratifiedBy": "gemeenteraad",
+     "omgevingswet": "nee"
+    }
+   ]
+  },
+  "GM0375": {
+   "municipalityName": "Beverwijk",
+   "uitweg": [
+    {
+     "cvdr": "CVDR736022",
+     "title": "Beleidsregels voor de aanleg van een inrit (2016)",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR736022",
+     "validFrom": "2016-12-15",
+     "validUntil": null,
+     "ratifiedBy": "college van burgemeester en wethouders",
+     "omgevingswet": "nee"
+    }
+   ],
+   "parkeernormen": [
+    {
+     "cvdr": "CVDR702551",
+     "title": "Nota Parkeernormen en Afkoopregeling Parkeren 2024",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR702551",
+     "validFrom": "2023-11-01",
+     "validUntil": null,
+     "ratifiedBy": "gemeenteraad",
+     "omgevingswet": "nee"
+    },
+    {
+     "cvdr": "CVDR642466",
+     "title": "Besluit van de gemeenteraad van de gemeente Beverwijk houdende regels omtrent de nota parkeernormen en afkoopregeling parkeren 2020",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR642466",
+     "validFrom": "2020-07-16",
+     "validUntil": null,
+     "ratifiedBy": "gemeenteraad",
+     "omgevingswet": "nee"
+    }
+   ]
+  },
   "GM1916": {
    "municipalityName": "Leidschendam-Voorburg",
    "uitweg": [],
@@ -4764,21 +2909,6 @@
      "title": "Nota Parkeernormen Leidschendam-Voorburg 2023",
      "url": "https://lokaleregelgeving.overheid.nl/CVDR702419",
      "validFrom": "2023-10-28",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
-  "GM0796": {
-   "municipalityName": "'s-Hertogenbosch",
-   "uitweg": [],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR712353",
-     "title": "Paraplubeheersverordening Woningsplitsing, verkameren en parkeren",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR712353",
-     "validFrom": "2023-10-10",
      "validUntil": null,
      "ratifiedBy": "gemeenteraad",
      "omgevingswet": "nee"
@@ -4800,100 +2930,32 @@
     }
    ]
   },
-  "GM0420": {
-   "municipalityName": "Medemblik",
-   "uitweg": [
-    {
-     "cvdr": "CVDR655082",
-     "title": "Besluit van het college van burgemeester en wethouders van de gemeente Medemblik houdende regels omtrent het maken of veranderen van een uitweg (Nadere regels uitwegen Medemblik 2021)",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR655082",
-     "validFrom": "2021-03-09",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ],
+  "GM1992": {
+   "municipalityName": "Voorne aan Zee",
+   "uitweg": [],
    "parkeernormen": [
     {
-     "cvdr": "CVDR699410",
-     "title": "Aanwijzingsbesluit parkeren grote voertuigen gemeente Medemblik 2023",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR699410",
-     "validFrom": "2023-07-22",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR663025",
-     "title": "Nota Parkeernormen Gemeente Medemblik 2021",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR663025",
-     "validFrom": "2021-10-15",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR614123",
-     "title": "Verordening van de gemeenteraad van de gemeente Medemblik houdende regels omtrent parkeren Verordening Parkeervoorziening gemeente Medemblik 2018",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR614123",
-     "validFrom": "2018-11-16",
+     "cvdr": "CVDR700221",
+     "title": "Nota parkeernormen gemeente Voorne aan Zee",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR700221",
+     "validFrom": "2023-08-19",
      "validUntil": null,
      "ratifiedBy": "gemeenteraad",
      "omgevingswet": "nee"
     }
    ]
   },
-  "GM0589": {
-   "municipalityName": "Oudewater",
+  "GM0938": {
+   "municipalityName": "Meerssen",
    "uitweg": [],
    "parkeernormen": [
     {
-     "cvdr": "CVDR698989",
-     "title": "Besluit van burgemeester en wethouders van Oudewater houdende de aanwijzing voor het parkeren van grote voertuigen (Aanwijzingsbesluit parkeren grote voertuigen 2023)",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR698989",
-     "validFrom": "2023-07-15",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
-  "GM1930": {
-   "municipalityName": "Nissewaard",
-   "uitweg": [],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR696576",
-     "title": "Beheersverordening parkeren en laden & lossen",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR696576",
-     "validFrom": "2023-06-08",
+     "cvdr": "CVDR699053",
+     "title": "Nota parkeerbeleid Meerssen 2022-2025",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR699053",
+     "validFrom": "2023-07-20",
      "validUntil": null,
      "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
-  "GM0627": {
-   "municipalityName": "Waddinxveen",
-   "uitweg": [
-    {
-     "cvdr": "CVDR627016",
-     "title": "Beleidsregels melding uitweg Gemeente Waddinxveen",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR627016",
-     "validFrom": "2010-11-03",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR696797",
-     "title": "Aanwijzingsbesluit parkeren van grote voertuigen",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR696797",
-     "validFrom": "2023-06-03",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
     }
    ]
@@ -4907,24 +2969,6 @@
      "title": "Beleidsnotitie Parkeernormen gemeente Westerkwartier",
      "url": "https://lokaleregelgeving.overheid.nl/CVDR695919",
      "validFrom": "2023-05-16",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR682859",
-     "title": "Aanwijzingsbesluit verbod parkeren grote voertuigen gemeente Westerkwartier 2022",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR682859",
-     "validFrom": "2022-10-27",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR682733",
-     "title": "Beleidsnota parkeren grote voertuigen gemeente Westerkwartier 2022",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR682733",
-     "validFrom": "2022-10-25",
      "validUntil": null,
      "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
@@ -4955,6 +2999,21 @@
     }
    ]
   },
+  "GM0345": {
+   "municipalityName": "Veenendaal",
+   "uitweg": [],
+   "parkeernormen": [
+    {
+     "cvdr": "CVDR695470",
+     "title": "WIJZIGINGSBESLUIT NOTITIE PARKEERNORMEN VEENENDAAL 2020",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR695470",
+     "validFrom": "2023-05-01",
+     "validUntil": null,
+     "ratifiedBy": "gemeenteraad",
+     "omgevingswet": "nee"
+    }
+   ]
+  },
   "GM0664": {
    "municipalityName": "Goes",
    "uitweg": [
@@ -4969,64 +3028,6 @@
     }
    ],
    "parkeernormen": []
-  },
-  "GM0074": {
-   "municipalityName": "Heerenveen",
-   "uitweg": [
-    {
-     "cvdr": "CVDR693463",
-     "title": "Mandaatbesluit Aanleg / Veranderen uitwegen",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR693463",
-     "validFrom": "2023-03-16",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR693590",
-     "title": "Aanwijzingsbesluit parkeren 2023",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR693590",
-     "validFrom": "2023-03-15",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR654114",
-     "title": "Beleidskader Nota Parkeernormen Gemeente Heerenveen",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR654114",
-     "validFrom": "2021-02-12",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
-  "GM1978": {
-   "municipalityName": "Molenlanden",
-   "uitweg": [],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR693227",
-     "title": "Aanwijzingsbesluit Parkeren Molenlanden 2023",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR693227",
-     "validFrom": "2023-03-09",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR638933",
-     "title": "Aanwijzingsbesluit parkeren grote voertuigen 2020 gemeente Molenlanden",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR638933",
-     "validFrom": "2020-04-02",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ]
   },
   "GM0415": {
    "municipalityName": "Landsmeer",
@@ -5046,30 +3047,6 @@
      "title": "Beleidsregels Parkeernormen Landsmeer",
      "url": "https://lokaleregelgeving.overheid.nl/CVDR693076",
      "validFrom": "2023-03-07",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
-  "GM0482": {
-   "municipalityName": "Alblasserdam",
-   "uitweg": [],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR692720",
-     "title": "Aanwijzingsbesluit Parkeren Alblasserdam 2023",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR692720",
-     "validFrom": "2023-03-01",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR643785",
-     "title": "Aanwijzingsbesluit locaties parkeren grote voertuigen - gemeente Alblasserdam",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR643785",
-     "validFrom": "2020-09-09",
      "validUntil": null,
      "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
@@ -5106,14 +3083,14 @@
    ],
    "parkeernormen": []
   },
-  "GM0230": {
-   "municipalityName": "Elburg",
+  "GM1771": {
+   "municipalityName": "Geldrop-Mierlo",
    "uitweg": [
     {
-     "cvdr": "CVDR621789",
-     "title": "Aanpassing beleidsregels uitwegen",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR621789",
-     "validFrom": "2019-02-27",
+     "cvdr": "CVDR664310",
+     "title": "Beleidsregels uitwegen gemeente Geldrop-Mierlo 2021",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR664310",
+     "validFrom": "2021-11-18",
      "validUntil": null,
      "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
@@ -5121,37 +3098,25 @@
    ],
    "parkeernormen": [
     {
-     "cvdr": "CVDR690291",
-     "title": "Aanwijzingsbesluit art. 5:8 Apv – parkeren grote voertuigen gemeente Elburg",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR690291",
-     "validFrom": "2022-12-30",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR343198",
-     "title": "nadere regels Parkeernormen en hoogte financiële voorwaarde gemeente Elburg",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR343198",
-     "validFrom": "2014-12-02",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR680719",
-     "title": "Parkeernota 2014",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR680719",
-     "validFrom": "2014-10-01",
+     "cvdr": "CVDR689926",
+     "title": "Nota Parkeernormen Geldrop-Mierlo",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR689926",
+     "validFrom": "2023-01-03",
      "validUntil": null,
      "ratifiedBy": "gemeenteraad",
      "omgevingswet": "nee"
-    },
+    }
+   ]
+  },
+  "GM0556": {
+   "municipalityName": "Maassluis",
+   "uitweg": [],
+   "parkeernormen": [
     {
-     "cvdr": "CVDR32286",
-     "title": "Verordening op het gebruik van een gedeelte van de parkeerplaatsen aan de Havenkade en J.P. Broekhovenstraat en de verlening van vergunningen voor het parkeren",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR32286",
-     "validFrom": "2005-11-02",
+     "cvdr": "CVDR687043",
+     "title": "Beleidsregel parkeren Maasluis 2022",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR687043",
+     "validFrom": "2022-12-23",
      "validUntil": null,
      "ratifiedBy": "gemeenteraad",
      "omgevingswet": "nee"
@@ -5171,29 +3136,19 @@
      "omgevingswet": "nee"
     }
    ],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR608221",
-     "title": "Aanwijzingsbesluit ex artikel 5:3 APV Meierijstad (Verbod parkeren voertuigen op openbare weg t.b.v. verkoop)",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR608221",
-     "validFrom": "2018-02-22",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ]
+   "parkeernormen": []
   },
-  "GM0279": {
-   "municipalityName": "Scherpenzeel",
+  "GM0826": {
+   "municipalityName": "Oosterhout",
    "uitweg": [],
    "parkeernormen": [
     {
-     "cvdr": "CVDR683234",
-     "title": "Aanwijzingsbesluit parkeren grote voertuigen 2022",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR683234",
-     "validFrom": "2022-11-08",
+     "cvdr": "CVDR684945",
+     "title": "Besluit van de raad van de gemeente Oosterhout van 22 november 2022 tot vaststelling van de \"Nota Parkeernormen 2022\" onder gelijktijdige intrekking van de \"Nota Parkeernormen 2019\"",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR684945",
+     "validFrom": "2022-12-02",
      "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
+     "ratifiedBy": "gemeenteraad",
      "omgevingswet": "nee"
     }
    ]
@@ -5209,6 +3164,21 @@
      "validFrom": "2022-11-02",
      "validUntil": null,
      "ratifiedBy": "gemeenteraad",
+     "omgevingswet": "nee"
+    }
+   ]
+  },
+  "GM0642": {
+   "municipalityName": "Zwijndrecht",
+   "uitweg": [],
+   "parkeernormen": [
+    {
+     "cvdr": "CVDR682676",
+     "title": "Beleidsregel Parkeren Stationskwartier Zwijndrecht",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR682676",
+     "validFrom": "2022-10-29",
+     "validUntil": null,
+     "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
     }
    ]
@@ -5268,21 +3238,6 @@
     }
    ]
   },
-  "GM0339": {
-   "municipalityName": "Renswoude",
-   "uitweg": [],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR680296",
-     "title": "Aanwijzingsbesluit parkeren van grote voertuigen",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR680296",
-     "validFrom": "2022-08-02",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
   "GM0984": {
    "municipalityName": "Venray",
    "uitweg": [
@@ -5297,21 +3252,6 @@
     }
    ],
    "parkeernormen": []
-  },
-  "GM1774": {
-   "municipalityName": "Dinkelland",
-   "uitweg": [],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR610689",
-     "title": "Besluit van de gemeenteraad van de gemeente Dinkelland houdende regels omtrent de beleidsnotitie “bouwen & parkeren 2018”",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR610689",
-     "validFrom": "2022-07-13",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    }
-   ]
   },
   "GM1586": {
    "municipalityName": "Oost Gelre",
@@ -5334,40 +3274,6 @@
      "validFrom": "2018-06-15",
      "validUntil": null,
      "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
-  "GM0299": {
-   "municipalityName": "Zevenaar",
-   "uitweg": [
-    {
-     "cvdr": "CVDR613252",
-     "title": "Beleidsregels omgevingsvergunning voor uitwegen gemeente Zevenaar 2018",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR613252",
-     "validFrom": "2018-10-12",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR678560",
-     "title": "Beleidsregel afwijken stappenplan Paraplubestemmingsplan parkeren gemeente Zevenaar",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR678560",
-     "validFrom": "2022-06-29",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR608897",
-     "title": "Aanwijzingsbesluit parkeren van grote voertuigen",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR608897",
-     "validFrom": "2018-03-22",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
     }
    ]
@@ -5436,6 +3342,21 @@
     }
    ]
   },
+  "GM0243": {
+   "municipalityName": "Harderwijk",
+   "uitweg": [
+    {
+     "cvdr": "CVDR674825",
+     "title": "Beleidsregels uitwegen Harderwijk",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR674825",
+     "validFrom": "2022-03-29",
+     "validUntil": null,
+     "ratifiedBy": "college van burgemeester en wethouders",
+     "omgevingswet": "nee"
+    }
+   ],
+   "parkeernormen": []
+  },
   "GM0453": {
    "municipalityName": "Velsen",
    "uitweg": [],
@@ -5445,15 +3366,6 @@
      "title": "Nota Parkeernormen 2022",
      "url": "https://lokaleregelgeving.overheid.nl/CVDR674730",
      "validFrom": "2022-03-25",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR618844",
-     "title": "Parkeren van grote voertuigen 2019",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR618844",
-     "validFrom": "2019-01-01",
      "validUntil": null,
      "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
@@ -5494,48 +3406,6 @@
     }
    ]
   },
-  "GM1783": {
-   "municipalityName": "Westland",
-   "uitweg": [],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR673828",
-     "title": "Aanwijzingsbesluit parkeren grote voertuigen 2022",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR673828",
-     "validFrom": "2022-03-05",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR488671",
-     "title": "Beleidsregel van het college van burgemeester en wethouders van de gemeente Westland houdende regels omtrent parkeernormen Beleidsregel Parkeernormering gemeente Westland 2018",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR488671",
-     "validFrom": "2018-03-23",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR438489",
-     "title": "Aanwijzingsbesluit parkeren overlastgevende voertuigen 2016",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR438489",
-     "validFrom": "2016-05-20",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR71416",
-     "title": "Reglement 'Voorziening Parkeren Westland'",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR71416",
-     "validFrom": "2007-09-26",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
   "GM0439": {
    "municipalityName": "Purmerend",
    "uitweg": [],
@@ -5551,59 +3421,60 @@
     }
    ]
   },
-  "GM1963": {
-   "municipalityName": "Hoeksche Waard",
+  "GM0935": {
+   "municipalityName": "Maastricht",
    "uitweg": [],
    "parkeernormen": [
     {
-     "cvdr": "CVDR671027",
-     "title": "Aanwijzingsbesluit ‘parkeren van grote voertuigen’ in de zin van artikel 5:8 van de Algemene Plaatselijke Verordening gemeente Hoeksche Waard 2019",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR671027",
-     "validFrom": "2022-01-01",
+     "cvdr": "CVDR670541",
+     "title": "Nota parkeernormen gemeente Maastricht 2021",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR670541",
+     "validFrom": "2021-12-31",
      "validUntil": null,
      "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
     },
     {
-     "cvdr": "CVDR661138",
-     "title": "Beleidsregel van het college van burgemeester en wethouders van de gemeente Hoeksche Waard houdende regels omtrent de parkeernormen",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR661138",
-     "validFrom": "2021-08-04",
+     "cvdr": "CVDR637977",
+     "title": "Beleidsregel Parkeren en Duurzaamheid Belvedere Maastricht 2019 1e herziening.",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR637977",
+     "validFrom": "2020-03-10",
      "validUntil": null,
      "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
     },
     {
-     "cvdr": "CVDR648857",
-     "title": "Aanwijzingsbesluit APV artikel 5:8 parkeren grote voertuigen.",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR648857",
-     "validFrom": "2020-12-19",
+     "cvdr": "CVDR601513",
+     "title": "BELEIDSNOTA PARKEREN",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR601513",
+     "validFrom": "2016-12-23",
      "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
+     "ratifiedBy": "gemeenteraad",
      "omgevingswet": "nee"
     }
    ]
   },
-  "GM0160": {
-   "municipalityName": "Hardenberg",
-   "uitweg": [],
-   "parkeernormen": [
+  "GM0267": {
+   "municipalityName": "Nijkerk",
+   "uitweg": [
     {
-     "cvdr": "CVDR662923",
-     "title": "Uitvoeringsbesluit Parkeren 2021",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR662923",
-     "validFrom": "2021-12-07",
+     "cvdr": "CVDR665548",
+     "title": "Beleidsregel uitwegen 2021",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR665548",
+     "validFrom": "2021-12-03",
      "validUntil": null,
      "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
-    },
+    }
+   ],
+   "parkeernormen": [
     {
-     "cvdr": "CVDR662924",
-     "title": "Aanwijzingsbesluit Parkeren 2021",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR662924",
-     "validFrom": "2021-12-07",
+     "cvdr": "CVDR668784",
+     "title": "Nota Parkeernormen Nijkerk 2021",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR668784",
+     "validFrom": "2021-12-25",
      "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
+     "ratifiedBy": "gemeenteraad",
      "omgevingswet": "nee"
     }
    ]
@@ -5619,15 +3490,6 @@
      "validFrom": "2021-12-03",
      "validUntil": null,
      "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR655279",
-     "title": "Besluit van het college van burgemeester en wethouders van de gemeente Oegstgeest houdende regels omtrent het aanwijzen van weggedeelten waar het verboden is om te parkeren",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR655279",
-     "validFrom": "2021-03-13",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
     }
    ]
@@ -5647,14 +3509,14 @@
     }
    ]
   },
-  "GM0479": {
-   "municipalityName": "Zaanstad",
+  "GM0420": {
+   "municipalityName": "Medemblik",
    "uitweg": [
     {
-     "cvdr": "CVDR8288",
-     "title": "Beleidsregels Uitwegen gemeente Zaanstad 2008",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR8288",
-     "validFrom": "2008-07-09",
+     "cvdr": "CVDR655082",
+     "title": "Besluit van het college van burgemeester en wethouders van de gemeente Medemblik houdende regels omtrent het maken of veranderen van een uitweg (Nadere regels uitwegen Medemblik 2021)",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR655082",
+     "validFrom": "2021-03-09",
      "validUntil": null,
      "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
@@ -5662,30 +3524,12 @@
    ],
    "parkeernormen": [
     {
-     "cvdr": "CVDR662695",
-     "title": "Aanwijzingsbesluit parkeren grote voertuigen",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR662695",
-     "validFrom": "2021-10-07",
+     "cvdr": "CVDR663025",
+     "title": "Nota Parkeernormen Gemeente Medemblik 2021",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR663025",
+     "validFrom": "2021-10-15",
      "validUntil": null,
      "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR412282",
-     "title": "Nota Ruimte voor Parkeren",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR412282",
-     "validFrom": "2017-10-24",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR412352",
-     "title": "Uitvoeringsnota Parkeren Zaanstad 2016",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR412352",
-     "validFrom": "2017-10-24",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
      "omgevingswet": "nee"
     }
    ]
@@ -5702,47 +3546,35 @@
      "validUntil": null,
      "ratifiedBy": "gemeenteraad",
      "omgevingswet": "nee"
-    },
+    }
+   ]
+  },
+  "GM1963": {
+   "municipalityName": "Hoeksche Waard",
+   "uitweg": [],
+   "parkeernormen": [
     {
-     "cvdr": "CVDR610240",
-     "title": "Aanwijzingsbesluit Parkeren voor grote voertuigen (artikel 5:8 lid 1 Algemene Plaatselijke Verordening Capelle aan den IJssel 2018)",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR610240",
-     "validFrom": "2018-06-01",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR423641",
-     "title": "Aanwijzingsbesluit Parkeren voor grote voertuigen",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR423641",
-     "validFrom": "2016-11-07",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR21956",
-     "title": "Besluit tot het stellen van regels met betrekking tot het parkeren in de Molenbuurt",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR21956",
-     "validFrom": "2010-04-01",
+     "cvdr": "CVDR661138",
+     "title": "Beleidsregel van het college van burgemeester en wethouders van de gemeente Hoeksche Waard houdende regels omtrent de parkeernormen",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR661138",
+     "validFrom": "2021-08-04",
      "validUntil": null,
      "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
     }
    ]
   },
-  "GM0965": {
-   "municipalityName": "Simpelveld",
+  "GM0203": {
+   "municipalityName": "Barneveld",
    "uitweg": [],
    "parkeernormen": [
     {
-     "cvdr": "CVDR661401",
-     "title": "Aanwijzingsbesluit ‘parkeren grote voertuigen’",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR661401",
-     "validFrom": "2021-08-13",
+     "cvdr": "CVDR660301",
+     "title": "Besluit van de raad van de gemeente Barneveld tot vaststelling van beleidsregels betreffende parkeernormen (Nota Parkeernormen 2020 gemeente Barneveld)",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR660301",
+     "validFrom": "2021-07-16",
      "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
+     "ratifiedBy": "gemeenteraad",
      "omgevingswet": "nee"
     }
    ]
@@ -5771,6 +3603,21 @@
     }
    ]
   },
+  "GM0537": {
+   "municipalityName": "Katwijk",
+   "uitweg": [],
+   "parkeernormen": [
+    {
+     "cvdr": "CVDR658880",
+     "title": "Besluit van het college van burgemeester en wethouders van de gemeente Katwijk houdende regels omtrent de parkeernormen",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR658880",
+     "validFrom": "2021-06-18",
+     "validUntil": null,
+     "ratifiedBy": "college van burgemeester en wethouders",
+     "omgevingswet": "nee"
+    }
+   ]
+  },
   "GM1676": {
    "municipalityName": "Schouwen-Duiveland",
    "uitweg": [
@@ -5785,6 +3632,46 @@
     }
    ],
    "parkeernormen": []
+  },
+  "GM0106": {
+   "municipalityName": "Assen",
+   "uitweg": [
+    {
+     "cvdr": "CVDR163005",
+     "title": "Beleidsregels uitwegen",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR163005",
+     "validFrom": "2020-09-09",
+     "validUntil": null,
+     "ratifiedBy": "college van burgemeester en wethouders",
+     "omgevingswet": "nee"
+    }
+   ],
+   "parkeernormen": [
+    {
+     "cvdr": "CVDR658759",
+     "title": "Nota parkeernormen Assen",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR658759",
+     "validFrom": "2021-06-15",
+     "validUntil": null,
+     "ratifiedBy": "gemeenteraad",
+     "omgevingswet": "nee"
+    }
+   ]
+  },
+  "GM0758": {
+   "municipalityName": "Breda",
+   "uitweg": [],
+   "parkeernormen": [
+    {
+     "cvdr": "CVDR658672",
+     "title": "Besluit van de gemeenteraad van de gemeente Breda houdende regels omtrent het parkeerbeleid",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR658672",
+     "validFrom": "2021-06-11",
+     "validUntil": null,
+     "ratifiedBy": "gemeenteraad",
+     "omgevingswet": "nee"
+    }
+   ]
   },
   "GM1911": {
    "municipalityName": "Hollands Kroon",
@@ -5904,6 +3791,21 @@
     }
    ]
   },
+  "GM0074": {
+   "municipalityName": "Heerenveen",
+   "uitweg": [],
+   "parkeernormen": [
+    {
+     "cvdr": "CVDR654114",
+     "title": "Beleidskader Nota Parkeernormen Gemeente Heerenveen",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR654114",
+     "validFrom": "2021-02-12",
+     "validUntil": null,
+     "ratifiedBy": "college van burgemeester en wethouders",
+     "omgevingswet": "nee"
+    }
+   ]
+  },
   "GM0335": {
    "municipalityName": "Montfoort",
    "uitweg": [],
@@ -5973,24 +3875,15 @@
     }
    ]
   },
-  "GM0173": {
-   "municipalityName": "Oldenzaal",
+  "GM0546": {
+   "municipalityName": "Leiden",
    "uitweg": [],
    "parkeernormen": [
     {
-     "cvdr": "CVDR644596",
-     "title": "Besluit van de gemeenteraad van de gemeente Oldenzaal houdende regels omtrent parkeren",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR644596",
-     "validFrom": "2020-10-07",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR406850",
-     "title": "Besluit parkeren",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR406850",
-     "validFrom": "2014-01-01",
+     "cvdr": "CVDR642920",
+     "title": "Beleidsregel van het college van burgemeester en wethouders van de gemeente Leiden houdende regels omtrent de parkeernormen (Beleidsregels Parkeernormen Leiden 2020)",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR642920",
+     "validFrom": "2020-10-21",
      "validUntil": null,
      "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
@@ -6058,15 +3951,6 @@
      "validUntil": null,
      "ratifiedBy": "gemeenteraad",
      "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR393994",
-     "title": "Beleidsregels voor het parkeren van grote voertuigen",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR393994",
-     "validFrom": "2016-01-29",
-     "validUntil": null,
-     "ratifiedBy": "College van burgemeester en wethouders",
-     "omgevingswet": "nee"
     }
    ]
   },
@@ -6085,17 +3969,17 @@
     }
    ]
   },
-  "GM1735": {
-   "municipalityName": "Hof van Twente",
+  "GM0762": {
+   "municipalityName": "Deurne",
    "uitweg": [],
    "parkeernormen": [
     {
-     "cvdr": "CVDR637473",
-     "title": "Aanwijzingsbesluit Parkeren van grote voertuigen gemeente Hof van Twente (APV artikel 5:8)",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR637473",
-     "validFrom": "2020-01-08",
+     "cvdr": "CVDR629605",
+     "title": "Besluit van de gemeenteraad van de gemeente Deurne houdende regels omtrent parkeernormen (Regeling parkeernormen Deurne 2019)",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR629605",
+     "validFrom": "2019-11-26",
      "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
+     "ratifiedBy": "gemeenteraad",
      "omgevingswet": "nee"
     }
    ]
@@ -6130,21 +4014,6 @@
     }
    ]
   },
-  "GM1952": {
-   "municipalityName": "Midden-Groningen",
-   "uitweg": [],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR626343",
-     "title": "Aanwijsbesluit parkeren grote voertuigen Midden-Groningen 2019",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR626343",
-     "validFrom": "2019-07-19",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
   "GM1950": {
    "municipalityName": "Westerwolde",
    "uitweg": [
@@ -6160,32 +4029,36 @@
    ],
    "parkeernormen": []
   },
-  "GM0396": {
-   "municipalityName": "Heemskerk",
-   "uitweg": [],
-   "parkeernormen": [
+  "GM0230": {
+   "municipalityName": "Elburg",
+   "uitweg": [
     {
-     "cvdr": "CVDR624841",
-     "title": "Besluit van het college van burgemeester en wethouders van de gemeente Heemskerk houdende regels omtrent parkeren grote voertuigen (Aanwijzingsbesluit parkeren grote voertuigen)",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR624841",
-     "validFrom": "2019-06-15",
+     "cvdr": "CVDR621789",
+     "title": "Aanpassing beleidsregels uitwegen",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR621789",
+     "validFrom": "2019-02-27",
      "validUntil": null,
      "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
     }
-   ]
-  },
-  "GM1954": {
-   "municipalityName": "Beekdaelen",
-   "uitweg": [],
+   ],
    "parkeernormen": [
     {
-     "cvdr": "CVDR621211",
-     "title": "Besluit van het college van burgemeester en wethouders van de gemeente Beekdaelen houdende regels omtrent parkeren grote voertuigen gemeente Beekdaelen",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR621211",
-     "validFrom": "2019-02-13",
+     "cvdr": "CVDR343198",
+     "title": "nadere regels Parkeernormen en hoogte financiële voorwaarde gemeente Elburg",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR343198",
+     "validFrom": "2014-12-02",
      "validUntil": null,
      "ratifiedBy": "college van burgemeester en wethouders",
+     "omgevingswet": "nee"
+    },
+    {
+     "cvdr": "CVDR680719",
+     "title": "Parkeernota 2014",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR680719",
+     "validFrom": "2014-10-01",
+     "validUntil": null,
+     "ratifiedBy": "gemeenteraad",
      "omgevingswet": "nee"
     }
    ]
@@ -6214,6 +4087,21 @@
      "omgevingswet": "nee"
     }
    ]
+  },
+  "GM0299": {
+   "municipalityName": "Zevenaar",
+   "uitweg": [
+    {
+     "cvdr": "CVDR613252",
+     "title": "Beleidsregels omgevingsvergunning voor uitwegen gemeente Zevenaar 2018",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR613252",
+     "validFrom": "2018-10-12",
+     "validUntil": null,
+     "ratifiedBy": "college van burgemeester en wethouders",
+     "omgevingswet": "nee"
+    }
+   ],
+   "parkeernormen": []
   },
   "GM0147": {
    "municipalityName": "Borne",
@@ -6264,27 +4152,17 @@
    ],
    "parkeernormen": []
   },
-  "GM0183": {
-   "municipalityName": "Tubbergen",
-   "uitweg": [
-    {
-     "cvdr": "CVDR152525",
-     "title": "Beleidsregels uitwegen gemeente Tubbergen",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR152525",
-     "validFrom": "2010-08-25",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ],
+  "GM1783": {
+   "municipalityName": "Westland",
+   "uitweg": [],
    "parkeernormen": [
     {
-     "cvdr": "CVDR610698",
-     "title": "Besluit van de gemeenteraad van de gemeente Tubbergen houdende regels omtrent de beleidsnotitie “bouwen & parkeren 2018”",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR610698",
-     "validFrom": "2018-06-14",
+     "cvdr": "CVDR488671",
+     "title": "Beleidsregel van het college van burgemeester en wethouders van de gemeente Westland houdende regels omtrent parkeernormen Beleidsregel Parkeernormering gemeente Westland 2018",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR488671",
+     "validFrom": "2018-03-23",
      "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
+     "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
     }
    ]
@@ -6313,66 +4191,49 @@
     }
    ]
   },
-  "GM1931": {
-   "municipalityName": "Krimpenerwaard",
-   "uitweg": [],
-   "parkeernormen": [
+  "GM0479": {
+   "municipalityName": "Zaanstad",
+   "uitweg": [
     {
-     "cvdr": "CVDR481337",
-     "title": "Aanwijzingsbesluit parkeren grote voertuigen",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR481337",
-     "validFrom": "2018-01-18",
+     "cvdr": "CVDR8288",
+     "title": "Beleidsregels Uitwegen gemeente Zaanstad 2008",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR8288",
+     "validFrom": "2008-07-09",
      "validUntil": null,
      "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
     }
+   ],
+   "parkeernormen": [
+    {
+     "cvdr": "CVDR412352",
+     "title": "Uitvoeringsnota Parkeren Zaanstad 2016",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR412352",
+     "validFrom": "2017-10-24",
+     "validUntil": null,
+     "ratifiedBy": "gemeenteraad",
+     "omgevingswet": "nee"
+    }
    ]
   },
-  "GM0797": {
-   "municipalityName": "Heusden",
+  "GM1740": {
+   "municipalityName": "Neder-Betuwe",
    "uitweg": [],
    "parkeernormen": [
     {
-     "cvdr": "CVDR603716",
-     "title": "BELEIDSREGELS OVER PARKEREN IN DE PARKEERSCHIJFZONE IN VLIJMEN 2017",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR603716",
-     "validFrom": "2017-11-23",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR406174",
-     "title": "Nota Parkeernormen Heusden 2016",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR406174",
-     "validFrom": "2016-05-24",
+     "cvdr": "CVDR454390",
+     "title": "Besluit van de gemeenteraad van de gemeente Neder-Betuwe houdende Nota Parkeernormen 2017-1",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR454390",
+     "validFrom": "2017-06-27",
      "validUntil": null,
      "ratifiedBy": "gemeenteraad",
      "omgevingswet": "nee"
     },
     {
-     "cvdr": "CVDR397211",
-     "title": "Besluit parkeren grote voertuigen",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR397211",
-     "validFrom": "2016-02-27",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR131878",
-     "title": "Beleidsregels Vergunning Parkeren",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR131878",
-     "validFrom": "2003-02-28",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR53218",
-     "title": "Verordening op het gebruik van parkeerplaatsen en de verlenging van vergunningen voor het parkeren",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR53218",
-     "validFrom": "1999-01-01",
+     "cvdr": "CVDR653154",
+     "title": "Beleidsregel van de gemeenteraad van de gemeente Neder-Betuwe houdende regels omtrent de parkeernormen",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR653154",
+     "validFrom": "2017-06-20",
      "validUntil": null,
      "ratifiedBy": "gemeenteraad",
      "omgevingswet": "nee"
@@ -6404,45 +4265,6 @@
     }
    ]
   },
-  "GM0093": {
-   "municipalityName": "Terschelling",
-   "uitweg": [],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR427273",
-     "title": "Aanwijzingsbesluit ex art. 5:8,lid 2 APV 2016: parkeren grote voertuigen",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR427273",
-     "validFrom": "2016-12-02",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR427288",
-     "title": "Aanwijzingsbesluit ex art. 5:8,lid1 ex APV 2016: parkeren grote voertuigen",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR427288",
-     "validFrom": "2016-12-02",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
-  "GM0512": {
-   "municipalityName": "Gorinchem",
-   "uitweg": [],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR429696",
-     "title": "Aanwijzingsbesluit parkeren recreatieve voertuigen",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR429696",
-     "validFrom": "2016-11-15",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
   "GM0358": {
    "municipalityName": "Aalsmeer",
    "uitweg": [],
@@ -6452,6 +4274,51 @@
      "title": "Nota Parkeernormen Aalsmeer 2016",
      "url": "https://lokaleregelgeving.overheid.nl/CVDR487383",
      "validFrom": "2016-10-06",
+     "validUntil": null,
+     "ratifiedBy": "gemeenteraad",
+     "omgevingswet": "nee"
+    }
+   ]
+  },
+  "GM0363": {
+   "municipalityName": "Amsterdam",
+   "uitweg": [],
+   "parkeernormen": [
+    {
+     "cvdr": "CVDR414572",
+     "title": "ALGEMEEN - Mandateren van het college voor het afwijken van de parkeernormen in ruimtelijke projecten",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR414572",
+     "validFrom": "2016-07-07",
+     "validUntil": null,
+     "ratifiedBy": "gemeenteraad",
+     "omgevingswet": "nee"
+    }
+   ]
+  },
+  "GM0809": {
+   "municipalityName": "Loon op Zand",
+   "uitweg": [],
+   "parkeernormen": [
+    {
+     "cvdr": "CVDR679674",
+     "title": "Uitwerking Parkeerbeleid Loon op Zand",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR679674",
+     "validFrom": "2016-06-22",
+     "validUntil": null,
+     "ratifiedBy": "college van burgemeester en wethouders",
+     "omgevingswet": "nee"
+    }
+   ]
+  },
+  "GM0797": {
+   "municipalityName": "Heusden",
+   "uitweg": [],
+   "parkeernormen": [
+    {
+     "cvdr": "CVDR406174",
+     "title": "Nota Parkeernormen Heusden 2016",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR406174",
+     "validFrom": "2016-05-24",
      "validUntil": null,
      "ratifiedBy": "gemeenteraad",
      "omgevingswet": "nee"
@@ -6469,6 +4336,30 @@
      "validFrom": "2016-03-24",
      "validUntil": null,
      "ratifiedBy": "gemeenteraad",
+     "omgevingswet": "nee"
+    }
+   ]
+  },
+  "GM0150": {
+   "municipalityName": "Deventer",
+   "uitweg": [],
+   "parkeernormen": [
+    {
+     "cvdr": "CVDR383329",
+     "title": "BELEIDSREGELS PARKEREN BESTEMMINGSPLANNEN DEVENTER (versie 2015)",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR383329",
+     "validFrom": "2015-12-15",
+     "validUntil": "2026-12-08",
+     "ratifiedBy": "college van burgemeester en wethouders",
+     "omgevingswet": "nee"
+    },
+    {
+     "cvdr": "CVDR309108",
+     "title": "Beleidsregel Parkeernormen 2013",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR309108",
+     "validFrom": "2014-02-05",
+     "validUntil": null,
+     "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
     }
    ]
@@ -6558,6 +4449,21 @@
    ],
    "parkeernormen": []
   },
+  "GM0575": {
+   "municipalityName": "Noordwijk",
+   "uitweg": [],
+   "parkeernormen": [
+    {
+     "cvdr": "CVDR304885",
+     "title": "Nota parkeren en stallen Noordwijk 2013",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR304885",
+     "validFrom": "2013-05-29",
+     "validUntil": null,
+     "ratifiedBy": "college van burgemeester en wethouders",
+     "omgevingswet": "nee"
+    }
+   ]
+  },
   "GM0355": {
    "municipalityName": "Zeist",
    "uitweg": [
@@ -6616,41 +4522,37 @@
      "omgevingswet": "nee"
     }
    ],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR48809",
-     "title": "Verordening op het gebruik van parkeerplaatsen en de verlening van vergunningen voor het parkeren in het centrum van Reusel 2003",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR48809",
-     "validFrom": "2004-01-09",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    }
-   ]
+   "parkeernormen": []
   },
-  "GM0388": {
-   "municipalityName": "Enkhuizen",
-   "uitweg": [],
-   "parkeernormen": [
+  "GM0627": {
+   "municipalityName": "Waddinxveen",
+   "uitweg": [
     {
-     "cvdr": "CVDR40626",
-     "title": "Aanwijsbesluit verbod parkeren van grote voertuigen wegens schade aan uiterlijk aanzien",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR40626",
-     "validFrom": "2010-09-15",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR40630",
-     "title": "Aanwijsbesluit verbod parkeren grote voertuigen wegens verdeling parkeerruimte",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR40630",
-     "validFrom": "2010-09-10",
+     "cvdr": "CVDR627016",
+     "title": "Beleidsregels melding uitweg Gemeente Waddinxveen",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR627016",
+     "validFrom": "2010-11-03",
      "validUntil": null,
      "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
     }
-   ]
+   ],
+   "parkeernormen": []
+  },
+  "GM0183": {
+   "municipalityName": "Tubbergen",
+   "uitweg": [
+    {
+     "cvdr": "CVDR152525",
+     "title": "Beleidsregels uitwegen gemeente Tubbergen",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR152525",
+     "validFrom": "2010-08-25",
+     "validUntil": null,
+     "ratifiedBy": "college van burgemeester en wethouders",
+     "omgevingswet": "nee"
+    }
+   ],
+   "parkeernormen": []
   },
   "GM1723": {
    "municipalityName": "Alphen-Chaam",
@@ -6667,56 +4569,17 @@
    ],
    "parkeernormen": []
   },
-  "GM0086": {
-   "municipalityName": "Opsterland",
+  "GM1729": {
+   "municipalityName": "Gulpen-Wittem",
    "uitweg": [],
    "parkeernormen": [
     {
-     "cvdr": "CVDR330517",
-     "title": "Beleidskader parkeren in groenstroken Opsterland 2007",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR330517",
-     "validFrom": "2007-08-24",
+     "cvdr": "CVDR629986",
+     "title": "Besluit van het college van burgemeester en wethouders van de gemeente Gulpen-Wittem houdende regels omtrent parkeernormen en parkeerfonds",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR629986",
+     "validFrom": "2009-02-26",
      "validUntil": null,
      "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR330518",
-     "title": "Beleidskader parkeren van grote voertuigen Opsterland 2007",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR330518",
-     "validFrom": "2007-08-24",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
-  "GM0327": {
-   "municipalityName": "Leusden",
-   "uitweg": [],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR60219",
-     "title": "Verordening inzake de verlening van vergunningen voor het parkeren",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR60219",
-     "validFrom": "1998-11-04",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
-  "GM0757": {
-   "municipalityName": "Boxtel",
-   "uitweg": [],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR465043",
-     "title": "Verordening op het gebruik van parkeerplaatsen en de verlening van de vergunningen voor het parkeren 1996",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR465043",
-     "validFrom": "1996-06-03",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
      "omgevingswet": "nee"
     }
    ]

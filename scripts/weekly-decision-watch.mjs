@@ -38,7 +38,7 @@ for (const [topic, words] of Object.entries(TOPICS)) {
     const creator = first(r, 'creator');
     const m = byName.get(norm(creator));
     if (!m) continue; // alleen huidige gemeenten
-    if (!(topic === 'herindeling' || types.some(t => GENERAL.test(t)))) { const k = `${m.name}|${topic}`; individualCounts[k] = (individualCounts[k] || 0) + 1; continue; }
+    if (!types.some(t => GENERAL.test(t))) { const k = `${m.name}|${topic}`; individualCounts[k] = (individualCounts[k] || 0) + 1; continue; }
     const prev = signals.get(id);
     if (prev) { if (!prev.topics.includes(topic)) prev.topics.push(topic); continue; }
     signals.set(id, {

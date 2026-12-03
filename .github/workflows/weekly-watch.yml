@@ -12,6 +12,10 @@ on:
         description: Aantal dagen terug voor de Gemeenteblad-signalering
         required: false
         default: '8'
+  push:
+    branches: [feature/bronstatus-bag-transformaties]
+    paths:
+      - scripts/build-source-confidence.mjs
   schedule:
     - cron: '41 4 * * 1'
 
@@ -37,11 +41,14 @@ jobs:
         run: node scripts/weekly-decision-watch.mjs
       - name: Parkeer- en uitwegregelingen per gemeente
         run: node scripts/harvest-parking-policies.mjs
+      - name: Bronstatus per gemeente herberekenen
+        run: node scripts/build-source-confidence.mjs
       - name: Resultaten committen
         run: |
           git config user.name "woningencheck-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/decision-watch data/parking-policies.json
+          git add data/decision-watch data/parking-policies.json data/source-confidence-municipalities.json
           if git diff --cached --quiet; then echo "Geen wijzigingen"; exit 0; fi
           git commit -m "data: weekwatch $(date -u +%F) — Gemeenteblad-signalen en parkeerregelingen"
+          git pull -q --rebase origin "${GITHUB_REF_NAME}"
           git push

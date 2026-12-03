@@ -1,0 +1,13 @@
+{
+ "peildatum": "2026-12-03",
+ "sinds": "2012-01-01",
+ "pc4Bestanden": 3750,
+ "gebeurtenissen": 133871,
+ "woningen": {},
+ "perType": {
+  "functiewijziging": 52508,
+  "transformatie": 235742,
+  "splitsing": 111430
+ },
+ "methode": "Woningen die in bestaande panden zijn ontstaan, afgeleid uit de volledige BAG-historie (LV BAG 2.0 extract).\n\nGebeurtenissen (vanaf 2012, alleen gerealiseerde voorkomens: status 'in gebruik' of 'buiten gebruik', geen inactieve correcties):\n  functiewijziging  bestaand verblijfsobject krijgt woonfunctie (eerder alleen een andere functie, bijv. kantoor of winkel)\n  transformatie     nieuw woon-verblijfsobject in een bestaand pand waarin eerder een niet-woonfunctie zat\n  splitsing         nieuw woon-verblijfsobject in een bestaand pand dat al alleen woningen had (splitsing / extra woning)\nEen pand telt als 'bestaand' als het eerste gerealiseerde verblijfsobject minstens 365 dagen eerder in gebruik was.\nDit volgt de CBS-definitie van woningtransformatie zo dicht mogelijk, maar blijft een afleiding uit registratiedata.\n\nGebruik: transformaties.py <lvbag-extract-nl.zip> <uitvoermap>\n"
+}

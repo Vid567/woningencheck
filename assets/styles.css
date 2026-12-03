@@ -20,3 +20,4 @@
 .parking-know{background:#fff8e8;border:1px solid #f0dcaa;border-radius:14px;padding:.9rem 1rem;margin:.8rem 0}
 .parking-know ul{margin:.4rem 0;padding-left:1.1rem}
 .parking-know small{color:var(--muted)}
+@media(max-width:760px){nav{display:flex}nav a:not(.nav-cta){display:none}}

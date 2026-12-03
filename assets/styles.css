@@ -15,3 +15,8 @@
 .quick-check button{min-height:2.9rem}
 .last-address{margin:.4rem 0 0;font-weight:700}
 .nav-cta{background:var(--primary);color:#fff!important;border-radius:10px;padding:.5rem .85rem}
+.policy-list{list-style:none;padding:0;margin:.3rem 0 .2rem;display:grid;gap:.45rem}
+.policy-list small{display:block;color:var(--muted);font-size:.84rem}
+.parking-know{background:#fff8e8;border:1px solid #f0dcaa;border-radius:14px;padding:.9rem 1rem;margin:.8rem 0}
+.parking-know ul{margin:.4rem 0;padding-left:1.1rem}
+.parking-know small{color:var(--muted)}

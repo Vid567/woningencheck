@@ -16,9 +16,9 @@ const findMuni = c => byName.get(norm(c)) || byName.get(ALIAS[norm(c)] || '') ||
 const QUERY = 'title any "parkeernormen parkeernorm parkeerbeleid parkeernota parkeerbeleidsplan parkeerbeleidsregels parkeerregels parkeren parkeervoorzieningen uitweg uitwegen uitwegvergunning uitrit uitritten inrit inritten"';
 
 // Indeling op titel. Volgorde telt: uitsluiten eerst.
-const EXCLUDE = /(belasting|tarie|leges|parkeervergunning|vergunninghouder|bewonersvergunning|gehandicapt|blauwe zone|betaald parkeren|parkeerverordening|parkeerapparatuur|vrachtauto|vrachtwagen|kampeer|caravan|aanhangwagen|camper|evenement|fiets|deelauto|laadpa|laadstation|elektrisch|ontheffing|garage[- ]?verordening|parkeerterrein .*sluit|aanwijzing.*parkeer|verkeersbesluit|handhaving|naheffing|wielklem|wegsleep)/i;
+const EXCLUDE = /(belasting|tarie|leges|parkeervergunning|vergunninghouder|bewonersvergunning|gehandicapt|blauwe zone|betaald parkeren|parkeerverordening|parkeerapparatuur|vrachtauto|vrachtwagen|kampeer|caravan|aanhangwagen|camper|evenement|fiets|deelauto|laadpa|laadstation|elektrisch|ontheffing|garage[- ]?verordening|parkeerterrein .*sluit|aanwijzing.*parkeer|verkeersbesluit|handhaving|naheffing|wielklem|wegsleep|mandaat|uitvoeringsbesluit|aanwijzingsbesluit|grote voertuigen|verordening op het gebruik|parkeerschijf|parkeerduur|venstertijd)/i;
 const UITWEG = /(uitweg|uitrit|inrit)/i;
-const NORMEN = /(parkeernorm|parkeernota|parkeerbeleid|parkeerregels|parkeren|parkeervoorziening)/i;
+const NORMEN = /(parkeernorm|parkeernota|parkeerbeleid|parkeerkencijfer|parkeerbehoefte|parkeerfonds|parkeercompensatie|afkoop\w* parkeer|parkeer\w* afkoop|nota parkeren|beleidsregels? parkeren|parkeren bij ruimtelijke|parkeren in ruimtelijke|parkeren op eigen terrein|parkeervoorzieningen|parkeerregels)/i;
 
 const { total, records } = await search({ endpoint: CVDR, query: QUERY });
 const found = [];

@@ -6,6 +6,7 @@ export const GOAL_DEFINITIONS={
  holiday:{label:"Vakantieverhuur / Airbnb",terms:["vakantie","toeristisch","airbnb"]},
  tohome:{label:"Pand naar woning veranderen",terms:["omgevingsplan","functie","gebruik","wonen"]},
  renovate:{label:"Verbouwen",terms:["verbouw","bouw","omgevingsplan"]},
+ parking:{label:"Parkeerplaats of oprit maken",terms:["uitweg","inrit","uitrit","parkeer"]},
  explore:{label:"Alle mogelijkheden voor dit adres bekijken",terms:[]}
 };
 const text=r=>[r.title,r.regulationType,r.canonicalType,r.shortDescription,r.conditions,r.notes].filter(Boolean).join(" ").toLowerCase();

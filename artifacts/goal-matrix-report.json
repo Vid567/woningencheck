@@ -1,0 +1,31 @@
+{
+  "generatedAt": "2026-12-03T18:12:43.326Z",
+  "municipalities": 342,
+  "goals": 7,
+  "combinations": 2394,
+  "withMappedRules": 134,
+  "withoutMappedRules": 2260,
+  "softwareFailures": 0,
+  "dataGaps": 2,
+  "warnings": 0,
+  "findings": [
+    {
+      "severity": "DATA-GAP",
+      "type": "mapping/data",
+      "municipality": "Leiden",
+      "code": "GM0546",
+      "goal": "holiday",
+      "address": "2315SW 51",
+      "message": "geen concrete Vakantieverhuur / Airbnb-regel in huidige dataset; inhoudelijke brondata vereist"
+    },
+    {
+      "severity": "DATA-GAP",
+      "type": "mapping/data",
+      "municipality": "Leiden",
+      "code": "GM0546",
+      "goal": "renovate",
+      "address": "2315SW 51",
+      "message": "geen concrete Verbouwen-regel in huidige dataset; inhoudelijke brondata vereist"
+    }
+  ]
+}

@@ -29,3 +29,5 @@
 .decision-summary{margin:.2rem 0 .5rem}
 .precedent-note{background:#eef7f1;border:1px solid #cfe7d7;border-radius:14px;padding:.85rem 1rem;margin:.8rem 0}
 .precedent-note p{margin:.3rem 0 0}
+.loket-buttons{display:flex;flex-wrap:wrap;gap:.6rem;margin:.5rem 0 .35rem}
+.loket-note{display:block;color:var(--muted);font-size:.84rem;margin-top:.25rem}

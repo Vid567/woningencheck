@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-17T14:50:12.586Z",
+  "generatedAt": "2026-12-04T05:21:17.462Z",
   "source": "data/heritage-object-records.json",
   "municipalityCount": 342,
-  "recordCount": 63271,
+  "recordCount": 63270,
   "unshardedRecordCount": 0,
   "municipalities": {
     "GM0014": 844,
@@ -112,7 +112,7 @@
     "GM0358": 37,
     "GM0361": 577,
     "GM0362": 71,
-    "GM0363": 7687,
+    "GM0363": 7686,
     "GM0373": 132,
     "GM0375": 41,
     "GM0376": 69,

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-17T14:48:57.537Z",
+  "generatedAt": "2026-12-04T05:20:10.369Z",
   "source": "RCE Monumentendatabank Extract_MRS",
   "officialLandingPage": "https://www.cultureelerfgoed.nl/onderwerpen/r/rijksmonumentenregister/monumentendatabank",
   "objectTable": "tblOBJECT.csv",
@@ -51,14 +51,14 @@
     "tblTEXT_COMPLEX.csv",
     "tblTEXT_OBJECT.csv"
   ],
-  "objectRows": 63271,
-  "total": 63271,
-  "classified": 36065,
+  "objectRows": 63270,
+  "total": 63270,
+  "classified": 36064,
   "unclassified": 27206,
-  "withAddress": 63271,
-  "withMunicipality": 63271,
-  "relatedRows": 526831,
-  "joinedRows": 521463,
+  "withAddress": 63270,
+  "withMunicipality": 63270,
+  "relatedRows": 526956,
+  "joinedRows": 521588,
   "unjoinedRows": 5368,
   "tableStats": {
     "tblCOMPLEX.csv": {
@@ -72,13 +72,13 @@
       "unjoined": 0
     },
     "tblKADASTERINSCHRIJVING_OBJECT.csv": {
-      "rows": 63271,
-      "joined": 63271,
+      "rows": 63270,
+      "joined": 63270,
       "unjoined": 0
     },
     "tblOBJECTADRES.csv": {
-      "rows": 123410,
-      "joined": 123410,
+      "rows": 123457,
+      "joined": 123457,
       "unjoined": 0
     },
     "tblOBJECTAMBACHT.csv": {
@@ -97,8 +97,8 @@
       "unjoined": 0
     },
     "tblOBJECTFUNCTIE.csv": {
-      "rows": 65512,
-      "joined": 65512,
+      "rows": 65511,
+      "joined": 65511,
       "unjoined": 0
     },
     "tblOBJECTSTIJL.csv": {
@@ -107,8 +107,8 @@
       "unjoined": 0
     },
     "tblPERCEEL.csv": {
-      "rows": 141007,
-      "joined": 141007,
+      "rows": 141088,
+      "joined": 141088,
       "unjoined": 0
     },
     "tblTEXT_COMPLEX.csv": {
@@ -117,13 +117,13 @@
       "unjoined": 2680
     },
     "tblTEXT_OBJECT.csv": {
-      "rows": 67856,
-      "joined": 67856,
+      "rows": 67855,
+      "joined": 67855,
       "unjoined": 0
     }
   },
   "objectTypeCounts": {
-    "woonhuis": 15414,
+    "woonhuis": 15413,
     "kerk": 4184,
     "kasteel": 1211,
     "school": 1537,
@@ -159,7 +159,7 @@
   },
   "completeNationwideDump": true,
   "importerMode": "streaming-object-id-join",
-  "withMunicipalityBeforeBackfill": 61686,
+  "withMunicipalityBeforeBackfill": 61685,
   "municipalityBackfill": {
     "method": "pdok_address_backfill",
     "source": "https://api.pdok.nl/bzk/locatieserver/search/v3_1/free",

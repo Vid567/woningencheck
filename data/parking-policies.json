@@ -5,12 +5,12 @@
  "query": "title any \"parkeernormen parkeernorm parkeerbeleid parkeernota parkeerbeleidsplan parkeerbeleidsregels parkeerregels parkeren parkeervoorzieningen uitweg uitwegen uitwegvergunning uitrit uitritten inrit inritten\"",
  "method": "Titelzoekvraag; geldend op peildatum; gemeenten volgens CBS-indeling 2026; per CVDR-regeling de hoogste versie; uitsluitingen voor parkeervergunningen, tarieven en verkeersbesluiten.",
  "caveat": "Verwijzingen naar officiële regelingen, automatisch geselecteerd op titel. Geen juridische conclusie; de regeling zelf en de gemeente zijn leidend. Een ontbrekende regeling betekent niet dat er geen regels zijn: de uitwegregels kunnen in de APV of het omgevingsplan staan.",
- "rawHits": 2553,
+ "rawHits": 2554,
  "counts": {
-  "municipalities": 227,
+  "municipalities": 228,
   "withUitweg": 98,
-  "withParkeernormen": 191,
-  "regulations": 347
+  "withParkeernormen": 192,
+  "regulations": 349
  },
  "municipalities": {
   "GM0213": {
@@ -340,6 +340,67 @@
     }
    ],
    "parkeernormen": []
+  },
+  "GM0384": {
+   "municipalityName": "Diemen",
+   "uitweg": [
+    {
+     "cvdr": "CVDR624549",
+     "title": "Beleidsregel voor het maken of veranderen van een uitweg gemeente Diemen",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR624549",
+     "validFrom": "2019-05-29",
+     "validUntil": null,
+     "ratifiedBy": "college van burgemeester en wethouders",
+     "omgevingswet": "nee"
+    }
+   ],
+   "parkeernormen": [
+    {
+     "cvdr": "CVDR766283",
+     "title": "Besluit lijst Parkeren Op Eigen Terrein (POET) 2018, 10e wijziging",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR766283",
+     "validFrom": "2026-09-11",
+     "validUntil": null,
+     "ratifiedBy": "college van burgemeester en wethouders",
+     "omgevingswet": "nee"
+    },
+    {
+     "cvdr": "CVDR663356",
+     "title": "Parkeerbeleidsplan 2021",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR663356",
+     "validFrom": "2021-10-27",
+     "validUntil": null,
+     "ratifiedBy": "gemeenteraad",
+     "omgevingswet": "nee"
+    },
+    {
+     "cvdr": "CVDR653046",
+     "title": "Nota parkeernormen Diemen 2020",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR653046",
+     "validFrom": "2021-01-16",
+     "validUntil": null,
+     "ratifiedBy": "college van burgemeester en wethouders",
+     "omgevingswet": "nee"
+    },
+    {
+     "cvdr": "CVDR641791",
+     "title": "Beleidsregel Parkeren op eigen terrein",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR641791",
+     "validFrom": "2020-07-03",
+     "validUntil": null,
+     "ratifiedBy": "college van burgemeester en wethouders",
+     "omgevingswet": "nee"
+    },
+    {
+     "cvdr": "CVDR477132",
+     "title": "Addendum Parkeerbeleidsplan Diemen 2010-2020",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR477132",
+     "validFrom": "2017-11-30",
+     "validUntil": null,
+     "ratifiedBy": "gemeenteraad",
+     "omgevingswet": "nee"
+    }
+   ]
   },
   "GM0312": {
    "municipalityName": "Bunnik",
@@ -3473,58 +3534,6 @@
     }
    ]
   },
-  "GM0384": {
-   "municipalityName": "Diemen",
-   "uitweg": [
-    {
-     "cvdr": "CVDR624549",
-     "title": "Beleidsregel voor het maken of veranderen van een uitweg gemeente Diemen",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR624549",
-     "validFrom": "2019-05-29",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR663356",
-     "title": "Parkeerbeleidsplan 2021",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR663356",
-     "validFrom": "2021-10-27",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR653046",
-     "title": "Nota parkeernormen Diemen 2020",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR653046",
-     "validFrom": "2021-01-16",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR641791",
-     "title": "Beleidsregel Parkeren op eigen terrein",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR641791",
-     "validFrom": "2020-07-03",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR477132",
-     "title": "Addendum Parkeerbeleidsplan Diemen 2010-2020",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR477132",
-     "validFrom": "2017-11-30",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
   "GM0420": {
    "municipalityName": "Medemblik",
    "uitweg": [
@@ -4124,6 +4133,21 @@
      "validFrom": "2018-07-12",
      "validUntil": null,
      "ratifiedBy": "gemeenteraad",
+     "omgevingswet": "nee"
+    }
+   ]
+  },
+  "GM0437": {
+   "municipalityName": "Ouder-Amstel",
+   "uitweg": [],
+   "parkeernormen": [
+    {
+     "cvdr": "CVDR489882",
+     "title": "Nota Parkeernormen Ouder-Amstel",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR489882",
+     "validFrom": "2018-06-30",
+     "validUntil": null,
+     "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
     }
    ]

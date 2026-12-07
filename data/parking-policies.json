@@ -1,18 +1,95 @@
 {
  "schemaVersion": "1.0.0",
- "peildatum": "2026-12-03",
+ "peildatum": "2026-12-07",
  "source": "Lokale Regelgeving (CVDR) via SRU zoekservice.overheid.nl",
  "query": "title any \"parkeernormen parkeernorm parkeerbeleid parkeernota parkeerbeleidsplan parkeerbeleidsregels parkeerregels parkeren parkeervoorzieningen uitweg uitwegen uitwegvergunning uitrit uitritten inrit inritten\"",
  "method": "Titelzoekvraag; geldend op peildatum; gemeenten volgens CBS-indeling 2026; per CVDR-regeling de hoogste versie; uitsluitingen voor parkeervergunningen, tarieven en verkeersbesluiten.",
  "caveat": "Verwijzingen naar officiële regelingen, automatisch geselecteerd op titel. Geen juridische conclusie; de regeling zelf en de gemeente zijn leidend. Een ontbrekende regeling betekent niet dat er geen regels zijn: de uitwegregels kunnen in de APV of het omgevingsplan staan.",
- "rawHits": 2550,
+ "rawHits": 2553,
  "counts": {
   "municipalities": 227,
   "withUitweg": 98,
   "withParkeernormen": 191,
-  "regulations": 348
+  "regulations": 347
  },
  "municipalities": {
+  "GM0213": {
+   "municipalityName": "Brummen",
+   "uitweg": [
+    {
+     "cvdr": "CVDR771250",
+     "title": "NADERE REGELS UITWEGEN BRUMMEN 2026",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR771250",
+     "validFrom": "2026-12-04",
+     "validUntil": null,
+     "ratifiedBy": "college van burgemeester en wethouders",
+     "omgevingswet": "nee"
+    }
+   ],
+   "parkeernormen": [
+    {
+     "cvdr": "CVDR613802",
+     "title": "WIJZIGING PARKEERNORMEN “PARKEERNOTA 2007” BRUMMEN",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR613802",
+     "validFrom": "2018-11-07",
+     "validUntil": null,
+     "ratifiedBy": "gemeenteraad",
+     "omgevingswet": "nee"
+    }
+   ]
+  },
+  "GM0794": {
+   "municipalityName": "Helmond",
+   "uitweg": [
+    {
+     "cvdr": "CVDR298396",
+     "title": "BELEIDSREGEL UITWEGEN HELMOND 2013",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR298396",
+     "validFrom": "2024-01-01",
+     "validUntil": null,
+     "ratifiedBy": "college van burgemeester en wethouders",
+     "omgevingswet": "nee"
+    }
+   ],
+   "parkeernormen": [
+    {
+     "cvdr": "CVDR726333",
+     "title": "Beleidsregel Parkeernormen Helmond 2024",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR726333",
+     "validFrom": "2026-12-04",
+     "validUntil": null,
+     "ratifiedBy": "college van burgemeester en wethouders",
+     "omgevingswet": "nee"
+    },
+    {
+     "cvdr": "CVDR691650",
+     "title": "Beleidsregel Parkeernormen Brainport Smart District 2022",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR691650",
+     "validFrom": "2023-02-01",
+     "validUntil": null,
+     "ratifiedBy": "college van burgemeester en wethouders",
+     "omgevingswet": "nee"
+    },
+    {
+     "cvdr": "CVDR613916",
+     "title": "Beleidsregel van het college van burgemeester en wethouders van de gemeente Helmond houdende regels omtrent parkeernormen automotive campus Helmond 2018",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR613916",
+     "validFrom": "2018-11-13",
+     "validUntil": null,
+     "ratifiedBy": "college van burgemeester en wethouders",
+     "omgevingswet": "nee"
+    },
+    {
+     "cvdr": "CVDR57879",
+     "title": "Notitie evaluatie parkeernota \"Evaluatie parkeren in het centrum\"",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR57879",
+     "validFrom": "2001-03-07",
+     "validUntil": null,
+     "ratifiedBy": "gemeenteraad",
+     "omgevingswet": "nee"
+    }
+   ]
+  },
   "GM1896": {
    "municipalityName": "Zwartewaterland",
    "uitweg": [],
@@ -263,67 +340,6 @@
     }
    ],
    "parkeernormen": []
-  },
-  "GM0384": {
-   "municipalityName": "Diemen",
-   "uitweg": [
-    {
-     "cvdr": "CVDR624549",
-     "title": "Beleidsregel voor het maken of veranderen van een uitweg gemeente Diemen",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR624549",
-     "validFrom": "2019-05-29",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR766283",
-     "title": "Besluit lijst Parkeren Op Eigen Terrein (POET) 2018, 10e wijziging",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR766283",
-     "validFrom": "2026-09-11",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR663356",
-     "title": "Parkeerbeleidsplan 2021",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR663356",
-     "validFrom": "2021-10-27",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR653046",
-     "title": "Nota parkeernormen Diemen 2020",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR653046",
-     "validFrom": "2021-01-16",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR641791",
-     "title": "Beleidsregel Parkeren op eigen terrein",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR641791",
-     "validFrom": "2020-07-03",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR477132",
-     "title": "Addendum Parkeerbeleidsplan Diemen 2010-2020",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR477132",
-     "validFrom": "2017-11-30",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    }
-   ]
   },
   "GM0312": {
    "municipalityName": "Bunnik",
@@ -2182,58 +2198,6 @@
     }
    ]
   },
-  "GM0794": {
-   "municipalityName": "Helmond",
-   "uitweg": [
-    {
-     "cvdr": "CVDR298396",
-     "title": "BELEIDSREGEL UITWEGEN HELMOND 2013",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR298396",
-     "validFrom": "2024-01-01",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR726333",
-     "title": "Beleidsregel Parkeernormen Helmond 2024",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR726333",
-     "validFrom": "2024-11-08",
-     "validUntil": "2026-12-04",
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR691650",
-     "title": "Beleidsregel Parkeernormen Brainport Smart District 2022",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR691650",
-     "validFrom": "2023-02-01",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR613916",
-     "title": "Beleidsregel van het college van burgemeester en wethouders van de gemeente Helmond houdende regels omtrent parkeernormen automotive campus Helmond 2018",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR613916",
-     "validFrom": "2018-11-13",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR57879",
-     "title": "Notitie evaluatie parkeernota \"Evaluatie parkeren in het centrum\"",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR57879",
-     "validFrom": "2001-03-07",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
   "GM0851": {
    "municipalityName": "Steenbergen",
    "uitweg": [
@@ -3509,6 +3473,58 @@
     }
    ]
   },
+  "GM0384": {
+   "municipalityName": "Diemen",
+   "uitweg": [
+    {
+     "cvdr": "CVDR624549",
+     "title": "Beleidsregel voor het maken of veranderen van een uitweg gemeente Diemen",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR624549",
+     "validFrom": "2019-05-29",
+     "validUntil": null,
+     "ratifiedBy": "college van burgemeester en wethouders",
+     "omgevingswet": "nee"
+    }
+   ],
+   "parkeernormen": [
+    {
+     "cvdr": "CVDR663356",
+     "title": "Parkeerbeleidsplan 2021",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR663356",
+     "validFrom": "2021-10-27",
+     "validUntil": null,
+     "ratifiedBy": "gemeenteraad",
+     "omgevingswet": "nee"
+    },
+    {
+     "cvdr": "CVDR653046",
+     "title": "Nota parkeernormen Diemen 2020",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR653046",
+     "validFrom": "2021-01-16",
+     "validUntil": null,
+     "ratifiedBy": "college van burgemeester en wethouders",
+     "omgevingswet": "nee"
+    },
+    {
+     "cvdr": "CVDR641791",
+     "title": "Beleidsregel Parkeren op eigen terrein",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR641791",
+     "validFrom": "2020-07-03",
+     "validUntil": null,
+     "ratifiedBy": "college van burgemeester en wethouders",
+     "omgevingswet": "nee"
+    },
+    {
+     "cvdr": "CVDR477132",
+     "title": "Addendum Parkeerbeleidsplan Diemen 2010-2020",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR477132",
+     "validFrom": "2017-11-30",
+     "validUntil": null,
+     "ratifiedBy": "gemeenteraad",
+     "omgevingswet": "nee"
+    }
+   ]
+  },
   "GM0420": {
    "municipalityName": "Medemblik",
    "uitweg": [
@@ -4057,31 +4073,6 @@
      "title": "Parkeernota 2014",
      "url": "https://lokaleregelgeving.overheid.nl/CVDR680719",
      "validFrom": "2014-10-01",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
-  "GM0213": {
-   "municipalityName": "Brummen",
-   "uitweg": [
-    {
-     "cvdr": "CVDR640351",
-     "title": "BELEIDSREGELS UITWEGEN BRUMMEN 2019",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR640351",
-     "validFrom": "2019-01-01",
-     "validUntil": "2026-12-04",
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR613802",
-     "title": "WIJZIGING PARKEERNORMEN “PARKEERNOTA 2007” BRUMMEN",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR613802",
-     "validFrom": "2018-11-07",
      "validUntil": null,
      "ratifiedBy": "gemeenteraad",
      "omgevingswet": "nee"

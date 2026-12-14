@@ -136,7 +136,12 @@
   {
    "municipalityName": "Amsterdam",
    "topic": "vakantieverhuur",
-   "count": 37
+   "count": 43
+  },
+  {
+   "municipalityName": "Utrecht",
+   "topic": "opkoopbescherming",
+   "count": 12
   },
   {
    "municipalityName": "Eindhoven",
@@ -144,9 +149,19 @@
    "count": 10
   },
   {
-   "municipalityName": "Utrecht",
-   "topic": "opkoopbescherming",
-   "count": 9
+   "municipalityName": "Amsterdam",
+   "topic": "kamerverhuur",
+   "count": 7
+  },
+  {
+   "municipalityName": "Rotterdam",
+   "topic": "kamerverhuur",
+   "count": 7
+  },
+  {
+   "municipalityName": "Westland",
+   "topic": "parkeren",
+   "count": 7
   },
   {
    "municipalityName": "Oldambt",
@@ -154,8 +169,8 @@
    "count": 6
   },
   {
-   "municipalityName": "Amsterdam",
-   "topic": "kamerverhuur",
+   "municipalityName": "Eindhoven",
+   "topic": "splitsen",
    "count": 5
   },
   {
@@ -164,23 +179,8 @@
    "count": 5
   },
   {
-   "municipalityName": "Westland",
-   "topic": "parkeren",
-   "count": 5
-  },
-  {
    "municipalityName": "Ouder-Amstel",
    "topic": "opkoopbescherming",
-   "count": 4
-  },
-  {
-   "municipalityName": "Rotterdam",
-   "topic": "kamerverhuur",
-   "count": 4
-  },
-  {
-   "municipalityName": "Eindhoven",
-   "topic": "splitsen",
    "count": 4
   },
   {
@@ -199,7 +199,27 @@
    "count": 4
   },
   {
+   "municipalityName": "Almelo",
+   "topic": "parkeren",
+   "count": 4
+  },
+  {
+   "municipalityName": "Bergen (NH.)",
+   "topic": "parkeren",
+   "count": 4
+  },
+  {
    "municipalityName": "Land van Cuijk",
+   "topic": "parkeren",
+   "count": 4
+  },
+  {
+   "municipalityName": "Utrecht",
+   "topic": "parkeren",
+   "count": 4
+  },
+  {
+   "municipalityName": "Smallingerland",
    "topic": "parkeren",
    "count": 4
   },
@@ -214,7 +234,22 @@
    "count": 3
   },
   {
+   "municipalityName": "Breda",
+   "topic": "splitsen",
+   "count": 3
+  },
+  {
+   "municipalityName": "Bronckhorst",
+   "topic": "splitsen",
+   "count": 3
+  },
+  {
    "municipalityName": "Heemstede",
+   "topic": "splitsen",
+   "count": 3
+  },
+  {
+   "municipalityName": "Berg en Dal",
    "topic": "splitsen",
    "count": 3
   },
@@ -224,12 +259,12 @@
    "count": 3
   },
   {
-   "municipalityName": "Almelo",
+   "municipalityName": "Haarlemmermeer",
    "topic": "parkeren",
    "count": 3
   },
   {
-   "municipalityName": "Haarlemmermeer",
+   "municipalityName": "Voorne aan Zee",
    "topic": "parkeren",
    "count": 3
   },
@@ -239,12 +274,27 @@
    "count": 3
   },
   {
-   "municipalityName": "Utrecht",
+   "municipalityName": "Neder-Betuwe",
+   "topic": "parkeren",
+   "count": 3
+  },
+  {
+   "municipalityName": "Weert",
    "topic": "parkeren",
    "count": 3
   },
   {
    "municipalityName": "Heerlen",
+   "topic": "parkeren",
+   "count": 3
+  },
+  {
+   "municipalityName": "Alphen aan den Rijn",
+   "topic": "parkeren",
+   "count": 3
+  },
+  {
+   "municipalityName": "Breda",
    "topic": "parkeren",
    "count": 3
   },
@@ -279,17 +329,7 @@
    "count": 2
   },
   {
-   "municipalityName": "Breda",
-   "topic": "splitsen",
-   "count": 2
-  },
-  {
    "municipalityName": "Hilvarenbeek",
-   "topic": "splitsen",
-   "count": 2
-  },
-  {
-   "municipalityName": "Bronckhorst",
    "topic": "splitsen",
    "count": 2
   },
@@ -304,17 +344,12 @@
    "count": 2
   },
   {
-   "municipalityName": "Voorne aan Zee",
+   "municipalityName": "West Maas en Waal",
    "topic": "parkeren",
    "count": 2
   },
   {
-   "municipalityName": "Bergen (NH.)",
-   "topic": "parkeren",
-   "count": 2
-  },
-  {
-   "municipalityName": "Neder-Betuwe",
+   "municipalityName": "Assen",
    "topic": "parkeren",
    "count": 2
   },
@@ -324,17 +359,22 @@
    "count": 2
   },
   {
+   "municipalityName": "Berg en Dal",
+   "topic": "parkeren",
+   "count": 2
+  },
+  {
    "municipalityName": "IJsselstein",
    "topic": "parkeren",
    "count": 2
   },
   {
-   "municipalityName": "Dronten",
+   "municipalityName": "Urk",
    "topic": "parkeren",
    "count": 2
   },
   {
-   "municipalityName": "Weert",
+   "municipalityName": "Dronten",
    "topic": "parkeren",
    "count": 2
   },
@@ -354,11 +394,6 @@
    "count": 2
   },
   {
-   "municipalityName": "Alphen aan den Rijn",
-   "topic": "parkeren",
-   "count": 2
-  },
-  {
    "municipalityName": "Schagen",
    "topic": "parkeren",
    "count": 2
@@ -369,17 +404,12 @@
    "count": 2
   },
   {
-   "municipalityName": "Breda",
+   "municipalityName": "Heiloo",
    "topic": "parkeren",
    "count": 2
   },
   {
    "municipalityName": "Koggenland",
-   "topic": "parkeren",
-   "count": 2
-  },
-  {
-   "municipalityName": "Smallingerland",
    "topic": "parkeren",
    "count": 2
   },
@@ -399,7 +429,27 @@
    "count": 2
   },
   {
+   "municipalityName": "De Wolden",
+   "topic": "parkeren",
+   "count": 2
+  },
+  {
+   "municipalityName": "Vlissingen",
+   "topic": "huisvesting",
+   "count": 1
+  },
+  {
    "municipalityName": "Eindhoven",
+   "topic": "opkoopbescherming",
+   "count": 1
+  },
+  {
+   "municipalityName": "Vlissingen",
+   "topic": "opkoopbescherming",
+   "count": 1
+  },
+  {
+   "municipalityName": "Utrechtse Heuvelrug",
    "topic": "opkoopbescherming",
    "count": 1
   },
@@ -439,6 +489,11 @@
    "count": 1
   },
   {
+   "municipalityName": "Vlissingen",
+   "topic": "kamerverhuur",
+   "count": 1
+  },
+  {
    "municipalityName": "Almelo",
    "topic": "kamerverhuur",
    "count": 1
@@ -459,6 +514,11 @@
    "count": 1
   },
   {
+   "municipalityName": "Dongen",
+   "topic": "kamerverhuur",
+   "count": 1
+  },
+  {
    "municipalityName": "Vlissingen",
    "topic": "splitsen",
    "count": 1
@@ -474,7 +534,17 @@
    "count": 1
   },
   {
+   "municipalityName": "Purmerend",
+   "topic": "splitsen",
+   "count": 1
+  },
+  {
    "municipalityName": "Zaanstad",
+   "topic": "splitsen",
+   "count": 1
+  },
+  {
+   "municipalityName": "Wormerland",
    "topic": "splitsen",
    "count": 1
   },
@@ -515,6 +585,11 @@
   },
   {
    "municipalityName": "Westerwolde",
+   "topic": "splitsen",
+   "count": 1
+  },
+  {
+   "municipalityName": "Olst-Wijhe",
    "topic": "splitsen",
    "count": 1
   },
@@ -574,7 +649,17 @@
    "count": 1
   },
   {
+   "municipalityName": "Altena",
+   "topic": "splitsen",
+   "count": 1
+  },
+  {
    "municipalityName": "Amstelveen",
+   "topic": "splitsen",
+   "count": 1
+  },
+  {
+   "municipalityName": "Zaltbommel",
    "topic": "splitsen",
    "count": 1
   },
@@ -639,12 +724,12 @@
    "count": 1
   },
   {
-   "municipalityName": "Berg en Dal",
-   "topic": "splitsen",
+   "municipalityName": "Putten",
+   "topic": "parkeren",
    "count": 1
   },
   {
-   "municipalityName": "Putten",
+   "municipalityName": "Westerveld",
    "topic": "parkeren",
    "count": 1
   },
@@ -674,17 +759,22 @@
    "count": 1
   },
   {
+   "municipalityName": "Ede",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
    "municipalityName": "Oldenzaal",
    "topic": "parkeren",
    "count": 1
   },
   {
-   "municipalityName": "Weststellingwerf",
+   "municipalityName": "Wormerland",
    "topic": "parkeren",
    "count": 1
   },
   {
-   "municipalityName": "West Maas en Waal",
+   "municipalityName": "Weststellingwerf",
    "topic": "parkeren",
    "count": 1
   },
@@ -719,12 +809,12 @@
    "count": 1
   },
   {
-   "municipalityName": "Assen",
+   "municipalityName": "Enschede",
    "topic": "parkeren",
    "count": 1
   },
   {
-   "municipalityName": "Enschede",
+   "municipalityName": "Oude IJsselstreek",
    "topic": "parkeren",
    "count": 1
   },
@@ -735,6 +825,11 @@
   },
   {
    "municipalityName": "Almere",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
+   "municipalityName": "De Bilt",
    "topic": "parkeren",
    "count": 1
   },
@@ -754,6 +849,11 @@
    "count": 1
   },
   {
+   "municipalityName": "Nieuwkoop",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
    "municipalityName": "Roerdalen",
    "topic": "parkeren",
    "count": 1
@@ -765,11 +865,6 @@
   },
   {
    "municipalityName": "Voerendaal",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Berg en Dal",
    "topic": "parkeren",
    "count": 1
   },
@@ -804,7 +899,7 @@
    "count": 1
   },
   {
-   "municipalityName": "Urk",
+   "municipalityName": "Papendrecht",
    "topic": "parkeren",
    "count": 1
   },
@@ -844,6 +939,16 @@
    "count": 1
   },
   {
+   "municipalityName": "Alkmaar",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
+   "municipalityName": "Soest",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
    "municipalityName": "Kampen",
    "topic": "parkeren",
    "count": 1
@@ -879,6 +984,16 @@
    "count": 1
   },
   {
+   "municipalityName": "Leidschendam-Voorburg",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
+   "municipalityName": "Oirschot",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
    "municipalityName": "Dinkelland",
    "topic": "parkeren",
    "count": 1
@@ -894,6 +1009,16 @@
    "count": 1
   },
   {
+   "municipalityName": "Hollands Kroon",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
+   "municipalityName": "Meerssen",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
    "municipalityName": "Blaricum",
    "topic": "parkeren",
    "count": 1
@@ -904,17 +1029,17 @@
    "count": 1
   },
   {
+   "municipalityName": "Hellendoorn",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
    "municipalityName": "Zevenaar",
    "topic": "parkeren",
    "count": 1
   },
   {
    "municipalityName": "Zoetermeer",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "De Wolden",
    "topic": "parkeren",
    "count": 1
   },

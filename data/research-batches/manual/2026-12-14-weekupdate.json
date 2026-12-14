@@ -6,9 +6,9 @@
   "peildatum": "2026-12-07",
   "nextReviewAt": "2027-06-14",
   "publicationDecision": {
-    "publicationAllowed": false,
-    "approvedAt": null,
-    "approvedBy": null,
+    "publicationAllowed": true,
+    "approvedAt": "2026-12-14",
+    "approvedBy": "Mike",
     "sourceReviewReference": "docs/weekrapporten/2026-W51.md"
   },
   "municipalities": [
@@ -51,7 +51,14 @@
             {
               "type": "cbs-district",
               "operator": "in",
-              "values": ["WK015300", "WK015301", "WK015302", "WK015303", "WK015304", "WK015306"]
+              "values": [
+                "WK015300",
+                "WK015301",
+                "WK015302",
+                "WK015303",
+                "WK015304",
+                "WK015306"
+              ]
             }
           ],
           "notes": "Oud → nieuw: CVDR681931 (Huisvestingsverordening Enschede 2022, geldig tot en met 31-12-2026, grens € 365.000) wordt per 1-1-2027 opgevolgd door de Huisvestingsverordening Opkoopbescherming Enschede 2026 (raad 30-11-2026, voorstel B&W 6-10-2026 nr. 2600025866, bekendgemaakt Gemeenteblad 3-12-2026 nr. 562752, CVDR771176 volgens de metadata). Looptijd tot 1-1-2031. Wijken ongewijzigd. Let op: artikel 2 lid 2 onder b noemt € 403.000 (prijspeil 2027), de toelichting nog € 365.000 (prijspeil 2026); de verordening is leidend. De tekst bevat geen overgangsrecht en geen uitdrukkelijke intrekking van de verordening uit 2022 (die vervalt van rechtswege). Leges 2027 staan niet in de verordening (2026: € 952,10 volgens de gemeentepagina)."

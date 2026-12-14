@@ -5914,14 +5914,14 @@
       "title": "Opkoopbescherming",
       "regulationType": "opkoopbescherming",
       "scopeType": "wijk",
-      "scopeValue": "Zes wijken: Binnensingelgebied, Hogeland-Velve, Boswinkel-Stadsveld, Twekkelerveld-T.H.T., Enschede-Noord en Enschede-Zuid (bijlage 1); WOZ-waarde tot en met de jaarlijkse prijsgrens",
-      "shortDescription": "Een koopwoning in een van de zes aangewezen wijken met een WOZ-waarde tot en met de prijsgrens (€ 365.000 voor 2026 volgens de gemeentepagina), overgedragen op of na 1 januari 2023, mag in de eerste vier jaar na inschrijving van de leveringsakte alleen met een vergunning worden verhuurd. De verordening vervalt op 1 januari 2027; het college wil de regeling met vier jaar verlengen.",
-      "conditions": "De prijsgrens wordt jaarlijks opnieuw berekend en gepubliceerd (artikel 3). Vergunningsgronden en hardheidsclausule in de artikelen 4 en 5. Bij overtreding een bestuurlijke boete (artikel 9).",
-      "exceptions": "Zie artikel 4 van de verordening voor de gevallen waarin de vergunning moet worden verleend.",
+      "scopeValue": "Zes wijken: Binnensingelgebied, Hogeland-Velve, Boswinkel-Stadsveld, Twekkelerveld-T.H.T., Enschede-Noord en Enschede-Zuid (artikel 2 lid 2 onder a, bijlage 1); WOZ-waarde tot en met de jaarlijkse prijsgrens",
+      "shortDescription": "Een koopwoning in een van de zes aangewezen wijken met een WOZ-waarde tot en met de prijsgrens mag in de eerste vier jaar na inschrijving van de leveringsakte alleen met een verhuurvergunning worden verhuurd. Tot en met 31 december 2026 geldt de verordening uit 2022 (grens € 365.000, prijspeil 2026). Vanaf 1 januari 2027 tot 1 januari 2031 geldt de Huisvestingsverordening Opkoopbescherming Enschede 2026, in dezelfde zes wijken, met een grens van € 403.000 (prijspeil 2027).",
+      "conditions": "De prijsgrens wordt elk jaar op 1 januari opnieuw berekend met de zestigprocentmethode en gepubliceerd in het Gemeenteblad en op enschede.nl (artikel 3). De WOZ-waarde is die van het jaar waarin de akte van levering is ingeschreven (artikel 1 onder j). Beschermd zijn woningen die bij inschrijving vrij van huur waren, korter dan zes maanden verhuurd waren of met een verhuurvergunning opkoopbescherming werden verhuurd (artikel 2 lid 2 onder c). Niet als de verkoper of nieuwe eigenaar de gemeente of een woningcorporatie is (artikel 2 lid 3). Aanvragen alleen door de eigenaar, op het formulier of via de website (artikel 6); beslistermijn 8 weken, verlengbaar met 6 weken. Bestuurlijke boete bij overtreding: € 12.000, bij herhaling binnen vier jaar tot € 90.000 (artikel 9, bijlage 2).",
+      "exceptions": "De vergunning wordt verleend bij verhuur aan bloed- of aanverwanten in de eerste of tweede graad; bij tijdelijke verhuur van maximaal twaalf maanden (niet toeristisch) nadat de eigenaar er ten minste twaalf maanden zelf woonde; en bij woonruimte die onlosmakelijk deel is van, of met een eigen opgang boven, onder of naast, een winkel-, kantoor- of bedrijfsruimte ligt (artikel 4 lid 1). Hardheidsclausule in artikel 5.",
       "officialInformationUrl": "https://www.enschede.nl/opkoopbescherming",
       "officialApplicationUrl": "https://www.enschede.nl/opkoopbescherming",
       "applicationUrlStatus": "same-as-info-verified",
-      "applicationUrlVerifiedDate": "2026-11-18",
+      "applicationUrlVerifiedDate": "2026-12-14",
       "requiredDocuments": [
         {
           "id": "enschede-opkoop-2026-required-1",
@@ -5932,7 +5932,7 @@
           "officialTemplateUrl": null,
           "onlineFormUrl": "https://formulier.enschede.nl/vergunning-opkoopbescherming-aanvragen/startpagina",
           "responsibleAuthority": "Gemeente Enschede",
-          "lastVerifiedAt": "2026-11-18",
+          "lastVerifiedAt": "2026-12-14",
           "classification": "official-form"
         }
       ],
@@ -5942,15 +5942,15 @@
           "url": "https://formulier.enschede.nl/vergunning-opkoopbescherming-aanvragen/startpagina",
           "classification": "official-form",
           "responsibleAuthority": "Gemeente Enschede",
-          "lastVerifiedAt": "2026-11-18"
+          "lastVerifiedAt": "2026-12-14"
         }
       ],
-      "officialRegulationUrl": "https://lokaleregelgeving.overheid.nl/CVDR681931",
-      "documentIdentifier": "CVDR681931",
-      "effectiveDate": "2024-12-13",
-      "endDate": "2026-12-31",
+      "officialRegulationUrl": "https://zoek.officielebekendmakingen.nl/gmb-2026-562752.html",
+      "documentIdentifier": "CVDR771176",
+      "effectiveDate": "2027-01-01",
+      "endDate": "2030-12-31",
       "sourcePublicationDate": null,
-      "lastVerificationDate": "2026-11-18",
+      "lastVerificationDate": "2026-12-14",
       "sourceVerificationStatus": "verified live",
       "legalReviewStatus": "not reviewed",
       "canonicalType": "purchase-protection",
@@ -5959,37 +5959,37 @@
         "rent"
       ],
       "temporal": {
-        "validFrom": "2024-12-13",
-        "validUntil": "2026-12-31",
+        "validFrom": "2027-01-01",
+        "validUntil": "2030-12-31",
         "supersededBy": null,
         "previousVersion": null,
-        "lastCheckedAt": "2026-11-18",
+        "lastCheckedAt": "2026-12-14",
         "status": "current"
       },
       "verification": {
         "url": {
           "status": "verified",
-          "checkedAt": "2026-11-18"
+          "checkedAt": "2026-12-14"
         },
         "source": {
           "status": "verified-official",
-          "checkedAt": "2026-11-18"
+          "checkedAt": "2026-12-14"
         },
         "content": {
-          "status": "verified",
-          "checkedAt": "2026-11-18"
+          "status": "partially-verified",
+          "checkedAt": "2026-12-14"
         },
         "currentness": {
-          "status": "recheck-required",
-          "checkedAt": "2026-11-18"
+          "status": "verified",
+          "checkedAt": "2026-12-14"
         },
         "application": {
           "status": "same-as-info-verified",
-          "checkedAt": "2026-11-18"
+          "checkedAt": "2026-12-14"
         },
         "documents": {
           "status": "verified",
-          "checkedAt": "2026-11-18"
+          "checkedAt": "2026-12-14"
         },
         "legalReview": {
           "status": "not-reviewed",
@@ -6000,22 +6000,22 @@
       "evidence": [
         {
           "claimId": "enschede-opkoop-2026-applicability",
-          "claim": "Opkoopbescherming: Een koopwoning in een van de zes aangewezen wijken met een WOZ-waarde tot en met de prijsgrens (€ 365.000 voor 2026 volgens de gemeentepagina), overgedragen op of na 1 januari 2023, mag in de eerste vier jaar na inschrijving van de leveringsakte alleen met een vergunning worden verhuurd. De verordening vervalt op 1 januari 2027; het college wil de regeling met vier jaar verlengen.",
+          "claim": "Opkoopbescherming: Een koopwoning in een van de zes aangewezen wijken met een WOZ-waarde tot en met de prijsgrens mag in de eerste vier jaar na inschrijving van de leveringsakte alleen met een verhuurvergunning worden verhuurd. Tot en met 31 december 2026 geldt de verordening uit 2022 (grens € 365.000, prijspeil 2026). Vanaf 1 januari 2027 tot 1 januari 2031 geldt de Huisvestingsverordening Opkoopbescherming Enschede 2026, in dezelfde zes wijken, met een grens van € 403.000 (prijspeil 2027).",
           "evidenceType": "official-information",
           "url": "https://www.enschede.nl/opkoopbescherming",
           "identifier": null,
           "articleOrSection": null,
-          "verifiedAt": "2026-11-18",
+          "verifiedAt": "2026-12-14",
           "contentFingerprint": null
         },
         {
           "claimId": "enschede-opkoop-2026-legal-basis",
-          "claim": "Juridische basis: Huisvestingsverordening Opkoopbescherming Gemeente Enschede, Artikelen 1-10",
+          "claim": "Juridische basis: Huisvestingsverordening Opkoopbescherming Enschede 2026, Artikelen 1-10 (raadsbesluit 30 november 2026, Gemeenteblad 2026, 562752)",
           "evidenceType": "official-regulation",
-          "url": "https://lokaleregelgeving.overheid.nl/CVDR681931",
-          "identifier": "CVDR681931",
-          "articleOrSection": "Artikelen 1-10",
-          "verifiedAt": "2026-11-18",
+          "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-562752.html",
+          "identifier": "CVDR771176",
+          "articleOrSection": "Artikelen 1-10 (raadsbesluit 30 november 2026, Gemeenteblad 2026, 562752)",
+          "verifiedAt": "2026-12-14",
           "contentFingerprint": null
         },
         {
@@ -6025,21 +6025,21 @@
           "url": "https://www.enschede.nl/opkoopbescherming",
           "identifier": null,
           "articleOrSection": null,
-          "verifiedAt": "2026-11-18",
+          "verifiedAt": "2026-12-14",
           "contentFingerprint": null
         }
       ],
       "conflictStatus": "none-found",
       "conflicts": [],
       "geographicScopeReview": "verified",
-      "notes": "De verordening vervalt van rechtswege op 1 januari 2027. Het college wil de opkoopbescherming met vier jaar verlengen (raadsinformatiebrief evaluatie 20 januari 2026); een raadsbesluit is per 18-11-2026 niet gevonden. De gemeentepagina noemt sinds de laatste update de grens 2026 van € 365.000 (jaarlijkse herberekening, 60%-methode) en leges € 952,10. Leges: € 952,10. Handmatig onderzocht 2026-11-18 (manual-2026-11-18-maandupdate).",
+      "notes": "Oud → nieuw: CVDR681931 (Huisvestingsverordening Enschede 2022, geldig tot en met 31-12-2026, grens € 365.000) wordt per 1-1-2027 opgevolgd door de Huisvestingsverordening Opkoopbescherming Enschede 2026 (raad 30-11-2026, voorstel B&W 6-10-2026 nr. 2600025866, bekendgemaakt Gemeenteblad 3-12-2026 nr. 562752, CVDR771176 volgens de metadata). Looptijd tot 1-1-2031. Wijken ongewijzigd. Let op: artikel 2 lid 2 onder b noemt € 403.000 (prijspeil 2027), de toelichting nog € 365.000 (prijspeil 2026); de verordening is leidend. De tekst bevat geen overgangsrecht en geen uitdrukkelijke intrekking van de verordening uit 2022 (die vervalt van rechtswege). Leges 2027 staan niet in de verordening (2026: € 952,10 volgens de gemeentepagina). Handmatig onderzocht 2026-12-14 (manual-2026-12-14-weekupdate).",
       "geographicScope": {
         "operator": "OR",
-        "validFrom": "2024-12-13",
-        "validUntil": "2026-12-31",
+        "validFrom": "2027-01-01",
+        "validUntil": "2030-12-31",
         "supersededBy": null,
-        "sourceVersion": "CVDR681931",
-        "lastVerifiedDate": "2026-11-18",
+        "sourceVersion": "CVDR771176",
+        "lastVerifiedDate": "2026-12-14",
         "conditions": [
           {
             "type": "cbs-district",
@@ -6055,8 +6055,8 @@
             "evidence": [
               {
                 "municipalityCode": "GM0153",
-                "url": "https://lokaleregelgeving.overheid.nl/CVDR681931",
-                "section": "Artikelen 1-10"
+                "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-562752.html",
+                "section": "Artikelen 1-10 (raadsbesluit 30 november 2026, Gemeenteblad 2026, 562752)"
               }
             ]
           }
@@ -6065,7 +6065,7 @@
       "applicability": {
         "version": "1.0.0",
         "conclusiveWhenMatched": false,
-        "matchMessage": "Op basis van uw antwoorden valt deze woning onder de opkoopbescherming: in de eerste vier jaar na levering mag u haar alleen verhuren met een verhuurvergunning van de gemeente. Die vergunning is er alleen in de uitzonderingsgevallen die hieronder staan, zoals verhuur aan familie of tijdelijke verhuur nadat u er eerst zelf woonde. Let op: de verordening vervalt op 1 januari 2027, tenzij de gemeenteraad haar verlengt.",
+        "matchMessage": "Op basis van uw antwoorden valt deze woning onder de opkoopbescherming: in de eerste vier jaar na levering mag u haar alleen verhuren met een verhuurvergunning van de gemeente. Die vergunning is er alleen in de uitzonderingsgevallen die hieronder staan, zoals verhuur aan familie of tijdelijke verhuur nadat u er eerst zelf woonde. Vanaf 1 januari 2027 geldt een nieuwe verordening (tot 1 januari 2031) in dezelfde zes wijken.",
         "geographicNoMatchMessage": null,
         "conditions": [
           {
@@ -6076,8 +6076,8 @@
             "fact": "municipality.code",
             "operator": "equals",
             "value": "GM0153",
-            "evidenceSection": "Werkingsgebied van de regeling",
-            "evidenceUrl": "https://lokaleregelgeving.overheid.nl/CVDR681931"
+            "evidenceSection": "Werkingsgebied van de regeling (artikel 2 lid 2 onder a)",
+            "evidenceUrl": "https://zoek.officielebekendmakingen.nl/gmb-2026-562752.html"
           },
           {
             "id": "intends-rental",
@@ -6088,8 +6088,8 @@
             "value": "yes",
             "question": "Wilt u de woning verhuren in plaats van er zelf te wonen?",
             "answerType": "yes-no",
-            "evidenceSection": "Gemeentepagina en regeling, gecontroleerd 2026-11-10",
-            "evidenceUrl": "https://lokaleregelgeving.overheid.nl/CVDR681931",
+            "evidenceSection": "Huisvestingsverordening Opkoopbescherming Enschede 2026, gecontroleerd 2026-12-14",
+            "evidenceUrl": "https://zoek.officielebekendmakingen.nl/gmb-2026-562752.html",
             "noMatchMessage": "De opkoopbescherming gaat alleen over verhuren. Woont u er zelf, dan heeft u hiervoor geen vergunning nodig."
           },
           {
@@ -6101,8 +6101,8 @@
             "value": "yes",
             "question": "Is de woning minder dan vier jaar geleden aan u geleverd, of moet u de woning nog kopen?",
             "answerType": "yes-no",
-            "evidenceSection": "Gemeentepagina en regeling, gecontroleerd 2026-11-10",
-            "evidenceUrl": "https://lokaleregelgeving.overheid.nl/CVDR681931",
+            "evidenceSection": "Huisvestingsverordening Opkoopbescherming Enschede 2026, gecontroleerd 2026-12-14",
+            "evidenceUrl": "https://zoek.officielebekendmakingen.nl/gmb-2026-562752.html",
             "noMatchMessage": "De opkoopbescherming geldt alleen in de eerste vier jaar na de levering van de woning."
           },
           {
@@ -6112,13 +6112,13 @@
             "source": "user-input",
             "operator": "equals",
             "value": "yes",
-            "question": "Is de WOZ-waarde van de woning € 365.000 of lager (prijsgrens 2025)?",
+            "question": "Is de WOZ-waarde van de woning (in het jaar van levering) € 365.000 of lager bij levering in 2026, of € 403.000 of lager bij levering vanaf 2027?",
             "answerType": "yes-no-unknown",
-            "evidenceSection": "Gemeentepagina en regeling, gecontroleerd 2026-11-10",
-            "evidenceUrl": "https://lokaleregelgeving.overheid.nl/CVDR681931",
+            "evidenceSection": "Huisvestingsverordening Opkoopbescherming Enschede 2026, gecontroleerd 2026-12-14",
+            "evidenceUrl": "https://zoek.officielebekendmakingen.nl/gmb-2026-562752.html",
             "noMatchMessage": "Boven de prijsgrens geldt de opkoopbescherming in Enschede niet.",
             "onNoMatch": "uncertain",
-            "uncertainMessage": "of de WOZ-waarde onder de prijsgrens ligt: die wordt jaarlijks herberekend en de gemeentepagina noemt nog een oudere grens."
+            "uncertainMessage": "of de WOZ-waarde onder de prijsgrens ligt: die wordt elk jaar op 1 januari opnieuw berekend, en de toelichting bij de nieuwe verordening noemt nog de grens van 2026."
           }
         ]
       }
@@ -9062,14 +9062,14 @@
       "title": "Verkamering (omgevingsvergunning)",
       "regulationType": "omgevingsvergunning-kamerverhuur",
       "scopeType": "gemeente",
-      "scopeValue": "Gemeente Hilversum",
-      "shortDescription": "Verkameren (een woning omzetten naar onzelfstandige woonruimtes) is in heel Hilversum in principe verboden; alleen met een omgevingsvergunning op grond van het omgevingsplanonderdeel woningsplitsing en verkamering en de beleidsregels kan daarvan worden afgeweken.",
-      "conditions": "Strenge voorwaarden in de Beleidsregels woningsplitsing, verkamering en transformatie Hilversum 2023; in de gebieden op de kaart van de beleidsregels wordt geen vergunning verleend. Vooronderzoek mogelijk (antwoord gemiddeld 8 weken). Leges volgens de legesverordening, ook bij weigering.",
-      "exceptions": "Hospitaverhuur: als hoofdbewoner maximaal 25% van het woonoppervlak verhuren mag zonder omgevingsvergunning; mantelzorgers mogen meer dan 25% huren.",
+      "scopeValue": "Gemeente Hilversum (grondgebied van vóór de fusie met Wijdemeren); niet in de buurten op kaart 2 van de beleidsregels",
+      "shortDescription": "Verkameren (een woning omzetten naar onzelfstandige woonruimtes) is volgens het omgevingsplan in Hilversum niet toegestaan. Met een omgevingsvergunning kan het, getoetst aan de beleidsregels van december 2026: maximaal 4 kamers per woning en minimaal 18 m² privéruimte per kamer. In de buurten op de kaart van de beleidsregels wordt geen vergunning verleend.",
+      "conditions": "Beleidsregels 2026, paragraaf 3.3: maximaal 4 onzelfstandige woonruimtes per woning (3.3.2 e); minimaal 18 m² afsluitbare privé-verblijfsruimte per kamer (3.3.2 d); afsluitbare berging van minimaal 1,5 m² per kamer (3.3.2 a); melding bij de GAD en voldoende afvalcapaciteit (3.3.2 b); geen kamers in tweedelijnsbebouwing (3.3.2 c); ten minste 50% van het achtererf blijft buitenruimte, of het hele achtererf als dat kleiner is dan 15 m² (3.3.2 f); bestaande balkons blijven (3.3.2 g); afsluitbare deur naar de verblijfsruimten (3.3.4); geen onevenredige aantasting van verkeersveiligheid en van milieurechten van buren (3.3.3, 3.3.5); energielabel C bij ingebruikname (3.3.6). Daarnaast de parkeereisen van het omgevingsplan. Uitgesloten buurten: kaart 2 (externe bijlage exb-2026-42426), behalve winkelstraten met veel leegstand. Leges volgens de legesverordening, ook bij weigering.",
+      "exceptions": "Volwassenen die samen één huishouden vormen zonder afzonderlijke kamerverhuur verkameren niet (beleidsregels, inleiding 3.3). Hospitaverhuur: als hoofdbewoner maximaal 25% van het woonoppervlak verhuren mag zonder omgevingsvergunning; mantelzorgers mogen meer dan 25% huren (gemeentepagina, gecontroleerd 18-11-2026; niet in de beleidsregels).",
       "officialInformationUrl": "https://hilversum.nl/wonen/splitsing-gebouw-woning-enof-verhuur-kamers",
       "officialApplicationUrl": "https://hilversum.nl/wonen/splitsing-gebouw-woning-enof-verhuur-kamers",
       "applicationUrlStatus": "same-as-info-verified",
-      "applicationUrlVerifiedDate": "2026-11-18",
+      "applicationUrlVerifiedDate": "2026-12-14",
       "requiredDocuments": [],
       "applicationDocuments": [
         {
@@ -9077,15 +9077,15 @@
           "url": "https://omgevingswet.overheid.nl/home",
           "classification": "external-official-document",
           "responsibleAuthority": "Gemeente Hilversum",
-          "lastVerifiedAt": "2026-11-18"
+          "lastVerifiedAt": "2026-12-14"
         }
       ],
-      "officialRegulationUrl": "https://lokaleregelgeving.overheid.nl/CVDR716969/1",
-      "documentIdentifier": "CVDR716969",
-      "effectiveDate": "2024-03-14",
+      "officialRegulationUrl": "https://zoek.officielebekendmakingen.nl/gmb-2026-566974.html",
+      "documentIdentifier": "CVDR771412",
+      "effectiveDate": "2026-12-04",
       "endDate": null,
       "sourcePublicationDate": null,
-      "lastVerificationDate": "2026-11-18",
+      "lastVerificationDate": "2026-12-14",
       "sourceVerificationStatus": "verified live",
       "legalReviewStatus": "not reviewed",
       "canonicalType": "room-rental",
@@ -9094,37 +9094,37 @@
         "rooms"
       ],
       "temporal": {
-        "validFrom": "2024-03-14",
+        "validFrom": "2026-12-04",
         "validUntil": null,
         "supersededBy": null,
         "previousVersion": null,
-        "lastCheckedAt": "2026-11-18",
+        "lastCheckedAt": "2026-12-14",
         "status": "current"
       },
       "verification": {
         "url": {
           "status": "verified",
-          "checkedAt": "2026-11-18"
+          "checkedAt": "2026-12-14"
         },
         "source": {
           "status": "verified-official",
-          "checkedAt": "2026-11-18"
+          "checkedAt": "2026-12-14"
         },
         "content": {
           "status": "verified",
-          "checkedAt": "2026-11-18"
+          "checkedAt": "2026-12-14"
         },
         "currentness": {
           "status": "verified",
-          "checkedAt": "2026-11-18"
+          "checkedAt": "2026-12-14"
         },
         "application": {
           "status": "same-as-info-verified",
-          "checkedAt": "2026-11-18"
+          "checkedAt": "2026-12-14"
         },
         "documents": {
           "status": "verified",
-          "checkedAt": "2026-11-18"
+          "checkedAt": "2026-12-14"
         },
         "legalReview": {
           "status": "not-reviewed",
@@ -9135,22 +9135,22 @@
       "evidence": [
         {
           "claimId": "hilversum-kamerverhuur-2026-applicability",
-          "claim": "Verkamering (omgevingsvergunning): Verkameren (een woning omzetten naar onzelfstandige woonruimtes) is in heel Hilversum in principe verboden; alleen met een omgevingsvergunning op grond van het omgevingsplanonderdeel woningsplitsing en verkamering en de beleidsregels kan daarvan worden afgeweken.",
+          "claim": "Verkamering (omgevingsvergunning): Verkameren (een woning omzetten naar onzelfstandige woonruimtes) is volgens het omgevingsplan in Hilversum niet toegestaan. Met een omgevingsvergunning kan het, getoetst aan de beleidsregels van december 2026: maximaal 4 kamers per woning en minimaal 18 m² privéruimte per kamer. In de buurten op de kaart van de beleidsregels wordt geen vergunning verleend.",
           "evidenceType": "official-information",
           "url": "https://hilversum.nl/wonen/splitsing-gebouw-woning-enof-verhuur-kamers",
           "identifier": null,
           "articleOrSection": null,
-          "verifiedAt": "2026-11-18",
+          "verifiedAt": "2026-12-14",
           "contentFingerprint": null
         },
         {
           "claimId": "hilversum-kamerverhuur-2026-legal-basis",
-          "claim": "Juridische basis: Huisvestingsverordening Gooi en Vechtstreek 2024. Hilversum (hoofdstuk 6 opkoopbescherming)",
+          "claim": "Juridische basis: Beleidsregels Woningsplitsing, verkamering en transformatie Hilversum (versie 2026), bij het Chw paraplubestemmingsplan Woningsplitsing en verkamering (omgevingsplan), Paragraaf 3.3 (verkamering), 3.4 (transformatie), 5.2",
           "evidenceType": "official-regulation",
-          "url": "https://lokaleregelgeving.overheid.nl/CVDR716969/1",
-          "identifier": "CVDR716969",
-          "articleOrSection": null,
-          "verifiedAt": "2026-11-18",
+          "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-566974.html",
+          "identifier": "CVDR771412",
+          "articleOrSection": "Paragraaf 3.3 (verkamering), 3.4 (transformatie), 5.2",
+          "verifiedAt": "2026-12-14",
           "contentFingerprint": null
         },
         {
@@ -9160,21 +9160,21 @@
           "url": "https://hilversum.nl/wonen/splitsing-gebouw-woning-enof-verhuur-kamers",
           "identifier": null,
           "articleOrSection": null,
-          "verifiedAt": "2026-11-18",
+          "verifiedAt": "2026-12-14",
           "contentFingerprint": null
         }
       ],
       "conflictStatus": "none-found",
       "conflicts": [],
       "geographicScopeReview": "fully-verified",
-      "notes": "Gebiedenkaart: experience.arcgis.com (link op de gemeentepagina). Handmatig onderzocht 2026-11-18 (manual-2026-11-18-maandupdate).",
+      "notes": "Oud → nieuw: Beleidsregels woningsplitsing, verkamering en transformatie Hilversum 2023 (CVDR716969) → versie 2026 (Gemeenteblad 4-12-2026 nr. 566974, CVDR771412 volgens de metadata; geen uitdrukkelijke intrekking, de tekst noemt het een 'nieuwere versie'). Nieuw ten opzichte van de vastgelegde regel: maximaal 4 kamers, 18 m² per kamer, berging 1,5 m² per kamer, energielabel C. Juridische basis gecorrigeerd: dit is het omgevingsplan (Chw paraplubestemmingsplan) met de beleidsregels, niet de Huisvestingsverordening Gooi en Vechtstreek (par. 2.2). Volgens par. 1.2 gelden de beleidsregels alleen voor het grondgebied van Hilversum van vóór de fusie met Wijdemeren (1-1-2027). Gebiedenkaart: experience.arcgis.com (link op de gemeentepagina); buurten niet als tekst in de beleidsregels. Handmatig onderzocht 2026-12-14 (manual-2026-12-14-weekupdate).",
       "geographicScope": {
         "operator": "AND",
-        "validFrom": "2024-03-14",
+        "validFrom": "2026-12-04",
         "validUntil": null,
         "supersededBy": null,
-        "sourceVersion": "CVDR716969",
-        "lastVerifiedDate": "2026-11-18",
+        "sourceVersion": "CVDR771412",
+        "lastVerifiedDate": "2026-12-14",
         "conditions": [
           {
             "type": "municipality",
@@ -9183,8 +9183,8 @@
             "evidence": [
               {
                 "municipalityCode": "GM0402",
-                "url": "https://lokaleregelgeving.overheid.nl/CVDR716969/1",
-                "section": null
+                "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-566974.html",
+                "section": "Paragraaf 3.3 (verkamering), 3.4 (transformatie), 5.2"
               }
             ]
           }
@@ -9193,7 +9193,7 @@
       "applicability": {
         "version": "1.0.0",
         "conclusiveWhenMatched": true,
-        "matchMessage": "Op basis van uw antwoorden heeft u voor deze kamerverhuur een vergunning nodig. Verkameren is in heel Hilversum in principe verboden; alleen met een omgevingsvergunning onder strenge voorwaarden kan het, en in de gebieden op de kaart van de beleidsregels niet.",
+        "matchMessage": "Op basis van uw antwoorden heeft u voor deze kamerverhuur een vergunning nodig. Verkameren is in Hilversum volgens het omgevingsplan niet toegestaan; met een omgevingsvergunning kan het (maximaal 4 kamers, minimaal 18 m² per kamer), maar in de buurten op de kaart van de beleidsregels niet.",
         "geographicNoMatchMessage": null,
         "conditions": [
           {
@@ -9205,7 +9205,7 @@
             "operator": "equals",
             "value": "GM0402",
             "evidenceSection": "Werkingsgebied van de regeling",
-            "evidenceUrl": "https://lokaleregelgeving.overheid.nl/CVDR716969/1"
+            "evidenceUrl": "https://zoek.officielebekendmakingen.nl/gmb-2026-566974.html"
           },
           {
             "id": "room-rental-intent",
@@ -9463,22 +9463,22 @@
       "title": "Woningsplitsing (omgevingsvergunning)",
       "regulationType": "omgevingsvergunning-splitsen",
       "scopeType": "gemeente",
-      "scopeValue": "Gemeente Hilversum",
-      "shortDescription": "Woningsplitsing (een of meer woningen toevoegen aan een bestaande woning of gebouw) is in Hilversum zonder omgevingsvergunning niet toegestaan; onder strenge voorwaarden kan een vergunning worden verleend.",
-      "conditions": "Toets aan het omgevingsplanonderdeel woningsplitsing en verkamering en de beleidsregels 2023; in een aantal gebieden is de kans op een vergunning klein. Leges volgens de legesverordening.",
+      "scopeValue": "Gemeente Hilversum (grondgebied van vóór de fusie met Wijdemeren); niet in de buurten op kaart 1 van de beleidsregels",
+      "shortDescription": "Woningsplitsing (een of meer woningen toevoegen aan een bestaande woning of gebouw) is volgens het omgevingsplan in Hilversum niet toegestaan zonder omgevingsvergunning. De vergunning wordt getoetst aan de beleidsregels van december 2026, met onder meer minimaal 35 m² verblijfsruimte per woning. In de buurten op de kaart van de beleidsregels wordt geen vergunning verleend.",
+      "conditions": "Beleidsregels 2026, paragraaf 3.2: minimaal 35 m² verblijfsruimte per nieuwe woning; bij wonen boven winkels minimaal 25 m² als 35 m² fysiek niet kan (3.2.2 d en g); afsluitbare berging van minimaal 3 m² op de begane grond of ondergronds, of een gezamenlijke fietsenberging volgens bijlage 3 (3.2.2 a); melding bij de GAD (3.2.2 b); geen woning in tweedelijnsbebouwing (3.2.2 c); ten minste 50% van het achtererf blijft buitenruimte, of het hele achtererf als dat kleiner is dan 15 m² (3.2.2 e); bestaande balkons blijven (3.2.2 f); eigen afsluitbare toegang (3.2.4); geen onevenredige aantasting van verkeersveiligheid en van milieurechten van buren (3.2.3, 3.2.5); energielabel C bij ingebruikname (3.2.6). Daarnaast de parkeereisen van het omgevingsplan. Uitgesloten buurten (overconcentratie): kaart 1 (externe bijlage exb-2026-42427), behalve winkelstraten met veel leegstand. Leges volgens de legesverordening.",
       "exceptions": "Voor kadastraal splitsen in appartementsrechten is in Hilversum volgens de gemeente (nog) geen splitsingsvergunning nodig.",
       "officialInformationUrl": "https://hilversum.nl/wonen/splitsing-gebouw-woning-enof-verhuur-kamers",
       "officialApplicationUrl": "https://hilversum.nl/wonen/splitsing-gebouw-woning-enof-verhuur-kamers",
       "applicationUrlStatus": "same-as-info-verified",
-      "applicationUrlVerifiedDate": "2026-11-18",
+      "applicationUrlVerifiedDate": "2026-12-14",
       "requiredDocuments": [],
       "applicationDocuments": [],
-      "officialRegulationUrl": "https://lokaleregelgeving.overheid.nl/CVDR716969/1",
-      "documentIdentifier": "CVDR716969",
-      "effectiveDate": "2024-03-14",
+      "officialRegulationUrl": "https://zoek.officielebekendmakingen.nl/gmb-2026-566974.html",
+      "documentIdentifier": "CVDR771412",
+      "effectiveDate": "2026-12-04",
       "endDate": null,
       "sourcePublicationDate": null,
-      "lastVerificationDate": "2026-11-18",
+      "lastVerificationDate": "2026-12-14",
       "sourceVerificationStatus": "verified live",
       "legalReviewStatus": "not reviewed",
       "canonicalType": "split-building-permit",
@@ -9487,37 +9487,37 @@
         "split"
       ],
       "temporal": {
-        "validFrom": "2024-03-14",
+        "validFrom": "2026-12-04",
         "validUntil": null,
         "supersededBy": null,
         "previousVersion": null,
-        "lastCheckedAt": "2026-11-18",
+        "lastCheckedAt": "2026-12-14",
         "status": "current"
       },
       "verification": {
         "url": {
           "status": "verified",
-          "checkedAt": "2026-11-18"
+          "checkedAt": "2026-12-14"
         },
         "source": {
           "status": "verified-official",
-          "checkedAt": "2026-11-18"
+          "checkedAt": "2026-12-14"
         },
         "content": {
           "status": "verified",
-          "checkedAt": "2026-11-18"
+          "checkedAt": "2026-12-14"
         },
         "currentness": {
           "status": "verified",
-          "checkedAt": "2026-11-18"
+          "checkedAt": "2026-12-14"
         },
         "application": {
           "status": "same-as-info-verified",
-          "checkedAt": "2026-11-18"
+          "checkedAt": "2026-12-14"
         },
         "documents": {
           "status": "not-applicable",
-          "checkedAt": "2026-11-18"
+          "checkedAt": "2026-12-14"
         },
         "legalReview": {
           "status": "not-reviewed",
@@ -9528,22 +9528,22 @@
       "evidence": [
         {
           "claimId": "hilversum-splitsen-2026-applicability",
-          "claim": "Woningsplitsing (omgevingsvergunning): Woningsplitsing (een of meer woningen toevoegen aan een bestaande woning of gebouw) is in Hilversum zonder omgevingsvergunning niet toegestaan; onder strenge voorwaarden kan een vergunning worden verleend.",
+          "claim": "Woningsplitsing (omgevingsvergunning): Woningsplitsing (een of meer woningen toevoegen aan een bestaande woning of gebouw) is volgens het omgevingsplan in Hilversum niet toegestaan zonder omgevingsvergunning. De vergunning wordt getoetst aan de beleidsregels van december 2026, met onder meer minimaal 35 m² verblijfsruimte per woning. In de buurten op de kaart van de beleidsregels wordt geen vergunning verleend.",
           "evidenceType": "official-information",
           "url": "https://hilversum.nl/wonen/splitsing-gebouw-woning-enof-verhuur-kamers",
           "identifier": null,
           "articleOrSection": null,
-          "verifiedAt": "2026-11-18",
+          "verifiedAt": "2026-12-14",
           "contentFingerprint": null
         },
         {
           "claimId": "hilversum-splitsen-2026-legal-basis",
-          "claim": "Juridische basis: Huisvestingsverordening Gooi en Vechtstreek 2024. Hilversum (hoofdstuk 6 opkoopbescherming)",
+          "claim": "Juridische basis: Beleidsregels Woningsplitsing, verkamering en transformatie Hilversum (versie 2026), bij het Chw paraplubestemmingsplan Woningsplitsing en verkamering (omgevingsplan), Paragraaf 3.2 (woningsplitsing), 3.4 (transformatie), 5.1",
           "evidenceType": "official-regulation",
-          "url": "https://lokaleregelgeving.overheid.nl/CVDR716969/1",
-          "identifier": "CVDR716969",
-          "articleOrSection": null,
-          "verifiedAt": "2026-11-18",
+          "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-566974.html",
+          "identifier": "CVDR771412",
+          "articleOrSection": "Paragraaf 3.2 (woningsplitsing), 3.4 (transformatie), 5.1",
+          "verifiedAt": "2026-12-14",
           "contentFingerprint": null
         },
         {
@@ -9553,21 +9553,21 @@
           "url": "https://hilversum.nl/wonen/splitsing-gebouw-woning-enof-verhuur-kamers",
           "identifier": null,
           "articleOrSection": null,
-          "verifiedAt": "2026-11-18",
+          "verifiedAt": "2026-12-14",
           "contentFingerprint": null
         }
       ],
       "conflictStatus": "none-found",
       "conflicts": [],
       "geographicScopeReview": "fully-verified",
-      "notes": "Gemeentepagina appartementen: 'nog geen splitsingsvergunning nodig voor het kadastraal opsplitsen in appartementsrechten'. Handmatig onderzocht 2026-11-18 (manual-2026-11-18-maandupdate).",
+      "notes": "Oud → nieuw: Beleidsregels 2023 (CVDR716969) → versie 2026 (Gemeenteblad 4-12-2026 nr. 566974, CVDR771412 volgens de metadata). Nieuw vastgelegd: 35 m² per woning (25 m² boven winkels), berging 3 m², energielabel C. Juridische basis gecorrigeerd (omgevingsplan met beleidsregels, niet de Huisvestingsverordening). Geldt alleen voor het grondgebied van vóór de fusie met Wijdemeren (par. 1.2). Gemeentepagina appartementen: 'nog geen splitsingsvergunning nodig voor het kadastraal opsplitsen in appartementsrechten'. Handmatig onderzocht 2026-12-14 (manual-2026-12-14-weekupdate).",
       "geographicScope": {
         "operator": "AND",
-        "validFrom": "2024-03-14",
+        "validFrom": "2026-12-04",
         "validUntil": null,
         "supersededBy": null,
-        "sourceVersion": "CVDR716969",
-        "lastVerifiedDate": "2026-11-18",
+        "sourceVersion": "CVDR771412",
+        "lastVerifiedDate": "2026-12-14",
         "conditions": [
           {
             "type": "municipality",
@@ -9576,8 +9576,8 @@
             "evidence": [
               {
                 "municipalityCode": "GM0402",
-                "url": "https://lokaleregelgeving.overheid.nl/CVDR716969/1",
-                "section": null
+                "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-566974.html",
+                "section": "Paragraaf 3.2 (woningsplitsing), 3.4 (transformatie), 5.1"
               }
             ]
           }
@@ -9598,7 +9598,7 @@
             "operator": "equals",
             "value": "GM0402",
             "evidenceSection": "Werkingsgebied van de regeling",
-            "evidenceUrl": "https://lokaleregelgeving.overheid.nl/CVDR716969/1"
+            "evidenceUrl": "https://zoek.officielebekendmakingen.nl/gmb-2026-566974.html"
           },
           {
             "id": "split-intent",

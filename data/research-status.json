@@ -1844,21 +1844,23 @@
       "province": "Overijssel",
       "researchStatus": "partially-verified",
       "researchStartedAt": "2026-10-24",
-      "researchCompletedAt": "2026-11-18",
-      "lastCheckedAt": "2026-11-18",
-      "nextReviewAt": "2026-12-15",
+      "researchCompletedAt": "2026-12-14",
+      "lastCheckedAt": "2026-12-14",
+      "nextReviewAt": "2027-01-05",
       "researchedPermitTypes": [
         "purchase-protection",
         "room-rental"
       ],
       "unresolvedQuestions": [
-        "Opkoopverordening vervalt 1 januari 2027: raadsbesluit over verlenging (voorgenomen, raadsinformatiebrief 20-01-2026) per 18-11-2026 niet gevonden.",
+        "Verordening 2026: niet uitdrukkelijk geregeld of woningen die vóór 1 januari 2027 zijn geleverd (inschrijving 2023–2026) in hun eerste vier jaar onder de nieuwe verordening vallen; geen overgangsrecht. Navragen bij de gemeente of juridisch laten beoordelen.",
+        "Prijsgrens: artikel 2 (€ 403.000, prijspeil 2027) wijkt af van de toelichting (€ 365.000, prijspeil 2026). Controleren op enschede.nl/opkoopbescherming zodra de gemeente de grens 2027 publiceert.",
+        "Leges 2027 voor de verhuurvergunning opkoopbescherming (legesverordening 2027).",
         "Drempels en quota kamerverhuur uit het omgevingsplan halen.",
         "Splitsen/woningvorming nog niet onderzocht."
       ],
       "conflicts": [],
       "sourceCount": 4,
-      "notes": "Handmatig bronnenonderzoek 2026-11-18 (manual-2026-11-18-maandupdate): opkoopbescherming, kamerverhuur/omzetting, splitsen/woningvorming, leges en aanvraagroute."
+      "notes": "Weekupdate 2026-12-14 (manual-2026-12-14-weekupdate): opvolger opkoopverordening verwerkt (gmb-2026-562752, ingang 1-1-2027); zie docs/weekrapporten/2026-W51.md."
     },
     {
       "municipalityCode": "GM0232",
@@ -2584,22 +2586,24 @@
       "province": "Noord-Holland",
       "researchStatus": "partially-verified",
       "researchStartedAt": "2026-11-18",
-      "researchCompletedAt": "2026-11-18",
-      "lastCheckedAt": "2026-11-18",
-      "nextReviewAt": "2027-05-18",
+      "researchCompletedAt": "2026-12-14",
+      "lastCheckedAt": "2026-12-14",
+      "nextReviewAt": "2027-01-05",
       "researchedPermitTypes": [
         "purchase-protection",
         "room-rental",
         "dwelling-formation"
       ],
       "unresolvedQuestions": [
-        "WOZ-grens: verordening € 450.000 (NHG 2025) tegenover gemeentepagina € 470.000 (NHG 2026); nagaan of de verordening dynamisch naar de NHG-grens verwijst.",
-        "CBS-wijkcodes Centrum, Oost en Zuid vastleggen als adresregel.",
-        "Minimale maten en afstandsregels uit de beleidsregels 2023 (CVDR716969) vastleggen."
+        "Opkoop: WOZ-grens volgens de verordening € 450.000 (NHG 2025) tegenover € 470.000 (NHG 2026) op de gemeentepagina; nagaan of de verordening dynamisch naar de NHG-grens verwijst (per 1-1-2027 NHG € 500.000).",
+        "CBS-wijkcodes Centrum, Oost en Zuid vastleggen als adresregel (opkoop).",
+        "Uitgesloten buurten voor splitsen (kaart 1) en verkamering (kaart 2) staan alleen als kaart in de beleidsregels; buurtcodes vastleggen als adresregel.",
+        "Vaststellingsdatum en orgaan van de beleidsregels 2026 staan niet in de gepubliceerde tekst (inwerkingtreding volgens de metadata 4-12-2026).",
+        "Herindeling 1-1-2027: welke regels gelden in het voormalige Wijdemeren (de beleidsregels gelden alleen voor het oude Hilversum)."
       ],
       "conflicts": [],
       "sourceCount": 6,
-      "notes": "Handmatig bronnenonderzoek 2026-11-18 (manual-2026-11-18-maandupdate): opkoopbescherming, kamerverhuur/omzetting, splitsen/woningvorming, leges en aanvraagroute."
+      "notes": "Weekupdate 2026-12-14 (manual-2026-12-14-weekupdate): beleidsregels woningsplitsing en verkamering 2026 verwerkt (gmb-2026-566974); zie docs/weekrapporten/2026-W51.md."
     },
     {
       "municipalityCode": "GM1963",

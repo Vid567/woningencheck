@@ -19,6 +19,7 @@ jobs:
         run: node scripts/verify-data.mjs
       - run: node scripts/verify-pipeline.mjs
       - run: node scripts/test-applicability.mjs
+      - run: node tests/temporal-validity.mjs
       - run: node scripts/test-geography.mjs
       - run: node tests/heritage-regression.mjs
       - run: node tests/heritage-amsterdam.mjs

@@ -647,7 +647,7 @@
   "enschede-opkoop-2026": {
    "version": "1.0.0",
    "conclusiveWhenMatched": false,
-   "matchMessage": "Op basis van uw antwoorden valt deze woning onder de opkoopbescherming: in de eerste vier jaar na levering mag u haar alleen verhuren met een verhuurvergunning van de gemeente. Die vergunning is er alleen in de uitzonderingsgevallen die hieronder staan, zoals verhuur aan familie of tijdelijke verhuur nadat u er eerst zelf woonde. Let op: de verordening vervalt op 1 januari 2027, tenzij de gemeenteraad haar verlengt.",
+   "matchMessage": "Op basis van uw antwoorden valt deze woning onder de opkoopbescherming: in de eerste vier jaar na levering mag u haar alleen verhuren met een verhuurvergunning van de gemeente. Die vergunning is er alleen in de uitzonderingsgevallen die hieronder staan, zoals verhuur aan familie of tijdelijke verhuur nadat u er eerst zelf woonde. Vanaf 1 januari 2027 geldt een nieuwe verordening (tot 1 januari 2031) in dezelfde zes wijken.",
    "geographicNoMatchMessage": null,
    "conditions": [
     {
@@ -658,8 +658,8 @@
      "fact": "municipality.code",
      "operator": "equals",
      "value": "GM0153",
-     "evidenceSection": "Werkingsgebied van de regeling",
-     "evidenceUrl": "https://lokaleregelgeving.overheid.nl/CVDR681931"
+     "evidenceSection": "Werkingsgebied van de regeling (artikel 2 lid 2 onder a)",
+     "evidenceUrl": "https://zoek.officielebekendmakingen.nl/gmb-2026-562752.html"
     },
     {
      "id": "intends-rental",
@@ -670,8 +670,8 @@
      "value": "yes",
      "question": "Wilt u de woning verhuren in plaats van er zelf te wonen?",
      "answerType": "yes-no",
-     "evidenceSection": "Gemeentepagina en regeling, gecontroleerd 2026-11-10",
-     "evidenceUrl": "https://lokaleregelgeving.overheid.nl/CVDR681931",
+     "evidenceSection": "Huisvestingsverordening Opkoopbescherming Enschede 2026, gecontroleerd 2026-12-14",
+     "evidenceUrl": "https://zoek.officielebekendmakingen.nl/gmb-2026-562752.html",
      "noMatchMessage": "De opkoopbescherming gaat alleen over verhuren. Woont u er zelf, dan heeft u hiervoor geen vergunning nodig."
     },
     {
@@ -683,8 +683,8 @@
      "value": "yes",
      "question": "Is de woning minder dan vier jaar geleden aan u geleverd, of moet u de woning nog kopen?",
      "answerType": "yes-no",
-     "evidenceSection": "Gemeentepagina en regeling, gecontroleerd 2026-11-10",
-     "evidenceUrl": "https://lokaleregelgeving.overheid.nl/CVDR681931",
+     "evidenceSection": "Huisvestingsverordening Opkoopbescherming Enschede 2026, gecontroleerd 2026-12-14",
+     "evidenceUrl": "https://zoek.officielebekendmakingen.nl/gmb-2026-562752.html",
      "noMatchMessage": "De opkoopbescherming geldt alleen in de eerste vier jaar na de levering van de woning."
     },
     {
@@ -694,13 +694,13 @@
      "source": "user-input",
      "operator": "equals",
      "value": "yes",
-     "question": "Is de WOZ-waarde van de woning € 365.000 of lager (prijsgrens 2025)?",
+     "question": "Is de WOZ-waarde van de woning (in het jaar van levering) € 365.000 of lager bij levering in 2026, of € 403.000 of lager bij levering vanaf 2027?",
      "answerType": "yes-no-unknown",
-     "evidenceSection": "Gemeentepagina en regeling, gecontroleerd 2026-11-10",
-     "evidenceUrl": "https://lokaleregelgeving.overheid.nl/CVDR681931",
+     "evidenceSection": "Huisvestingsverordening Opkoopbescherming Enschede 2026, gecontroleerd 2026-12-14",
+     "evidenceUrl": "https://zoek.officielebekendmakingen.nl/gmb-2026-562752.html",
      "noMatchMessage": "Boven de prijsgrens geldt de opkoopbescherming in Enschede niet.",
      "onNoMatch": "uncertain",
-     "uncertainMessage": "of de WOZ-waarde onder de prijsgrens ligt: die wordt jaarlijks herberekend en de gemeentepagina noemt nog een oudere grens."
+     "uncertainMessage": "of de WOZ-waarde onder de prijsgrens ligt: die wordt elk jaar op 1 januari opnieuw berekend, en de toelichting bij de nieuwe verordening noemt nog de grens van 2026."
     }
    ]
   },
@@ -4242,7 +4242,7 @@
   "hilversum-kamerverhuur-2026": {
    "version": "1.0.0",
    "conclusiveWhenMatched": true,
-   "matchMessage": "Op basis van uw antwoorden heeft u voor deze kamerverhuur een vergunning nodig. Verkameren is in heel Hilversum in principe verboden; alleen met een omgevingsvergunning onder strenge voorwaarden kan het, en in de gebieden op de kaart van de beleidsregels niet.",
+   "matchMessage": "Op basis van uw antwoorden heeft u voor deze kamerverhuur een vergunning nodig. Verkameren is in Hilversum volgens het omgevingsplan niet toegestaan; met een omgevingsvergunning kan het (maximaal 4 kamers, minimaal 18 m² per kamer), maar in de buurten op de kaart van de beleidsregels niet.",
    "geographicNoMatchMessage": null,
    "conditions": [
     {
@@ -4254,7 +4254,7 @@
      "operator": "equals",
      "value": "GM0402",
      "evidenceSection": "Werkingsgebied van de regeling",
-     "evidenceUrl": "https://lokaleregelgeving.overheid.nl/CVDR716969/1"
+     "evidenceUrl": "https://zoek.officielebekendmakingen.nl/gmb-2026-566974.html"
     },
     {
      "id": "room-rental-intent",
@@ -4427,7 +4427,7 @@
      "operator": "equals",
      "value": "GM0402",
      "evidenceSection": "Werkingsgebied van de regeling",
-     "evidenceUrl": "https://lokaleregelgeving.overheid.nl/CVDR716969/1"
+     "evidenceUrl": "https://zoek.officielebekendmakingen.nl/gmb-2026-566974.html"
     },
     {
      "id": "split-intent",
@@ -4637,12 +4637,17 @@
    ]
   }
  },
- "updatedAt": "2026-11-18",
+ "updatedAt": "2026-12-14",
  "changes": [
   {
    "date": "2026-11-18",
    "batch": "manual-2026-11-18-maandupdate",
    "note": "Vragen voor 16 nieuwe regels; Nijmegen kamerverhuur aangepast aan raadsbesluit 14-10-2026; Maastricht datum volgens CVDR767187. Publicatie samen met de batch, na akkoord Mike."
+  },
+  {
+   "date": "2026-12-14",
+   "batch": "manual-2026-12-14-weekupdate",
+   "note": "Enschede opkoop: nieuwe verordening per 1-1-2027 (grens € 403.000) in vraag en uitkomst; Hilversum: bron naar beleidsregels 2026 (gmb-2026-566974), kamerverhuur-uitkomst met 4 kamers / 18 m². Publicatie samen met de batch, na akkoord Mike."
   }
  ]
 }

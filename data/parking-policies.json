@@ -1,18 +1,76 @@
 {
  "schemaVersion": "1.0.0",
- "peildatum": "2026-12-07",
+ "peildatum": "2026-12-14",
  "source": "Lokale Regelgeving (CVDR) via SRU zoekservice.overheid.nl",
  "query": "title any \"parkeernormen parkeernorm parkeerbeleid parkeernota parkeerbeleidsplan parkeerbeleidsregels parkeerregels parkeren parkeervoorzieningen uitweg uitwegen uitwegvergunning uitrit uitritten inrit inritten\"",
  "method": "Titelzoekvraag; geldend op peildatum; gemeenten volgens CBS-indeling 2026; per CVDR-regeling de hoogste versie; uitsluitingen voor parkeervergunningen, tarieven en verkeersbesluiten.",
  "caveat": "Verwijzingen naar officiële regelingen, automatisch geselecteerd op titel. Geen juridische conclusie; de regeling zelf en de gemeente zijn leidend. Een ontbrekende regeling betekent niet dat er geen regels zijn: de uitwegregels kunnen in de APV of het omgevingsplan staan.",
- "rawHits": 2554,
+ "rawHits": 2557,
  "counts": {
   "municipalities": 228,
   "withUitweg": 98,
   "withParkeernormen": 192,
-  "regulations": 349
+  "regulations": 350
  },
  "municipalities": {
+  "GM0274": {
+   "municipalityName": "Renkum",
+   "uitweg": [
+    {
+     "cvdr": "CVDR724673",
+     "title": "Beleidsregel uitwegen gemeente Renkum 2024",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR724673",
+     "validFrom": "2026-12-12",
+     "validUntil": null,
+     "ratifiedBy": "college van burgemeester en wethouders",
+     "omgevingswet": "nee"
+    }
+   ],
+   "parkeernormen": [
+    {
+     "cvdr": "CVDR724744",
+     "title": "Beleidsregel Nota parkeernormen gemeente Renkum 2024",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR724744",
+     "validFrom": "2024-09-26",
+     "validUntil": null,
+     "ratifiedBy": "college van burgemeester en wethouders",
+     "omgevingswet": "nee"
+    }
+   ]
+  },
+  "GM0150": {
+   "municipalityName": "Deventer",
+   "uitweg": [],
+   "parkeernormen": [
+    {
+     "cvdr": "CVDR771355",
+     "title": "Nota parkeerbeleid Deventer 2026",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR771355",
+     "validFrom": "2026-12-08",
+     "validUntil": null,
+     "ratifiedBy": "gemeenteraad",
+     "omgevingswet": "nee"
+    },
+    {
+     "cvdr": "CVDR771354",
+     "title": "Beleidsregels Parkeernormen Deventer 2026",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR771354",
+     "validFrom": "2026-12-08",
+     "validUntil": null,
+     "ratifiedBy": "gemeenteraad",
+     "omgevingswet": "nee"
+    },
+    {
+     "cvdr": "CVDR309108",
+     "title": "Beleidsregel Parkeernormen 2013",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR309108",
+     "validFrom": "2014-02-05",
+     "validUntil": null,
+     "ratifiedBy": "college van burgemeester en wethouders",
+     "omgevingswet": "nee"
+    }
+   ]
+  },
   "GM0213": {
    "municipalityName": "Brummen",
    "uitweg": [
@@ -825,7 +883,7 @@
      "title": "Verordening op de heffing en invordering van aanlegrechten uitweg Sittard-Geleen 2026",
      "url": "https://lokaleregelgeving.overheid.nl/CVDR748546",
      "validFrom": "2025-12-04",
-     "validUntil": null,
+     "validUntil": "2027-01-01",
      "ratifiedBy": "gemeenteraad",
      "omgevingswet": "nee"
     }
@@ -2357,31 +2415,6 @@
      "cvdr": "CVDR724621",
      "title": "Beleidsregels Parkeernormen Druten",
      "url": "https://lokaleregelgeving.overheid.nl/CVDR724621",
-     "validFrom": "2024-09-26",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
-  "GM0274": {
-   "municipalityName": "Renkum",
-   "uitweg": [
-    {
-     "cvdr": "CVDR724673",
-     "title": "Beleidsregel uitwegen gemeente Renkum 2024",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR724673",
-     "validFrom": "2024-09-25",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR724744",
-     "title": "Beleidsregel Nota parkeernormen gemeente Renkum 2024",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR724744",
      "validFrom": "2024-09-26",
      "validUntil": null,
      "ratifiedBy": "college van burgemeester en wethouders",
@@ -4336,30 +4369,6 @@
      "validFrom": "2016-03-24",
      "validUntil": null,
      "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
-  "GM0150": {
-   "municipalityName": "Deventer",
-   "uitweg": [],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR383329",
-     "title": "BELEIDSREGELS PARKEREN BESTEMMINGSPLANNEN DEVENTER (versie 2015)",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR383329",
-     "validFrom": "2015-12-15",
-     "validUntil": "2026-12-08",
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR309108",
-     "title": "Beleidsregel Parkeernormen 2013",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR309108",
-     "validFrom": "2014-02-05",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
     }
    ]

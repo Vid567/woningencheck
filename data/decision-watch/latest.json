@@ -1,71 +1,99 @@
 {
  "schemaVersion": "1.0.0",
- "peildatum": "2026-12-14",
- "since": "2026-12-06",
+ "peildatum": "2026-12-21",
+ "since": "2026-12-13",
  "source": "Officiële Bekendmakingen via SRU repository.overheid.nl",
- "count": 9,
+ "count": 23,
  "signals": [
   {
-   "id": "gmb-2026-579313",
-   "date": "2026-12-11",
-   "municipalityCode": "GM0796",
-   "municipalityName": "'s-Hertogenbosch",
-   "title": "Verordening op de heffing en de invordering van leges ‘s-Hertogenbosch 2027 (Legesverordening ‘s-Hertogenbosch 2027).",
+   "id": "gmb-2026-590293",
+   "date": "2026-12-18",
+   "municipalityCode": "GM0148",
+   "municipalityName": "Dalfsen",
+   "title": "Verordening op de heffing en de invordering van leges 2026 (Legesverordening 2026)",
    "types": [
     "algemeen verbindend voorschrift (verordening)"
    ],
    "topics": [
     "leges"
    ],
-   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-579313.html"
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-590293.html"
   },
   {
-   "id": "gmb-2026-579250",
-   "date": "2026-12-11",
-   "municipalityCode": "GM0274",
-   "municipalityName": "Renkum",
-   "title": "Beleidsregel uitwegen gemeente Renkum 2024",
+   "id": "gmb-2026-592727",
+   "date": "2026-12-18",
+   "municipalityCode": "GM0907",
+   "municipalityName": "Gennep",
+   "title": "Legesverordening gemeente Gennep 2027",
    "types": [
-    "beleidsregel"
+    "algemeen verbindend voorschrift (verordening)"
    ],
    "topics": [
-    "parkeren"
+    "leges"
    ],
-   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-579250.html"
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-592727.html"
   },
   {
-   "id": "gmb-2026-567819",
-   "date": "2026-12-10",
-   "municipalityCode": "GM1952",
-   "municipalityName": "Midden-Groningen",
-   "title": "Kamerverhuur en hospitaverhuur",
+   "id": "gmb-2026-584214",
+   "date": "2026-12-18",
+   "municipalityCode": "GM0935",
+   "municipalityName": "Maastricht",
+   "title": "Legesverordening op de heffing en de invordering van burgergerichte diensten Maastricht 2027",
+   "types": [
+    "algemeen verbindend voorschrift (verordening)"
+   ],
+   "topics": [
+    "leges"
+   ],
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-584214.html"
+  },
+  {
+   "id": "gmb-2026-589627",
+   "date": "2026-12-18",
+   "municipalityCode": "GM1930",
+   "municipalityName": "Nissewaard",
+   "title": "Besluit van de raad van de gemeente Nissewaard, houdende regels voor de heffing en invordering van leges (Legesverordening 2027)",
+   "types": [
+    "algemeen verbindend voorschrift (verordening)"
+   ],
+   "topics": [
+    "leges"
+   ],
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-589627.html"
+  },
+  {
+   "id": "gmb-2026-595110",
+   "date": "2026-12-18",
+   "municipalityCode": "GM0599",
+   "municipalityName": "Rotterdam",
+   "title": "Kennisgeving wijziging omgevingsplan gemeente Rotterdam in verband met de omzetting van het bestemmingsplan Pendrecht en de regels voor aanvraagvereisten voor het slopen van cultuurhistorische waardevolle bouwwerken voor heel Rotterdam",
    "types": [
     "ruimtelijk plan of omgevingsdocument"
    ],
    "topics": [
     "kamerverhuur"
    ],
-   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-567819.html"
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-595110.html"
   },
   {
-   "id": "gmb-2026-569967",
-   "date": "2026-12-09",
-   "municipalityCode": "GM0160",
-   "municipalityName": "Hardenberg",
-   "title": "LEGESVERORDENING 2027",
+   "id": "gmb-2026-590681",
+   "date": "2026-12-18",
+   "municipalityCode": "GM0851",
+   "municipalityName": "Steenbergen",
+   "title": "Legesverordening Steenbergen 2027",
    "types": [
     "algemeen verbindend voorschrift (verordening)"
    ],
    "topics": [
     "leges"
    ],
-   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-569967.html"
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-590681.html"
   },
   {
-   "id": "gmb-2026-573076",
-   "date": "2026-12-09",
-   "municipalityCode": "GM0703",
-   "municipalityName": "Reimerswaal",
+   "id": "gmb-2026-592392",
+   "date": "2026-12-18",
+   "municipalityCode": "GM0988",
+   "municipalityName": "Weert",
    "title": "Legesverordening 2027",
    "types": [
     "algemeen verbindend voorschrift (verordening)"
@@ -73,55 +101,223 @@
    "topics": [
     "leges"
    ],
-   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-573076.html"
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-592392.html"
   },
   {
-   "id": "gmb-2026-570349",
-   "date": "2026-12-08",
-   "municipalityCode": "GM0080",
-   "municipalityName": "Leeuwarden",
-   "title": "Legesverordening Leeuwarden 2027",
+   "id": "gmb-2026-584193",
+   "date": "2026-12-17",
+   "municipalityCode": "GM0743",
+   "municipalityName": "Asten",
+   "title": "Legesverordening gemeente Asten 2027 en de bijbehorende Tarieventabel met bijlagen",
    "types": [
     "algemeen verbindend voorschrift (verordening)"
    ],
    "topics": [
     "leges"
    ],
-   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-570349.html"
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-584193.html"
   },
   {
-   "id": "gmb-2026-565879",
-   "date": "2026-12-07",
-   "municipalityCode": "GM0150",
-   "municipalityName": "Deventer",
-   "title": "Beleidsregels Parkeernormen Deventer 2026",
+   "id": "gmb-2026-588807",
+   "date": "2026-12-17",
+   "municipalityCode": "GM0384",
+   "municipalityName": "Diemen",
+   "title": "Legesverordening Diemen 2027",
    "types": [
-    "beleidsregel"
+    "algemeen verbindend voorschrift (verordening)"
    ],
    "topics": [
-    "parkeren"
+    "leges"
    ],
-   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-565879.html"
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-588807.html"
   },
   {
-   "id": "gmb-2026-565886",
-   "date": "2026-12-07",
-   "municipalityCode": "GM0150",
-   "municipalityName": "Deventer",
-   "title": "Nota parkeerbeleid Deventer 2026",
-   "types": [
-    "beleidsregel"
-   ],
-   "topics": [
-    "parkeren"
-   ],
-   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-565886.html"
-  },
-  {
-   "id": "gmb-2026-566422",
-   "date": "2026-12-07",
+   "id": "gmb-2026-587894",
+   "date": "2026-12-17",
    "municipalityCode": "GM1979",
    "municipalityName": "Eemsdelta",
+   "title": "Nota Parkeernormen Gemeente Eemsdelta 2026",
+   "types": [
+    "beleidsregel"
+   ],
+   "topics": [
+    "parkeren"
+   ],
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-587894.html"
+  },
+  {
+   "id": "gmb-2026-572994",
+   "date": "2026-12-17",
+   "municipalityCode": "GM0014",
+   "municipalityName": "Groningen",
+   "title": "Verordening tot wijziging van de Legesverordening 2027",
+   "types": [
+    "ander besluit van algemene strekking"
+   ],
+   "topics": [
+    "leges"
+   ],
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-572994.html"
+  },
+  {
+   "id": "gmb-2026-585310",
+   "date": "2026-12-17",
+   "municipalityCode": "GM1952",
+   "municipalityName": "Midden-Groningen",
+   "title": "Rectificatie kennisgeving vaststelling wijzigingsbesluit omgevingsplan Kamerverhuur en hospitaverhuur",
+   "types": [
+    "ruimtelijk plan of omgevingsdocument"
+   ],
+   "topics": [
+    "kamerverhuur"
+   ],
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-585310.html"
+  },
+  {
+   "id": "gmb-2026-587715",
+   "date": "2026-12-17",
+   "municipalityCode": "GM0335",
+   "municipalityName": "Montfoort",
+   "title": "Verordening op de heffing en de invordering van leges 2027 gemeente Montfoort (Legesverordening Montfoort 2027 gemeente Montfoort)",
+   "types": [
+    "algemeen verbindend voorschrift (verordening)"
+   ],
+   "topics": [
+    "leges"
+   ],
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-587715.html"
+  },
+  {
+   "id": "gmb-2026-584236",
+   "date": "2026-12-17",
+   "municipalityCode": "GM0946",
+   "municipalityName": "Nederweert",
+   "title": "Legesverordening Gemeente Nederweert 2027",
+   "types": [
+    "algemeen verbindend voorschrift (verordening)"
+   ],
+   "topics": [
+    "leges"
+   ],
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-584236.html"
+  },
+  {
+   "id": "gmb-2026-584109",
+   "date": "2026-12-17",
+   "municipalityCode": "GM0085",
+   "municipalityName": "Ooststellingwerf",
+   "title": "Beleidsregel Woningsplitsing Ooststellingwerf 2026",
+   "types": [
+    "beleidsregel"
+   ],
+   "topics": [
+    "splitsen"
+   ],
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-584109.html"
+  },
+  {
+   "id": "gmb-2026-584246",
+   "date": "2026-12-17",
+   "municipalityCode": "GM1734",
+   "municipalityName": "Overbetuwe",
+   "title": "Legesverordening gemeente Overbetuwe 2027",
+   "types": [
+    "algemeen verbindend voorschrift (verordening)"
+   ],
+   "topics": [
+    "leges"
+   ],
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-584246.html"
+  },
+  {
+   "id": "gmb-2026-591475",
+   "date": "2026-12-17",
+   "municipalityCode": "GM0599",
+   "municipalityName": "Rotterdam",
+   "title": "Wijzigingsbesluit omgevingsplan gemeente Rotterdam in verband met de omzetting van het bestemmingsplan van Pendrecht en de regels voor het slopen van cultuurhistorisch waardevolle bouwwerken voor heel Rotterdam",
+   "types": [
+    "ruimtelijk plan of omgevingsdocument"
+   ],
+   "topics": [
+    "kamerverhuur"
+   ],
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-591475.html"
+  },
+  {
+   "id": "gmb-2026-585240",
+   "date": "2026-12-16",
+   "municipalityCode": "GM0262",
+   "municipalityName": "Lochem",
+   "title": "Legesverordening gemeente Lochem 2027",
+   "types": [
+    "algemeen verbindend voorschrift (verordening)"
+   ],
+   "topics": [
+    "leges"
+   ],
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-585240.html"
+  },
+  {
+   "id": "gmb-2026-586905",
+   "date": "2026-12-16",
+   "municipalityCode": "GM1883",
+   "municipalityName": "Sittard-Geleen",
+   "title": "Verordening op de heffing en invordering van aanlegrechten uitweg Sittard-Geleen 2027",
+   "types": [
+    "algemeen verbindend voorschrift (verordening)"
+   ],
+   "topics": [
+    "parkeren"
+   ],
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-586905.html"
+  },
+  {
+   "id": "gmb-2026-585769",
+   "date": "2026-12-16",
+   "municipalityCode": "GM0851",
+   "municipalityName": "Steenbergen",
+   "title": "Legesverordening Steenbergen 2027",
+   "types": [
+    "algemeen verbindend voorschrift (verordening)"
+   ],
+   "topics": [
+    "leges"
+   ],
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-585769.html"
+  },
+  {
+   "id": "gmb-2026-585754",
+   "date": "2026-12-16",
+   "municipalityCode": "GM0622",
+   "municipalityName": "Vlaardingen",
+   "title": "Verordening Havengeld pleziervaartuigen, recreatieve toeristische (bedrijfs)vaartuigen en historische schepen 2027",
+   "types": [
+    "algemeen verbindend voorschrift (verordening)"
+   ],
+   "topics": [
+    "vakantieverhuur"
+   ],
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-585754.html"
+  },
+  {
+   "id": "gmb-2026-586893",
+   "date": "2026-12-16",
+   "municipalityCode": "GM0866",
+   "municipalityName": "Waalre",
+   "title": "Verordening op de heffing en de invordering van leges Waalre 2027 (Legesverordening Waalre 2027)",
+   "types": [
+    "algemeen verbindend voorschrift (verordening)"
+   ],
+   "topics": [
+    "leges"
+   ],
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-586893.html"
+  },
+  {
+   "id": "gmb-2026-575491",
+   "date": "2026-12-15",
+   "municipalityCode": "GM0047",
+   "municipalityName": "Veendam",
    "title": "Legesverordening 2027",
    "types": [
     "algemeen verbindend voorschrift (verordening)"
@@ -129,68 +325,73 @@
    "topics": [
     "leges"
    ],
-   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-566422.html"
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-575491.html"
   }
  ],
  "individualPermitCounts": [
   {
    "municipalityName": "Amsterdam",
    "topic": "vakantieverhuur",
-   "count": 43
+   "count": 33
   },
   {
    "municipalityName": "Utrecht",
    "topic": "opkoopbescherming",
-   "count": 12
-  },
-  {
-   "municipalityName": "Eindhoven",
-   "topic": "kamerverhuur",
-   "count": 10
-  },
-  {
-   "municipalityName": "Amsterdam",
-   "topic": "kamerverhuur",
-   "count": 7
+   "count": 11
   },
   {
    "municipalityName": "Rotterdam",
    "topic": "kamerverhuur",
-   "count": 7
+   "count": 9
   },
   {
-   "municipalityName": "Westland",
+   "municipalityName": "Beverwijk",
    "topic": "parkeren",
-   "count": 7
+   "count": 8
   },
   {
-   "municipalityName": "Oldambt",
+   "municipalityName": "Zwolle",
    "topic": "parkeren",
    "count": 6
   },
   {
-   "municipalityName": "Eindhoven",
-   "topic": "splitsen",
-   "count": 5
+   "municipalityName": "Westland",
+   "topic": "parkeren",
+   "count": 6
   },
   {
-   "municipalityName": "Leiden",
+   "municipalityName": "Breda",
    "topic": "splitsen",
    "count": 5
-  },
-  {
-   "municipalityName": "Ouder-Amstel",
-   "topic": "opkoopbescherming",
-   "count": 4
   },
   {
    "municipalityName": "Utrecht",
    "topic": "splitsen",
+   "count": 5
+  },
+  {
+   "municipalityName": "Apeldoorn",
+   "topic": "parkeren",
+   "count": 5
+  },
+  {
+   "municipalityName": "Hollands Kroon",
+   "topic": "parkeren",
+   "count": 5
+  },
+  {
+   "municipalityName": "Amsterdam",
+   "topic": "kamerverhuur",
    "count": 4
   },
   {
-   "municipalityName": "Schiedam",
+   "municipalityName": "Haarlem",
    "topic": "splitsen",
+   "count": 4
+  },
+  {
+   "municipalityName": "Vught",
+   "topic": "parkeren",
    "count": 4
   },
   {
@@ -199,58 +400,13 @@
    "count": 4
   },
   {
-   "municipalityName": "Almelo",
-   "topic": "parkeren",
-   "count": 4
-  },
-  {
-   "municipalityName": "Bergen (NH.)",
-   "topic": "parkeren",
-   "count": 4
-  },
-  {
-   "municipalityName": "Land van Cuijk",
-   "topic": "parkeren",
-   "count": 4
-  },
-  {
-   "municipalityName": "Utrecht",
-   "topic": "parkeren",
-   "count": 4
-  },
-  {
-   "municipalityName": "Smallingerland",
-   "topic": "parkeren",
-   "count": 4
-  },
-  {
-   "municipalityName": "Amstelveen",
-   "topic": "kamerverhuur",
-   "count": 3
-  },
-  {
-   "municipalityName": "Gorinchem",
-   "topic": "splitsen",
-   "count": 3
-  },
-  {
    "municipalityName": "Breda",
-   "topic": "splitsen",
-   "count": 3
+   "topic": "parkeren",
+   "count": 4
   },
   {
-   "municipalityName": "Bronckhorst",
-   "topic": "splitsen",
-   "count": 3
-  },
-  {
-   "municipalityName": "Heemstede",
-   "topic": "splitsen",
-   "count": 3
-  },
-  {
-   "municipalityName": "Berg en Dal",
-   "topic": "splitsen",
+   "municipalityName": "Apeldoorn",
+   "topic": "kamerverhuur",
    "count": 3
   },
   {
@@ -264,174 +420,184 @@
    "count": 3
   },
   {
-   "municipalityName": "Voorne aan Zee",
+   "municipalityName": "Maasdriel",
    "topic": "parkeren",
    "count": 3
   },
   {
-   "municipalityName": "Apeldoorn",
+   "municipalityName": "Coevorden",
    "topic": "parkeren",
    "count": 3
   },
   {
-   "municipalityName": "Neder-Betuwe",
+   "municipalityName": "Oirschot",
    "topic": "parkeren",
    "count": 3
-  },
-  {
-   "municipalityName": "Weert",
-   "topic": "parkeren",
-   "count": 3
-  },
-  {
-   "municipalityName": "Heerlen",
-   "topic": "parkeren",
-   "count": 3
-  },
-  {
-   "municipalityName": "Alphen aan den Rijn",
-   "topic": "parkeren",
-   "count": 3
-  },
-  {
-   "municipalityName": "Breda",
-   "topic": "parkeren",
-   "count": 3
-  },
-  {
-   "municipalityName": "Zwolle",
-   "topic": "parkeren",
-   "count": 3
-  },
-  {
-   "municipalityName": "Roosendaal",
-   "topic": "huisvesting",
-   "count": 2
-  },
-  {
-   "municipalityName": "Meierijstad",
-   "topic": "kamerverhuur",
-   "count": 2
-  },
-  {
-   "municipalityName": "Apeldoorn",
-   "topic": "kamerverhuur",
-   "count": 2
-  },
-  {
-   "municipalityName": "Maastricht",
-   "topic": "splitsen",
-   "count": 2
-  },
-  {
-   "municipalityName": "Westerveld",
-   "topic": "splitsen",
-   "count": 2
-  },
-  {
-   "municipalityName": "Hilvarenbeek",
-   "topic": "splitsen",
-   "count": 2
-  },
-  {
-   "municipalityName": "Delft",
-   "topic": "splitsen",
-   "count": 2
-  },
-  {
-   "municipalityName": "Gilze en Rijen",
-   "topic": "parkeren",
-   "count": 2
-  },
-  {
-   "municipalityName": "West Maas en Waal",
-   "topic": "parkeren",
-   "count": 2
-  },
-  {
-   "municipalityName": "Assen",
-   "topic": "parkeren",
-   "count": 2
-  },
-  {
-   "municipalityName": "Dongen",
-   "topic": "parkeren",
-   "count": 2
-  },
-  {
-   "municipalityName": "Berg en Dal",
-   "topic": "parkeren",
-   "count": 2
-  },
-  {
-   "municipalityName": "IJsselstein",
-   "topic": "parkeren",
-   "count": 2
-  },
-  {
-   "municipalityName": "Urk",
-   "topic": "parkeren",
-   "count": 2
-  },
-  {
-   "municipalityName": "Dronten",
-   "topic": "parkeren",
-   "count": 2
-  },
-  {
-   "municipalityName": "Reusel-De Mierden",
-   "topic": "parkeren",
-   "count": 2
-  },
-  {
-   "municipalityName": "Bergen (L.)",
-   "topic": "parkeren",
-   "count": 2
-  },
-  {
-   "municipalityName": "Tytsjerksteradiel",
-   "topic": "parkeren",
-   "count": 2
-  },
-  {
-   "municipalityName": "Schagen",
-   "topic": "parkeren",
-   "count": 2
-  },
-  {
-   "municipalityName": "Tiel",
-   "topic": "parkeren",
-   "count": 2
   },
   {
    "municipalityName": "Heiloo",
    "topic": "parkeren",
+   "count": 3
+  },
+  {
+   "municipalityName": "Smallingerland",
+   "topic": "parkeren",
+   "count": 3
+  },
+  {
+   "municipalityName": "Eindhoven",
+   "topic": "kamerverhuur",
    "count": 2
   },
   {
-   "municipalityName": "Koggenland",
+   "municipalityName": "Zwolle",
+   "topic": "kamerverhuur",
+   "count": 2
+  },
+  {
+   "municipalityName": "Leidschendam-Voorburg",
+   "topic": "splitsen",
+   "count": 2
+  },
+  {
+   "municipalityName": "Purmerend",
+   "topic": "splitsen",
+   "count": 2
+  },
+  {
+   "municipalityName": "Eindhoven",
+   "topic": "splitsen",
+   "count": 2
+  },
+  {
+   "municipalityName": "Olst-Wijhe",
+   "topic": "splitsen",
+   "count": 2
+  },
+  {
+   "municipalityName": "'s-Hertogenbosch",
+   "topic": "splitsen",
+   "count": 2
+  },
+  {
+   "municipalityName": "Twenterand",
+   "topic": "splitsen",
+   "count": 2
+  },
+  {
+   "municipalityName": "Weert",
+   "topic": "splitsen",
+   "count": 2
+  },
+  {
+   "municipalityName": "Berg en Dal",
+   "topic": "splitsen",
+   "count": 2
+  },
+  {
+   "municipalityName": "Amstelveen",
+   "topic": "vakantieverhuur",
+   "count": 2
+  },
+  {
+   "municipalityName": "West Betuwe",
    "topic": "parkeren",
    "count": 2
   },
   {
-   "municipalityName": "Montferland",
+   "municipalityName": "Echt-Susteren",
    "topic": "parkeren",
    "count": 2
   },
   {
-   "municipalityName": "Maastricht",
+   "municipalityName": "Berkelland",
    "topic": "parkeren",
    "count": 2
   },
   {
-   "municipalityName": "Lansingerland",
+   "municipalityName": "Voorne aan Zee",
    "topic": "parkeren",
    "count": 2
   },
   {
-   "municipalityName": "De Wolden",
+   "municipalityName": "Ede",
    "topic": "parkeren",
    "count": 2
+  },
+  {
+   "municipalityName": "Roosendaal",
+   "topic": "parkeren",
+   "count": 2
+  },
+  {
+   "municipalityName": "Alkmaar",
+   "topic": "parkeren",
+   "count": 2
+  },
+  {
+   "municipalityName": "Schouwen-Duiveland",
+   "topic": "parkeren",
+   "count": 2
+  },
+  {
+   "municipalityName": "Staphorst",
+   "topic": "parkeren",
+   "count": 2
+  },
+  {
+   "municipalityName": "Drimmelen",
+   "topic": "parkeren",
+   "count": 2
+  },
+  {
+   "municipalityName": "Nijmegen",
+   "topic": "parkeren",
+   "count": 2
+  },
+  {
+   "municipalityName": "Kaag en Braassem",
+   "topic": "parkeren",
+   "count": 2
+  },
+  {
+   "municipalityName": "Utrecht",
+   "topic": "parkeren",
+   "count": 2
+  },
+  {
+   "municipalityName": "'s-Hertogenbosch",
+   "topic": "parkeren",
+   "count": 2
+  },
+  {
+   "municipalityName": "Noordwijk",
+   "topic": "parkeren",
+   "count": 2
+  },
+  {
+   "municipalityName": "Bergen (NH.)",
+   "topic": "parkeren",
+   "count": 2
+  },
+  {
+   "municipalityName": "Weert",
+   "topic": "parkeren",
+   "count": 2
+  },
+  {
+   "municipalityName": "Hoogeveen",
+   "topic": "parkeren",
+   "count": 2
+  },
+  {
+   "municipalityName": "Leidschendam-Voorburg",
+   "topic": "parkeren",
+   "count": 2
+  },
+  {
+   "municipalityName": "Roosendaal",
+   "topic": "huisvesting",
+   "count": 1
   },
   {
    "municipalityName": "Vlissingen",
@@ -439,8 +605,8 @@
    "count": 1
   },
   {
-   "municipalityName": "Eindhoven",
-   "topic": "opkoopbescherming",
+   "municipalityName": "Tilburg",
+   "topic": "huisvesting",
    "count": 1
   },
   {
@@ -454,7 +620,17 @@
    "count": 1
   },
   {
-   "municipalityName": "Diemen",
+   "municipalityName": "Eindhoven",
+   "topic": "opkoopbescherming",
+   "count": 1
+  },
+  {
+   "municipalityName": "Nijkerk",
+   "topic": "kamerverhuur",
+   "count": 1
+  },
+  {
+   "municipalityName": "Leudal",
    "topic": "kamerverhuur",
    "count": 1
   },
@@ -469,7 +645,7 @@
    "count": 1
   },
   {
-   "municipalityName": "Ede",
+   "municipalityName": "Nijmegen",
    "topic": "kamerverhuur",
    "count": 1
   },
@@ -479,12 +655,7 @@
    "count": 1
   },
   {
-   "municipalityName": "Eersel",
-   "topic": "kamerverhuur",
-   "count": 1
-  },
-  {
-   "municipalityName": "Groningen",
+   "municipalityName": "Wageningen",
    "topic": "kamerverhuur",
    "count": 1
   },
@@ -494,22 +665,22 @@
    "count": 1
   },
   {
-   "municipalityName": "Almelo",
+   "municipalityName": "Tilburg",
    "topic": "kamerverhuur",
    "count": 1
   },
   {
-   "municipalityName": "Den Helder",
+   "municipalityName": "Súdwest-Fryslân",
    "topic": "kamerverhuur",
    "count": 1
   },
   {
-   "municipalityName": "IJsselstein",
+   "municipalityName": "Leidschendam-Voorburg",
    "topic": "kamerverhuur",
    "count": 1
   },
   {
-   "municipalityName": "Nijmegen",
+   "municipalityName": "Pekela",
    "topic": "kamerverhuur",
    "count": 1
   },
@@ -519,102 +690,12 @@
    "count": 1
   },
   {
-   "municipalityName": "Vlissingen",
+   "municipalityName": "Leiden",
    "topic": "splitsen",
    "count": 1
   },
   {
-   "municipalityName": "Peel en Maas",
-   "topic": "splitsen",
-   "count": 1
-  },
-  {
-   "municipalityName": "Nuenen, Gerwen en Nederwetten",
-   "topic": "splitsen",
-   "count": 1
-  },
-  {
-   "municipalityName": "Purmerend",
-   "topic": "splitsen",
-   "count": 1
-  },
-  {
-   "municipalityName": "Zaanstad",
-   "topic": "splitsen",
-   "count": 1
-  },
-  {
-   "municipalityName": "Wormerland",
-   "topic": "splitsen",
-   "count": 1
-  },
-  {
-   "municipalityName": "Land van Cuijk",
-   "topic": "splitsen",
-   "count": 1
-  },
-  {
-   "municipalityName": "Nijmegen",
-   "topic": "splitsen",
-   "count": 1
-  },
-  {
-   "municipalityName": "Echt-Susteren",
-   "topic": "splitsen",
-   "count": 1
-  },
-  {
-   "municipalityName": "Ede",
-   "topic": "splitsen",
-   "count": 1
-  },
-  {
-   "municipalityName": "Zandvoort",
-   "topic": "splitsen",
-   "count": 1
-  },
-  {
-   "municipalityName": "Oost Gelre",
-   "topic": "splitsen",
-   "count": 1
-  },
-  {
-   "municipalityName": "Emmen",
-   "topic": "splitsen",
-   "count": 1
-  },
-  {
-   "municipalityName": "Westerwolde",
-   "topic": "splitsen",
-   "count": 1
-  },
-  {
-   "municipalityName": "Olst-Wijhe",
-   "topic": "splitsen",
-   "count": 1
-  },
-  {
-   "municipalityName": "Haarlem",
-   "topic": "splitsen",
-   "count": 1
-  },
-  {
-   "municipalityName": "Haaksbergen",
-   "topic": "splitsen",
-   "count": 1
-  },
-  {
-   "municipalityName": "Alkmaar",
-   "topic": "splitsen",
-   "count": 1
-  },
-  {
-   "municipalityName": "De Ronde Venen",
-   "topic": "splitsen",
-   "count": 1
-  },
-  {
-   "municipalityName": "Twenterand",
+   "municipalityName": "Schiedam",
    "topic": "splitsen",
    "count": 1
   },
@@ -624,27 +705,27 @@
    "count": 1
   },
   {
-   "municipalityName": "Hellendoorn",
+   "municipalityName": "Peel en Maas",
    "topic": "splitsen",
    "count": 1
   },
   {
-   "municipalityName": "Hardenberg",
+   "municipalityName": "Wormerland",
    "topic": "splitsen",
    "count": 1
   },
   {
-   "municipalityName": "Barneveld",
+   "municipalityName": "Uithoorn",
    "topic": "splitsen",
    "count": 1
   },
   {
-   "municipalityName": "Oldenzaal",
+   "municipalityName": "Tiel",
    "topic": "splitsen",
    "count": 1
   },
   {
-   "municipalityName": "Helmond",
+   "municipalityName": "Bronckhorst",
    "topic": "splitsen",
    "count": 1
   },
@@ -654,7 +735,22 @@
    "count": 1
   },
   {
-   "municipalityName": "Amstelveen",
+   "municipalityName": "De Bilt",
+   "topic": "splitsen",
+   "count": 1
+  },
+  {
+   "municipalityName": "Oisterwijk",
+   "topic": "splitsen",
+   "count": 1
+  },
+  {
+   "municipalityName": "Land van Cuijk",
+   "topic": "splitsen",
+   "count": 1
+  },
+  {
+   "municipalityName": "Maastricht",
    "topic": "splitsen",
    "count": 1
   },
@@ -664,7 +760,17 @@
    "count": 1
   },
   {
-   "municipalityName": "Lopik",
+   "municipalityName": "Culemborg",
+   "topic": "splitsen",
+   "count": 1
+  },
+  {
+   "municipalityName": "Hardenberg",
+   "topic": "splitsen",
+   "count": 1
+  },
+  {
+   "municipalityName": "Apeldoorn",
    "topic": "splitsen",
    "count": 1
   },
@@ -674,57 +780,67 @@
    "count": 1
   },
   {
+   "municipalityName": "Huizen",
+   "topic": "splitsen",
+   "count": 1
+  },
+  {
+   "municipalityName": "Haarlemmermeer",
+   "topic": "splitsen",
+   "count": 1
+  },
+  {
+   "municipalityName": "Maasdriel",
+   "topic": "splitsen",
+   "count": 1
+  },
+  {
+   "municipalityName": "Dordrecht",
+   "topic": "splitsen",
+   "count": 1
+  },
+  {
+   "municipalityName": "Zaanstad",
+   "topic": "splitsen",
+   "count": 1
+  },
+  {
+   "municipalityName": "Westerwolde",
+   "topic": "splitsen",
+   "count": 1
+  },
+  {
    "municipalityName": "De Wolden",
    "topic": "splitsen",
    "count": 1
   },
   {
-   "municipalityName": "Zoetermeer",
+   "municipalityName": "Lisse",
    "topic": "splitsen",
    "count": 1
   },
   {
-   "municipalityName": "Zeist",
+   "municipalityName": "Roerdalen",
    "topic": "splitsen",
    "count": 1
   },
   {
-   "municipalityName": "Alphen aan den Rijn",
+   "municipalityName": "Nijmegen",
    "topic": "splitsen",
    "count": 1
   },
   {
-   "municipalityName": "Velsen",
+   "municipalityName": "Noordwijk",
    "topic": "splitsen",
    "count": 1
   },
   {
-   "municipalityName": "'s-Hertogenbosch",
+   "municipalityName": "Midden-Delfland",
    "topic": "splitsen",
    "count": 1
   },
   {
    "municipalityName": "Epe",
-   "topic": "splitsen",
-   "count": 1
-  },
-  {
-   "municipalityName": "Doetinchem",
-   "topic": "splitsen",
-   "count": 1
-  },
-  {
-   "municipalityName": "Eersel",
-   "topic": "splitsen",
-   "count": 1
-  },
-  {
-   "municipalityName": "Zwolle",
-   "topic": "splitsen",
-   "count": 1
-  },
-  {
-   "municipalityName": "Putten",
    "topic": "parkeren",
    "count": 1
   },
@@ -734,122 +850,7 @@
    "count": 1
   },
   {
-   "municipalityName": "Heemstede",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Nijkerk",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Eindhoven",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Gemert-Bakel",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Zandvoort",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Ede",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Oldenzaal",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Wormerland",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Weststellingwerf",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Veldhoven",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Berkelland",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Texel",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Roosendaal",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Hattem",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Simpelveld",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Enschede",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Oude IJsselstreek",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Buren",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Almere",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "De Bilt",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Hof van Twente",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Epe",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Wassenaar",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Nieuwkoop",
+   "municipalityName": "Maasgouw",
    "topic": "parkeren",
    "count": 1
   },
@@ -859,182 +860,37 @@
    "count": 1
   },
   {
-   "municipalityName": "Dalfsen",
+   "municipalityName": "Enschede",
    "topic": "parkeren",
    "count": 1
   },
   {
-   "municipalityName": "Voerendaal",
+   "municipalityName": "Nijkerk",
    "topic": "parkeren",
    "count": 1
   },
   {
-   "municipalityName": "Katwijk",
+   "municipalityName": "Alphen-Chaam",
    "topic": "parkeren",
    "count": 1
   },
   {
-   "municipalityName": "Castricum",
+   "municipalityName": "Noordenveld",
    "topic": "parkeren",
    "count": 1
   },
   {
-   "municipalityName": "Twenterand",
+   "municipalityName": "Lansingerland",
    "topic": "parkeren",
    "count": 1
   },
   {
-   "municipalityName": "Nijmegen",
+   "municipalityName": "Neder-Betuwe",
    "topic": "parkeren",
    "count": 1
   },
   {
-   "municipalityName": "Coevorden",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Zaanstad",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Papendrecht",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Hardenberg",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Staphorst",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Lopik",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Peel en Maas",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Huizen",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Zutphen",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Krimpenerwaard",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Alkmaar",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Soest",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Kampen",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Beuningen",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Bergen op Zoom",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Heerenveen",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Medemblik",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Aa en Hunze",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Leeuwarden",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Leidschendam-Voorburg",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Oirschot",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Dinkelland",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Noordoostpolder",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Hoogeveen",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Hollands Kroon",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Meerssen",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Blaricum",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Barneveld",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Hellendoorn",
-   "topic": "parkeren",
-   "count": 1
-  },
-  {
-   "municipalityName": "Zevenaar",
+   "municipalityName": "Wormerland",
    "topic": "parkeren",
    "count": 1
   },
@@ -1044,32 +900,252 @@
    "count": 1
   },
   {
-   "municipalityName": "Amsterdam",
+   "municipalityName": "Leusden",
    "topic": "parkeren",
    "count": 1
   },
   {
-   "municipalityName": "Apeldoorn",
-   "topic": "herindeling",
+   "municipalityName": "Assen",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
+   "municipalityName": "Land van Cuijk",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
+   "municipalityName": "Beuningen",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
+   "municipalityName": "Zaltbommel",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
+   "municipalityName": "Bronckhorst",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
+   "municipalityName": "Oude IJsselstreek",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
+   "municipalityName": "Almelo",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
+   "municipalityName": "Tubbergen",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
+   "municipalityName": "Bergen op Zoom",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
+   "municipalityName": "Wijk bij Duurstede",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
+   "municipalityName": "De Bilt",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
+   "municipalityName": "Helmond",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
+   "municipalityName": "Westerwolde",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
+   "municipalityName": "Doetinchem",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
+   "municipalityName": "Ooststellingwerf",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
+   "municipalityName": "Nieuwkoop",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
+   "municipalityName": "Voorst",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
+   "municipalityName": "Baarle-Nassau",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
+   "municipalityName": "Heerlen",
+   "topic": "parkeren",
    "count": 1
   },
   {
    "municipalityName": "Leiden",
-   "topic": "herindeling",
+   "topic": "parkeren",
    "count": 1
   },
   {
-   "municipalityName": "Olst-Wijhe",
-   "topic": "herindeling",
+   "municipalityName": "Wijchen",
+   "topic": "parkeren",
    "count": 1
   },
   {
-   "municipalityName": "Zaanstad",
-   "topic": "herindeling",
+   "municipalityName": "Urk",
+   "topic": "parkeren",
    "count": 1
   },
   {
-   "municipalityName": "Aa en Hunze",
+   "municipalityName": "Moerdijk",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
+   "municipalityName": "Papendrecht",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
+   "municipalityName": "Nuenen, Gerwen en Nederwetten",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
+   "municipalityName": "Bladel",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
+   "municipalityName": "Soest",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
+   "municipalityName": "Heumen",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
+   "municipalityName": "Aalsmeer",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
+   "municipalityName": "Kapelle",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
+   "municipalityName": "Tiel",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
+   "municipalityName": "Dronten",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
+   "municipalityName": "Alphen aan den Rijn",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
+   "municipalityName": "Achtkarspelen",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
+   "municipalityName": "Schagen",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
+   "municipalityName": "Stichtse Vecht",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
+   "municipalityName": "Lopik",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
+   "municipalityName": "Maastricht",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
+   "municipalityName": "Haarlem",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
+   "municipalityName": "Bergen (L.)",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
+   "municipalityName": "Meerssen",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
+   "municipalityName": "West Maas en Waal",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
+   "municipalityName": "Hellendoorn",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
+   "municipalityName": "De Wolden",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
+   "municipalityName": "Stadskanaal",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
+   "municipalityName": "Teylingen",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
+   "municipalityName": "Berg en Dal",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
+   "municipalityName": "Lisse",
+   "topic": "parkeren",
+   "count": 1
+  },
+  {
+   "municipalityName": "Westland",
    "topic": "herindeling",
    "count": 1
   }

@@ -35,7 +35,7 @@ Gecontroleerd op 24 oktober 2026. Deze laag geldt in elke gemeente en wordt niet
 
 ## Voorgenomen wijziging opkoopbescherming (beleid, nog geen wet)
 
-Gecontroleerd op 23 november 2026 (ongewijzigd: wetsvoorstel nog niet in consultatie gevonden).
+Gecontroleerd op 21 december 2026 (ongewijzigd: opening van de consultatie niet gevonden; de pagina internetconsultatie.nl/opkoopbescherming is niet automatisch leesbaar).
 
 - Op 15 oktober 2026 heeft de minister aangekondigd dat de opkoopbescherming gericht wordt op **leefbaarheid in wijken**. Gemeenten moeten dan per wijk onderbouwen waarom het nodig is.
 - Voorstel: alleen woningen met een WOZ-waarde **tot het gemeentelijk gemiddelde**.
@@ -54,13 +54,15 @@ Gecontroleerd op 18 november 2026.
 
 ## Gemeentelijke herindelingen
 
-Gecontroleerd op 23 november 2026.
+Gecontroleerd op 21 december 2026.
 
-- **Hilversum + Wijdemeren (beoogd 1 januari 2027).** Wet van 8 juli 2026, Stb. 2026, 208 (wetsvoorstel 36865, Eerste Kamer 7 juli 2026). Wijdemeren wordt opgeheven en bij Hilversum gevoegd (lichte samenvoeging, naam blijft Hilversum). Inwerkingtreding bij koninklijk besluit; dat KB is nog niet gevonden. Herindelingsverkiezing 18 november 2026 (Provinciaal blad 2026, 14261).
-  - Voortgelden van verordeningen: volgens de Hilversumse "Programmering harmonisatie voorschriften en beleid" (10-6-2025) moeten de voorschriften van Wijdemeren uiterlijk 1 januari 2029 zijn bekrachtigd of aangepast, anders vervallen ze van rechtswege. De wettekst (Wet arhi art. 28) zelf is nog niet gelezen.
+- **Hilversum + Wijdemeren (beoogd 1 januari 2027).** Wet van 8 juli 2026, Stb. 2026, 208 (wetsvoorstel 36865, Eerste Kamer 7 juli 2026). Wijdemeren wordt opgeheven en bij Hilversum gevoegd (lichte samenvoeging, naam blijft Hilversum). Inwerkingtredingsbesluit van 31 augustus 2026, Stb. 2026, 257 (uitgegeven 10 september 2026; de wet geldt vanaf 11 september 2026), met 1 januari 2027 als beoogde herindelingsdatum. Herindelingsverkiezing 18 november 2026 (Provinciaal blad 2026, 14261).
+  - Voortgelden van verordeningen: volgens de Hilversumse "Programmering harmonisatie voorschriften en beleid" (10-6-2025) moeten de voorschriften van Wijdemeren uiterlijk 1 januari 2029 zijn bekrachtigd of aangepast, anders vervallen ze van rechtswege. De gemeente bevestigt dat de huidige regels blijven gelden tot er een besluit is genomen, en dat er twee jaar is voor harmonisatie.
+  - Loket: het gemeentehuis van Wijdemeren sluit op 24 december 2026; vanaf 4 januari 2027 Stadskantoor Hilversum, Oude Enghweg 23.
+  - Let op: De wettekst (Wet arhi art. 28) zelf is nog niet gelezen.
   - Gevolg voor de database: Wijdemeren heeft geen regels in de database; de opkoopbescherming van Hilversum geldt alleen in Centrum, Oost en Zuid. GM-code na herindeling en de CBS-indeling 2027 zijn nog niet bevestigd; `data/municipalities-2027.json` pas na publicatie door CBS.
-  - Bronnen: https://www.eerstekamer.nl/wetsvoorstel/36865_herindeling_gemeenten, https://zoek.officielebekendmakingen.nl/stb-2026-208.odt, https://zoek.officielebekendmakingen.nl/prb-2026-14261.pdf, https://hilversum.bestuurlijkeinformatie.nl/Document/View/a3d422e7-b1ca-4602-af8f-d36a05803e8a
-- **Best + Oirschot (beoogd 1 januari 2028).** Wetsvoorstel Kamerstuk 37 056 ("Samenvoeging van de gemeenten Best en Oirschot"): nieuwe gemeente "Best-Oirschot", beide gemeenten opgeheven. Nog niet aangenomen; niets in de data.
+  - Bronnen: https://www.eerstekamer.nl/wetsvoorstel/36865_herindeling_gemeenten, https://zoek.officielebekendmakingen.nl/stb-2026-208.odt, https://www.wetgevingskalender.nl/media/documenten/pdf/stb-2026-257.pdf, https://wijdemeren.hilversum.nl/actueel/3294835.aspx, https://www.wijdemeren.nl/nl/Nieuws/2026/Oktober/sluiting-gemeentehuis.html, https://zoek.officielebekendmakingen.nl/prb-2026-14261.pdf, https://hilversum.bestuurlijkeinformatie.nl/Document/View/a3d422e7-b1ca-4602-af8f-d36a05803e8a
+- **Best + Oirschot (beoogd 1 januari 2028).** Wetsvoorstel Kamerstuk 37 056 ("Samenvoeging van de gemeenten Best en Oirschot"): nieuwe gemeente "Best-Oirschot", beide gemeenten opgeheven. Nog niet aangenomen; niets in de data. De Tweede Kamer bereidt de behandeling voor; reageren kan tot en met 8 januari 2027 (https://www.gemeentebest.nl/nieuws/2026/12/15/tweede-kamer-biedt-mogelijkheid-om-te-reageren-op-samenvoeging-best-en-oirschot).
   - Bronnen: https://www.rijksoverheid.nl/actueel/nieuws/2026/09/25/wetsvoorstel-herindeling-best-en-oirschot-naar-de-raad-van-state, https://zoek.officielebekendmakingen.nl/kst-1279192.pdf
 
 ## Gevolg voor de database

@@ -7,10 +7,10 @@
  "caveat": "Verwijzingen naar officiële regelingen, automatisch geselecteerd op titel. Geen juridische conclusie; de regeling zelf en de gemeente zijn leidend. Een ontbrekende regeling betekent niet dat er geen regels zijn: de uitwegregels kunnen in de APV of het omgevingsplan staan.",
  "rawHits": 2576,
  "counts": {
-  "municipalities": 229,
+  "municipalities": 227,
   "withUitweg": 98,
-  "withParkeernormen": 194,
-  "regulations": 353
+  "withParkeernormen": 192,
+  "regulations": 350
  },
  "municipalities": {
   "GM0590": {
@@ -612,39 +612,6 @@
      "validFrom": "2020-02-12",
      "validUntil": null,
      "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
-  "GM0184": {
-   "municipalityName": "Urk",
-   "uitweg": [],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR764704",
-     "title": "Beleidsregels parkeren Urk 2026",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR764704",
-     "validFrom": "2026-07-21",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR455789",
-     "title": "Beleidsregel Parkeren Schokkerhoek",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR455789",
-     "validFrom": "2017-06-29",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    },
-    {
-     "cvdr": "CVDR341804",
-     "title": "Notitie Parkeernormen Urk 2014 / 1e herziening",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR341804",
-     "validFrom": "2015-08-28",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
     }
    ]
@@ -3022,21 +2989,6 @@
     }
    ]
   },
-  "GM0313": {
-   "municipalityName": "Bunschoten",
-   "uitweg": [],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR700353",
-     "title": "Beleidsregel Parkeren Bunschoten 2023",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR700353",
-     "validFrom": "2023-08-29",
-     "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
   "GM1992": {
    "municipalityName": "Voorne aan Zee",
    "uitweg": [],
@@ -3209,21 +3161,6 @@
      "title": "Nota Parkeernormen Geldrop-Mierlo",
      "url": "https://lokaleregelgeving.overheid.nl/CVDR689926",
      "validFrom": "2023-01-03",
-     "validUntil": null,
-     "ratifiedBy": "gemeenteraad",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
-  "GM0556": {
-   "municipalityName": "Maassluis",
-   "uitweg": [],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR687043",
-     "title": "Beleidsregel parkeren Maasluis 2022",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR687043",
-     "validFrom": "2022-12-23",
      "validUntil": null,
      "ratifiedBy": "gemeenteraad",
      "omgevingswet": "nee"
@@ -4294,6 +4231,30 @@
      "validFrom": "2017-10-24",
      "validUntil": null,
      "ratifiedBy": "gemeenteraad",
+     "omgevingswet": "nee"
+    }
+   ]
+  },
+  "GM0184": {
+   "municipalityName": "Urk",
+   "uitweg": [],
+   "parkeernormen": [
+    {
+     "cvdr": "CVDR455789",
+     "title": "Beleidsregel Parkeren Schokkerhoek",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR455789",
+     "validFrom": "2017-06-29",
+     "validUntil": null,
+     "ratifiedBy": "college van burgemeester en wethouders",
+     "omgevingswet": "nee"
+    },
+    {
+     "cvdr": "CVDR341804",
+     "title": "Notitie Parkeernormen Urk 2014 / 1e herziening",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR341804",
+     "validFrom": "2015-08-28",
+     "validUntil": null,
+     "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
     }
    ]

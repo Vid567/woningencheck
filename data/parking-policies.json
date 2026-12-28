@@ -1,18 +1,48 @@
 {
  "schemaVersion": "1.0.0",
- "peildatum": "2026-12-21",
+ "peildatum": "2026-12-28",
  "source": "Lokale Regelgeving (CVDR) via SRU zoekservice.overheid.nl",
  "query": "title any \"parkeernormen parkeernorm parkeerbeleid parkeernota parkeerbeleidsplan parkeerbeleidsregels parkeerregels parkeren parkeervoorzieningen uitweg uitwegen uitwegvergunning uitrit uitritten inrit inritten\"",
  "method": "Titelzoekvraag; geldend op peildatum; gemeenten volgens CBS-indeling 2026; per CVDR-regeling de hoogste versie; uitsluitingen voor parkeervergunningen, tarieven en verkeersbesluiten.",
  "caveat": "Verwijzingen naar officiële regelingen, automatisch geselecteerd op titel. Geen juridische conclusie; de regeling zelf en de gemeente zijn leidend. Een ontbrekende regeling betekent niet dat er geen regels zijn: de uitwegregels kunnen in de APV of het omgevingsplan staan.",
- "rawHits": 2560,
+ "rawHits": 2576,
  "counts": {
-  "municipalities": 228,
+  "municipalities": 229,
   "withUitweg": 98,
-  "withParkeernormen": 193,
-  "regulations": 352
+  "withParkeernormen": 194,
+  "regulations": 353
  },
  "municipalities": {
+  "GM0590": {
+   "municipalityName": "Papendrecht",
+   "uitweg": [],
+   "parkeernormen": [
+    {
+     "cvdr": "CVDR774152",
+     "title": "Nota parkeernormen Papendrecht 2025",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR774152",
+     "validFrom": "2026-12-22",
+     "validUntil": null,
+     "ratifiedBy": "college van burgemeester en wethouders",
+     "omgevingswet": "nee"
+    }
+   ]
+  },
+  "GM0074": {
+   "municipalityName": "Heerenveen",
+   "uitweg": [],
+   "parkeernormen": [
+    {
+     "cvdr": "CVDR773666",
+     "title": "Nota Parkeernormen Gemeente Heerenveen 2027",
+     "url": "https://lokaleregelgeving.overheid.nl/CVDR773666",
+     "validFrom": "2026-12-22",
+     "validUntil": null,
+     "ratifiedBy": "college van burgemeester en wethouders",
+     "omgevingswet": "nee"
+    }
+   ]
+  },
   "GM1979": {
    "municipalityName": "Eemsdelta",
    "uitweg": [
@@ -3031,7 +3061,7 @@
      "title": "Nota parkeerbeleid Meerssen 2022-2025",
      "url": "https://lokaleregelgeving.overheid.nl/CVDR699053",
      "validFrom": "2023-07-20",
-     "validUntil": null,
+     "validUntil": "2027-01-05",
      "ratifiedBy": "gemeenteraad",
      "omgevingswet": "nee"
     }
@@ -3863,21 +3893,6 @@
      "url": "https://lokaleregelgeving.overheid.nl/CVDR228872",
      "validFrom": "2012-11-02",
      "validUntil": null,
-     "ratifiedBy": "college van burgemeester en wethouders",
-     "omgevingswet": "nee"
-    }
-   ]
-  },
-  "GM0074": {
-   "municipalityName": "Heerenveen",
-   "uitweg": [],
-   "parkeernormen": [
-    {
-     "cvdr": "CVDR654114",
-     "title": "Beleidskader Nota Parkeernormen Gemeente Heerenveen",
-     "url": "https://lokaleregelgeving.overheid.nl/CVDR654114",
-     "validFrom": "2021-02-12",
-     "validUntil": "2026-12-22",
      "ratifiedBy": "college van burgemeester en wethouders",
      "omgevingswet": "nee"
     }

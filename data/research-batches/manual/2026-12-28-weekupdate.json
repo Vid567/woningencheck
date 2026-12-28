@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "1.0.0",
+  "batch": "manual-2026-12-28-weekupdate",
+  "method": "weekly-decision-watch",
+  "checkedAt": "2026-12-28",
+  "peildatum": "2026-12-21",
+  "nextReviewAt": "2027-01-04",
+  "publicationDecision": {
+    "publicationAllowed": false,
+    "approvedAt": null,
+    "approvedBy": null,
+    "sourceReviewReference": "docs/weekrapporten/2026-W53.md"
+  },
+  "municipalities": [
+    {
+      "code": "GM0394",
+      "name": "Haarlemmermeer",
+      "regulation": null,
+      "rules": [],
+      "decisions": [
+        {
+          "orgaan": "onbekend (titel: beleidsregel, dus waarschijnlijk college)",
+          "besluitdatum": null,
+          "status": "bekendgemaakt; tekst niet gelezen",
+          "besluit": "Beleidsregel Woningsplitsing 2027",
+          "bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-587535.html",
+          "ingangsdatum": null
+        }
+      ],
+      "unresolved": [
+        "Verordening opkoopbescherming vervalt 16 januari 2027 (laatste geldige dag 15-1-2027): opvolger niet gevonden (28-12-2026). Volkshuisvestingsprogramma 2026 (CVDR756568) noemt als actie 'Keuze voortzetten opkoopbescherming op basis van evaluatie Rijk in 2027': voortzetting is dus nog niet besloten. Bij de gemeente navragen.",
+        "Nieuw: Beleidsregel Woningsplitsing 2027 bekendgemaakt (gmb-2026-587535, 21-12-2026). Tekst niet gelezen; vervangt vermoedelijk de Beleidsregels omtrent woningsplitsing (2e wijziging, CVDR733844). Inhoud, ingangsdatum en vergunningplicht vastleggen als splitsingsregel.",
+        "Geïndexeerde WOZ-grens 2026, aanvraagroute en leges vaststellen.",
+        "Kamerverhuur: niet in de verordening; omgevingsplan nalopen."
+      ],
+      "nextReviewAt": "2027-01-04",
+      "statusNote": "Weekupdate 2026-12-28 (manual-2026-12-28-weekupdate): Beleidsregel Woningsplitsing 2027 gesignaleerd; opvolger opkoopbescherming nog niet gevonden; zie docs/weekrapporten/2026-W53.md."
+    },
+    {
+      "code": "GM0164",
+      "name": "Hengelo (O.)",
+      "regulation": null,
+      "rules": [],
+      "unresolved": [
+        "Voorgenomen: opkoopbescherming stopt per 1-1-2027 en splitsingsvergunning wordt verlengd tot 1-1-2028 (collegevoorstel, 1Twente 24-11-2026). Raadsbesluit en bekendmaking op 28-12-2026 nog niet gevonden; bij de gemeente navragen. Pas na bekendmaking de einddatum van de splitsingsregel aanpassen.",
+        "Gevolg van het vervallen voor woningen waarvan de driejaarstermijn nog loopt: geen overgangsrecht in de verordening; navragen.",
+        "Wijkgrenzen (kaart bijlage 1) als adresregel vastleggen.",
+        "Kamerverhuur en woningsplitsing: regels in het omgevingsplan (parapluherziening wonen) en gemeentepagina nalopen."
+      ],
+      "nextReviewAt": "2027-01-04",
+      "statusNote": "Weekupdate 2026-12-28 (manual-2026-12-28-weekupdate): raadsbesluit en bekendmaking nog niet gevonden; beide regels vervallen op 31-12-2026 volgens de geldende tekst; zie docs/weekrapporten/2026-W53.md."
+    },
+    {
+      "code": "GM0363",
+      "name": "Amsterdam",
+      "regulation": null,
+      "rules": [],
+      "decisions": [
+        {
+          "orgaan": "onbekend",
+          "besluitdatum": null,
+          "status": "bekendgemaakt; tekst niet gelezen",
+          "besluit": "Gemeenteblad 21-12-2026 met titel 'Huisvestingsverordening Amsterdam 2024' (vermoedelijk de wijziging per 1-1-2027)",
+          "bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-588941.html",
+          "ingangsdatum": "2027-01-01"
+        },
+        {
+          "orgaan": "college",
+          "besluitdatum": null,
+          "status": "bekendgemaakt; tekst niet gelezen",
+          "besluit": "Aanwijzingsbesluit vakantieverhuur (gmb-2026-600804, 24-12-2026)",
+          "bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-600804.html",
+          "ingangsdatum": null
+        }
+      ],
+      "unresolved": [
+        "Gemeenteblad 21-12-2026 (gmb-2026-588941, 'Huisvestingsverordening Amsterdam 2024') is vermoedelijk de wijziging per 1-1-2027. Tekst lezen: opkoopgrenzen (voorstel hoogste grens € 637.000 → € 702.000), splitsingsregels (werkgebied, energielabel C, verbod splitsen particuliere sociale huur), vakantieverhuurvergunning (15 → 2 jaar), B&B-zelfbewoning (half jaar → 1 jaar).",
+        "Collegebesluit aanwijzing vakantieverhuur (gmb-2026-600804, 24-12-2026): gebieden en nachtenregel lezen (o.a. Helmersbuurt, 15 nachten).",
+        "Amsterdam heeft nog geen regels in regulations.json: volledig uitwerken in de maandupdate."
+      ],
+      "nextReviewAt": "2027-01-04",
+      "statusNote": "Weekupdate 2026-12-28 (manual-2026-12-28-weekupdate): bekendmaking huisvestingsverordening en aanwijzing vakantieverhuur gesignaleerd, tekst niet gelezen; zie docs/weekrapporten/2026-W53.md."
+    },
+    {
+      "code": "GM0599",
+      "name": "Rotterdam",
+      "regulation": null,
+      "rules": [],
+      "unresolved": [
+        "Raad 17-12-2026 stelde de tweede wijziging van de Verordening (samenstelling) woningvoorraad 2025 (CVDR741632) vast (persbericht 18-12-2026). Op 28-12-2026 nog geen bekendmaking in de weekwatch; inhoud en ingangsdatum onbekend. Kan opkoop, kamerverhuur, woningvorming en splitsing raken.",
+        "Wijziging omgevingsplan Pendrecht (raad 3-12-2026, gmb-2026-591475): nalopen of er regels voor kamerverhuur in staan."
+      ],
+      "nextReviewAt": "2027-01-04",
+      "statusNote": "Weekupdate 2026-12-28 (manual-2026-12-28-weekupdate): bekendmaking tweede wijziging nog niet gevonden; zie docs/weekrapporten/2026-W53.md."
+    }
+  ]
+}
